@@ -1,0 +1,10 @@
+metrica,definicao,resultado_2026_11,sql
+Valor total comprado,Soma dos pedidos não cancelados.,431502.37,"SELECT ROUND(SUM(valor),2) FROM compras WHERE status<>'cancelado' AND strftime('%Y-%m',data_pedido)=:mes"
+Quantidade de pedidos de compra,Pedidos emitidos no mês.,111,"SELECT COUNT(*) FROM compras WHERE strftime('%Y-%m',data_pedido)=:mes"
+Ticket médio do pedido de compra,Valor total comprado / pedidos não cancelados.,4189.34,"SELECT ROUND(AVG(valor),2) FROM compras WHERE status<>'cancelado' AND strftime('%Y-%m',data_pedido)=:mes"
+Prazo médio de entrega (dias),Dias entre pedido e entrega.,13.7,"SELECT ROUND(AVG(julianday(data_entrega)-julianday(data_pedido)),1) FROM compras WHERE data_entrega IS NOT NULL AND strftime('%Y-%m',data_pedido)=:mes"
+Taxa de entrega no prazo,Entregas até a data prometida / entregas realizadas.,0.461,"SELECT ROUND(AVG(data_entrega<=data_prometida),3) FROM compras WHERE data_entrega IS NOT NULL AND strftime('%Y-%m',data_pedido)=:mes"
+Taxa de cancelamento de pedidos,Cancelados / emitidos.,0.072,"SELECT ROUND(AVG(status='cancelado'),3) FROM compras WHERE strftime('%Y-%m',data_pedido)=:mes"
+Economia obtida em negociação (R$),Preço de referência menos valor pago.,34180.39,"SELECT ROUND(SUM(valor_referencia-valor),2) FROM compras WHERE status<>'cancelado' AND strftime('%Y-%m',data_pedido)=:mes"
+Percentual de compras emergenciais,Pedidos emergenciais / emitidos.,0.099,"SELECT ROUND(AVG(emergencial),3) FROM compras WHERE strftime('%Y-%m',data_pedido)=:mes"
+Valor comprado fora de contrato,Pedidos sem contrato vinculado.,118650.56,"SELECT ROUND(SUM(valor),2) FROM compras WHERE status<>'cancelado' AND contrato_id IS NULL AND strftime('%Y-%m',data_pedido)=:mes"

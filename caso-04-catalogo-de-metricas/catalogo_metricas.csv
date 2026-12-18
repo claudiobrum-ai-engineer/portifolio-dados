@@ -1,0 +1,41 @@
+grupo,nome_sugerido,pedidos,redacoes_diferentes,areas
+C10,Número de contratos vigentes,4,4,"Compras, Jurídico, Operações"
+C14,Número de notas fiscais recebidas,4,4,"Compras, Controladoria, Diretoria, Financeiro"
+C30,Qtd de pedidos aguardando aprovação,4,4,"Comercial, Controladoria, Diretoria, Financeiro"
+C32,Número de compras emergenciais,4,4,"Comercial, Compras, Controladoria, Operações"
+C37,Ticket médio do pedido de compra,4,4,"Financeiro, Jurídico, Operações"
+C03,Quantidade de fornecedores ativos,3,3,"Comercial, Compras"
+C08,Tempo médio para cotar,3,3,"Compras, Financeiro, Operações"
+C17,Percentual de divergência de notas fiscais,3,3,"Compras, Controladoria, Jurídico"
+C18,Custo médio de processamento por pedido,3,3,"Compras, Diretoria"
+C19,Valor comprado fora de contrato,3,3,"Comercial, Controladoria, Operações"
+C21,Taxa de entrega no prazo,3,3,"Comercial, Compras"
+C24,Economia percentual sobre preço de referência,3,3,"Comercial, Controladoria, Financeiro"
+C26,Valor médio de desconto obtido,3,3,"Compras, Operações"
+C28,Valor comprado total,3,3,"Compras, Jurídico"
+C31,Média de propostas recebidas por cotação,3,3,"Compras, Controladoria, Diretoria"
+C35,Prazo médio de aprovação de pedidos,3,3,"Compras, Diretoria, Jurídico"
+C36,Quantidade de pedidos de compra,3,3,"Controladoria, Jurídico, Operações"
+C02,Percentual de cancelamento de pedidos,2,2,"Diretoria, Operações"
+C04,Pmp (prazo médio de pagamento),2,2,"Comercial, Financeiro"
+C07,Fornecedores novos no período,2,2,"Compras, Diretoria"
+C12,Número de contratos a vencer em 90 dias,2,2,"Compras, Jurídico"
+C20,Número de itens comprados sem cotação,2,2,"Controladoria, Operações"
+C23,Percentual comprado com os 10 maiores fornecedores,2,2,"Compras, Jurídico"
+C25,Qtd de nfs com divergência,2,2,"Compras, Controladoria"
+C27,Taxa de atraso de entrega,2,2,Compras
+C33,Contas a pagar em aberto (r$),2,2,"Diretoria, Financeiro"
+C34,Percentual de compras emergenciais,2,2,"Comercial, Controladoria"
+C01,Tx de cancelamento,1,1,Diretoria
+C05,Número de cotações realizadas,1,1,Operações
+C06,Lead time de fornecedor,1,1,Compras
+C09,Saving em negociação,1,1,Compras
+C11,Prazo médio de entrega,1,1,Operações
+C13,% médio de desconto obtido,1,1,Diretoria
+C15,Percentual de pedidos entregues no prazo,1,1,Financeiro
+C16,Economia obtida em negociação,1,1,Comercial
+C22,Percentual de entregas atrasadas,1,1,Controladoria
+C29,Total comprado sem contrato,1,1,Jurídico
+C38,Qtd de cotações,1,1,Jurídico
+C39,Número de notas com divergência,1,1,Compras
+C40,Tx de emergenciais,1,1,Operações

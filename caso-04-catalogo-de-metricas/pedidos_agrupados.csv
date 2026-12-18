@@ -1,0 +1,90 @@
+id_pedido,area_solicitante,indicador_solicitado,grupo
+P001,Operações,TICKET MÉDIO DO PEDIDO DE COMPRA,C37
+P002,Jurídico,Ticket médio de PO,C37
+P003,Controladoria,Qtd de NFs com divergência,C25
+P004,Diretoria,Pedidos aguardando aprovação,C30
+P005,Financeiro,Tempo médio para cotar,C08
+P006,Diretoria,Propostas por cotação (média),C31
+P007,Financeiro,PMP (prazo médio de pagamento),C04
+P008,Operações,Percentual de cancelamento de pedidos,C02
+P009,Compras,Custo médio por pedido processado,C18
+P010,Compras,OTD (ENTREGA NO PRAZO),C21
+P011,Jurídico,Valor comprado total,C28
+P012,Operações,Contratos ativos,C10
+P013,Compras,Percentual comprado com os 10 maiores fornecedores,C23
+P014,Compras,Qtd de contratos vigentes,C10
+P015,Financeiro,Total de NF recebidas,C14
+P016,Operações,Vlr comprado fora de contrato,C19
+P017,Compras,Quantidade de fornecedores ativos,C03
+P018,Diretoria,Tx de cancelamento,C01
+P019,Comercial,Qtd de fornecedores ativos,C03
+P020,Diretoria,Prazo médio de aprovação de pedidos,C35
+P021,Operações,Valor médio de desconto obtido,C26
+P022,Financeiro,Número de pedidos em aprovação,C30
+P023,Jurídico,Número de contratos a vencer em 90 dias,C12
+P024,Jurídico,PERCENTUAL DE DIVERGÊNCIA DE NOTAS FISCAIS,C17
+P025,Diretoria,Qtd de NFs recebidas,C14
+P026,Compras,Prazo médio de cotação,C08
+P027,Diretoria,Taxa de cancelamento de pedidos,C02
+P028,Jurídico,Contratos vigentes,C10
+P029,Compras,Número de fornecedores ativos,C03
+P030,Diretoria,VLR EM ABERTO A PAGAR,C33
+P031,Compras,Número de notas fiscais recebidas,C14
+P032,Comercial,Compras fora de contrato (R$),C19
+P033,Controladoria,ECONOMIA PERCENTUAL SOBRE PREÇO DE REFERÊNCIA,C24
+P034,Comercial,Tempo médio de pagamento,C04
+P035,Operações,NÚMERO DE COTAÇÕES REALIZADAS,C05
+P036,Comercial,Percentual de economia sobre referência,C24
+P037,Compras,Lead time de fornecedor,C06
+P038,Compras,Qtd de fornecedores novos,C07
+P039,Diretoria,Fornecedores novos no período,C07
+P040,Operações,LEAD TIME DE COTAÇÃO,C08
+P041,Compras,Saving em negociação,C09
+P042,Comercial,QTD DE COMPRAS EMERGENCIAIS,C32
+P043,Compras,Número de contratos vigentes,C10
+P044,Compras,Desconto médio obtido,C26
+P045,Operações,Pedidos emergenciais,C32
+P046,Compras,Taxa de divergência de nota fiscal,C17
+P047,Compras,Número de compras emergenciais,C32
+P048,Jurídico,VLR TOTAL DE COMPRAS,C28
+P049,Controladoria,Percentual de compras emergenciais,C34
+P050,Operações,Prazo médio de entrega,C11
+P051,Compras,Tx de atraso de entrega,C27
+P052,Compras,QTD DE CONTRATOS A VENCER EM 90 DIAS,C12
+P053,Diretoria,% MÉDIO DE DESCONTO OBTIDO,C13
+P054,Controladoria,Notas fiscais recebidas,C14
+P055,Financeiro,Percentual de pedidos entregues no prazo,C15
+P056,Compras,MÉDIA DE PROPOSTAS POR COTAÇÃO,C31
+P057,Diretoria,Custo médio de processamento por pedido,C18
+P058,Comercial,ECONOMIA OBTIDA EM NEGOCIAÇÃO,C16
+P059,Controladoria,Qtd de itens comprados sem cotação,C20
+P060,Controladoria,Tx de divergência de NF,C17
+P061,Diretoria,Custo médio do pedido processado,C18
+P062,Controladoria,Valor comprado fora de contrato,C19
+P063,Controladoria,Pedidos pendentes de aprovação,C30
+P064,Compras,% de entregas no prazo,C21
+P065,Operações,Número de itens comprados sem cotação,C20
+P066,Comercial,TAXA DE ENTREGA NO PRAZO,C21
+P067,Financeiro,VALOR MÉDIO POR PEDIDO DE COMPRA,C37
+P068,Controladoria,Percentual de entregas atrasadas,C22
+P069,Jurídico,% de compras nos top 10 fornecedores,C23
+P070,Jurídico,LEAD TIME DE APROVAÇÃO,C35
+P071,Controladoria,Número de POs,C36
+P072,Financeiro,% de saving sobre preço de referência,C24
+P073,Compras,NF divergentes,C25
+P074,Compras,DESCONTO MÉDIO CONSEGUIDO,C26
+P075,Compras,TAXA DE ATRASO DE ENTREGA,C27
+P076,Compras,Valor total comprado,C28
+P077,Jurídico,Total comprado sem contrato,C29
+P078,Comercial,Qtd de pedidos aguardando aprovação,C30
+P079,Controladoria,MÉDIA DE PROPOSTAS RECEBIDAS POR COTAÇÃO,C31
+P080,Controladoria,COMPRAS EMERGENCIAIS,C32
+P081,Financeiro,CONTAS A PAGAR EM ABERTO (R$),C33
+P082,Operações,Qtde de pedidos,C36
+P083,Comercial,Taxa de compras emergenciais,C34
+P084,Compras,Tempo médio de aprovação do pedido,C35
+P085,Jurídico,Quantidade de pedidos de compra,C36
+P086,Jurídico,Ticket médio dos pedidos,C37
+P087,Jurídico,Qtd de cotações,C38
+P088,Compras,Número de notas com divergência,C39
+P089,Operações,Tx de emergenciais,C40

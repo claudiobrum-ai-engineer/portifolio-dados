@@ -1,0 +1,90 @@
+id_pedido,area_solicitante,indicador_solicitado
+P001,Operações,TICKET MÉDIO DO PEDIDO DE COMPRA
+P002,Jurídico,Ticket médio de PO
+P003,Controladoria,Qtd de NFs com divergência
+P004,Diretoria,Pedidos aguardando aprovação
+P005,Financeiro,Tempo médio para cotar
+P006,Diretoria,Propostas por cotação (média)
+P007,Financeiro,PMP (prazo médio de pagamento)
+P008,Operações,Percentual de cancelamento de pedidos
+P009,Compras,Custo médio por pedido processado
+P010,Compras,OTD (ENTREGA NO PRAZO)
+P011,Jurídico,Valor comprado total
+P012,Operações,Contratos ativos
+P013,Compras,Percentual comprado com os 10 maiores fornecedores
+P014,Compras,Qtd de contratos vigentes
+P015,Financeiro,Total de NF recebidas
+P016,Operações,Vlr comprado fora de contrato
+P017,Compras,Quantidade de fornecedores ativos
+P018,Diretoria,Tx de cancelamento
+P019,Comercial,Qtd de fornecedores ativos
+P020,Diretoria,Prazo médio de aprovação de pedidos
+P021,Operações,Valor médio de desconto obtido
+P022,Financeiro,Número de pedidos em aprovação
+P023,Jurídico,Número de contratos a vencer em 90 dias
+P024,Jurídico,PERCENTUAL DE DIVERGÊNCIA DE NOTAS FISCAIS
+P025,Diretoria,Qtd de NFs recebidas
+P026,Compras,Prazo médio de cotação
+P027,Diretoria,Taxa de cancelamento de pedidos
+P028,Jurídico,Contratos vigentes
+P029,Compras,Número de fornecedores ativos
+P030,Diretoria,VLR EM ABERTO A PAGAR
+P031,Compras,Número de notas fiscais recebidas
+P032,Comercial,Compras fora de contrato (R$)
+P033,Controladoria,ECONOMIA PERCENTUAL SOBRE PREÇO DE REFERÊNCIA
+P034,Comercial,Tempo médio de pagamento
+P035,Operações,NÚMERO DE COTAÇÕES REALIZADAS
+P036,Comercial,Percentual de economia sobre referência
+P037,Compras,Lead time de fornecedor
+P038,Compras,Qtd de fornecedores novos
+P039,Diretoria,Fornecedores novos no período
+P040,Operações,LEAD TIME DE COTAÇÃO
+P041,Compras,Saving em negociação
+P042,Comercial,QTD DE COMPRAS EMERGENCIAIS
+P043,Compras,Número de contratos vigentes
+P044,Compras,Desconto médio obtido
+P045,Operações,Pedidos emergenciais
+P046,Compras,Taxa de divergência de nota fiscal
+P047,Compras,Número de compras emergenciais
+P048,Jurídico,VLR TOTAL DE COMPRAS
+P049,Controladoria,Percentual de compras emergenciais
+P050,Operações,Prazo médio de entrega
+P051,Compras,Tx de atraso de entrega
+P052,Compras,QTD DE CONTRATOS A VENCER EM 90 DIAS
+P053,Diretoria,% MÉDIO DE DESCONTO OBTIDO
+P054,Controladoria,Notas fiscais recebidas
+P055,Financeiro,Percentual de pedidos entregues no prazo
+P056,Compras,MÉDIA DE PROPOSTAS POR COTAÇÃO
+P057,Diretoria,Custo médio de processamento por pedido
+P058,Comercial,ECONOMIA OBTIDA EM NEGOCIAÇÃO
+P059,Controladoria,Qtd de itens comprados sem cotação
+P060,Controladoria,Tx de divergência de NF
+P061,Diretoria,Custo médio do pedido processado
+P062,Controladoria,Valor comprado fora de contrato
+P063,Controladoria,Pedidos pendentes de aprovação
+P064,Compras,% de entregas no prazo
+P065,Operações,Número de itens comprados sem cotação
+P066,Comercial,TAXA DE ENTREGA NO PRAZO
+P067,Financeiro,VALOR MÉDIO POR PEDIDO DE COMPRA
+P068,Controladoria,Percentual de entregas atrasadas
+P069,Jurídico,% de compras nos top 10 fornecedores
+P070,Jurídico,LEAD TIME DE APROVAÇÃO
+P071,Controladoria,Número de POs
+P072,Financeiro,% de saving sobre preço de referência
+P073,Compras,NF divergentes
+P074,Compras,DESCONTO MÉDIO CONSEGUIDO
+P075,Compras,TAXA DE ATRASO DE ENTREGA
+P076,Compras,Valor total comprado
+P077,Jurídico,Total comprado sem contrato
+P078,Comercial,Qtd de pedidos aguardando aprovação
+P079,Controladoria,MÉDIA DE PROPOSTAS RECEBIDAS POR COTAÇÃO
+P080,Controladoria,COMPRAS EMERGENCIAIS
+P081,Financeiro,CONTAS A PAGAR EM ABERTO (R$)
+P082,Operações,Qtde de pedidos
+P083,Comercial,Taxa de compras emergenciais
+P084,Compras,Tempo médio de aprovação do pedido
+P085,Jurídico,Quantidade de pedidos de compra
+P086,Jurídico,Ticket médio dos pedidos
+P087,Jurídico,Qtd de cotações
+P088,Compras,Número de notas com divergência
+P089,Operações,Tx de emergenciais

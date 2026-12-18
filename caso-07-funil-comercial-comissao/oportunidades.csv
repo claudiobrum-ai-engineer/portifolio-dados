@@ -1,0 +1,1813 @@
+id,vendedor,origem,etapa_atual,criado_em,fechado_em,valor
+OP0001,Ana,Indicação,Fechado,2026-02-27,2026-04-04,3450.0
+OP0002,Ana,Indicação,Fechado,2026-11-18,2026-12-12,5390.0
+OP0003,Ana,Indicação,Fechado,2026-03-16,2026-04-14,3610.0
+OP0004,Ana,Prospecção ativa,Oportunidade,2026-10-05,,6420.0
+OP0005,Ana,Prospecção ativa,Lead,2026-02-14,,9520.0
+OP0006,Ana,Indicação,Proposta,2026-02-13,,4150.0
+OP0007,Ana,Prospecção ativa,Oportunidade,2026-05-23,,9270.0
+OP0008,Ana,Indicação,Fechado,2026-12-01,2026-12-11,7270.0
+OP0009,Ana,Site,Fechado,2026-08-16,2026-09-20,6120.0
+OP0010,Ana,Evento,Fechado,2026-07-16,2026-08-25,10510.0
+OP0011,Ana,Indicação,Oportunidade,2026-09-06,,6130.0
+OP0012,Ana,Prospecção ativa,Oportunidade,2026-09-16,,4080.0
+OP0013,Ana,Indicação,Oportunidade,2026-04-05,,9750.0
+OP0014,Ana,Prospecção ativa,Lead,2026-06-24,,8360.0
+OP0015,Ana,Prospecção ativa,Lead,2026-05-03,,7460.0
+OP0016,Ana,Indicação,Lead,2026-10-16,,6240.0
+OP0017,Ana,Evento,Fechado,2026-07-10,2026-09-04,11430.0
+OP0018,Ana,Site,Lead,2026-11-15,,3390.0
+OP0019,Ana,Site,Lead,2026-04-02,,9230.0
+OP0020,Ana,Prospecção ativa,Proposta,2026-05-12,,6540.0
+OP0021,Ana,Site,Oportunidade,2026-05-20,,6430.0
+OP0022,Ana,Indicação,Oportunidade,2026-01-24,,8900.0
+OP0023,Ana,Prospecção ativa,Lead,2026-04-29,,9760.0
+OP0024,Ana,Prospecção ativa,Proposta,2026-08-23,,11200.0
+OP0025,Ana,Prospecção ativa,Lead,2026-08-29,,4960.0
+OP0026,Ana,Indicação,Fechado,2026-05-16,2026-06-16,4110.0
+OP0027,Ana,Evento,Proposta,2026-03-17,,14660.0
+OP0028,Ana,Evento,Lead,2026-12-09,,8980.0
+OP0029,Ana,Site,Lead,2026-12-02,,4690.0
+OP0030,Ana,Site,Oportunidade,2026-09-23,,3000.0
+OP0031,Ana,Indicação,Lead,2026-05-29,,10390.0
+OP0032,Ana,Indicação,Fechado,2026-01-01,2026-01-24,5250.0
+OP0033,Ana,Site,Fechado,2026-06-01,2026-07-14,8100.0
+OP0034,Ana,Site,Fechado,2026-02-01,2026-02-27,6550.0
+OP0035,Ana,Site,Oportunidade,2026-09-28,,3740.0
+OP0036,Ana,Indicação,Lead,2026-08-11,,4220.0
+OP0037,Ana,Indicação,Lead,2026-07-27,,13190.0
+OP0038,Ana,Prospecção ativa,Proposta,2026-03-16,,6660.0
+OP0039,Ana,Indicação,Proposta,2026-01-11,,6570.0
+OP0040,Ana,Site,Lead,2026-06-06,,3670.0
+OP0041,Ana,Evento,Oportunidade,2026-02-15,,13860.0
+OP0042,Ana,Prospecção ativa,Proposta,2026-10-10,,6710.0
+OP0043,Ana,Prospecção ativa,Lead,2026-08-10,,15710.0
+OP0044,Ana,Site,Lead,2026-08-03,,17410.0
+OP0045,Ana,Prospecção ativa,Fechado,2026-05-20,2026-06-04,21460.0
+OP0046,Ana,Site,Oportunidade,2026-05-24,,15910.0
+OP0047,Ana,Site,Lead,2026-07-28,,10020.0
+OP0048,Ana,Prospecção ativa,Lead,2026-07-14,,4500.0
+OP0049,Ana,Indicação,Oportunidade,2026-06-22,,7840.0
+OP0050,Ana,Prospecção ativa,Lead,2026-02-21,,4840.0
+OP0051,Ana,Site,Lead,2026-06-02,,11520.0
+OP0052,Ana,Evento,Lead,2026-01-23,,7920.0
+OP0053,Ana,Indicação,Lead,2026-04-08,,11020.0
+OP0054,Ana,Site,Proposta,2026-10-02,,4650.0
+OP0055,Ana,Evento,Lead,2026-01-16,,10270.0
+OP0056,Ana,Site,Fechado,2026-05-20,2026-07-11,6430.0
+OP0057,Ana,Indicação,Oportunidade,2026-01-26,,3360.0
+OP0058,Ana,Prospecção ativa,Oportunidade,2026-07-01,,6710.0
+OP0059,Ana,Indicação,Lead,2026-03-03,,5700.0
+OP0060,Ana,Indicação,Proposta,2026-08-26,,9460.0
+OP0061,Ana,Indicação,Lead,2026-02-04,,5080.0
+OP0062,Ana,Indicação,Lead,2026-04-21,,3470.0
+OP0063,Ana,Prospecção ativa,Lead,2026-04-15,,8810.0
+OP0064,Ana,Prospecção ativa,Proposta,2026-08-02,,7750.0
+OP0065,Ana,Evento,Lead,2026-09-03,,13110.0
+OP0066,Ana,Indicação,Fechado,2026-10-06,2026-12-03,14400.0
+OP0067,Ana,Prospecção ativa,Oportunidade,2026-03-14,,10900.0
+OP0068,Ana,Prospecção ativa,Oportunidade,2026-03-29,,14990.0
+OP0069,Ana,Site,Lead,2026-03-14,,10300.0
+OP0070,Ana,Site,Oportunidade,2026-12-01,,5160.0
+OP0071,Ana,Site,Proposta,2026-12-11,,6840.0
+OP0072,Ana,Site,Lead,2026-03-29,,13480.0
+OP0073,Ana,Evento,Lead,2026-01-04,,7100.0
+OP0074,Ana,Indicação,Lead,2026-07-20,,4520.0
+OP0075,Ana,Site,Fechado,2026-06-19,2026-06-28,3840.0
+OP0076,Ana,Evento,Fechado,2026-02-22,2026-03-02,4330.0
+OP0077,Ana,Prospecção ativa,Lead,2026-01-14,,6210.0
+OP0078,Ana,Indicação,Oportunidade,2026-11-16,,11500.0
+OP0079,Ana,Indicação,Fechado,2026-05-03,2026-07-01,6930.0
+OP0080,Ana,Prospecção ativa,Oportunidade,2026-08-13,,10950.0
+OP0081,Ana,Indicação,Lead,2026-06-24,,7680.0
+OP0082,Ana,Site,Oportunidade,2026-09-18,,8570.0
+OP0083,Ana,Prospecção ativa,Lead,2026-11-20,,6420.0
+OP0084,Ana,Prospecção ativa,Proposta,2026-06-09,,7070.0
+OP0085,Ana,Indicação,Oportunidade,2026-04-04,,8540.0
+OP0086,Ana,Site,Lead,2026-08-29,,15680.0
+OP0087,Ana,Evento,Proposta,2026-04-02,,7360.0
+OP0088,Ana,Prospecção ativa,Proposta,2026-09-21,,3860.0
+OP0089,Ana,Evento,Oportunidade,2026-12-03,,5390.0
+OP0090,Ana,Prospecção ativa,Oportunidade,2026-02-04,,6640.0
+OP0091,Ana,Evento,Oportunidade,2026-11-05,,4990.0
+OP0092,Ana,Site,Lead,2026-08-18,,5500.0
+OP0093,Ana,Prospecção ativa,Proposta,2026-01-15,,5890.0
+OP0094,Ana,Site,Oportunidade,2026-07-10,,10890.0
+OP0095,Ana,Site,Oportunidade,2026-03-24,,5060.0
+OP0096,Ana,Prospecção ativa,Oportunidade,2026-07-12,,8160.0
+OP0097,Ana,Site,Lead,2026-05-11,,11470.0
+OP0098,Ana,Site,Proposta,2026-11-02,,4930.0
+OP0099,Ana,Prospecção ativa,Lead,2026-10-02,,4140.0
+OP0100,Ana,Prospecção ativa,Oportunidade,2026-09-09,,2550.0
+OP0101,Ana,Site,Oportunidade,2026-11-27,,13010.0
+OP0102,Ana,Site,Proposta,2026-11-15,,7080.0
+OP0103,Ana,Site,Oportunidade,2026-11-12,,6440.0
+OP0104,Ana,Indicação,Lead,2026-01-18,,8420.0
+OP0105,Ana,Prospecção ativa,Lead,2026-05-21,,12070.0
+OP0106,Ana,Indicação,Lead,2026-05-02,,9720.0
+OP0107,Ana,Prospecção ativa,Lead,2026-02-22,,8170.0
+OP0108,Ana,Evento,Proposta,2026-08-09,,6910.0
+OP0109,Ana,Site,Fechado,2026-03-02,2026-04-17,10830.0
+OP0110,Ana,Prospecção ativa,Lead,2026-05-01,,9880.0
+OP0111,Ana,Site,Oportunidade,2026-11-29,,7560.0
+OP0112,Ana,Site,Oportunidade,2026-12-05,,6360.0
+OP0113,Ana,Site,Lead,2026-05-25,,9200.0
+OP0114,Ana,Prospecção ativa,Proposta,2026-01-08,,12440.0
+OP0115,Ana,Site,Lead,2026-07-30,,6070.0
+OP0116,Ana,Site,Fechado,2026-02-22,2026-04-15,4660.0
+OP0117,Ana,Indicação,Oportunidade,2026-07-28,,2820.0
+OP0118,Ana,Prospecção ativa,Fechado,2026-02-23,2026-04-20,11390.0
+OP0119,Ana,Indicação,Fechado,2026-06-28,2026-07-29,8540.0
+OP0120,Ana,Site,Lead,2026-03-28,,7050.0
+OP0121,Ana,Evento,Lead,2026-07-08,,19880.0
+OP0122,Ana,Prospecção ativa,Lead,2026-05-12,,9290.0
+OP0123,Ana,Indicação,Lead,2026-01-05,,6920.0
+OP0124,Ana,Indicação,Oportunidade,2026-08-11,,8460.0
+OP0125,Ana,Prospecção ativa,Lead,2026-11-16,,13120.0
+OP0126,Ana,Site,Oportunidade,2026-03-12,,6000.0
+OP0127,Ana,Evento,Oportunidade,2026-11-18,,10300.0
+OP0128,Ana,Site,Proposta,2026-11-22,,7120.0
+OP0129,Ana,Site,Lead,2026-03-11,,9480.0
+OP0130,Ana,Indicação,Oportunidade,2026-11-04,,7190.0
+OP0131,Ana,Indicação,Oportunidade,2026-08-06,,9780.0
+OP0132,Ana,Prospecção ativa,Proposta,2026-12-12,,12960.0
+OP0133,Ana,Indicação,Lead,2026-04-25,,9930.0
+OP0134,Ana,Evento,Proposta,2026-03-05,,3000.0
+OP0135,Ana,Site,Lead,2026-07-27,,11930.0
+OP0136,Ana,Prospecção ativa,Lead,2026-04-16,,7210.0
+OP0137,Ana,Prospecção ativa,Oportunidade,2026-12-06,,14890.0
+OP0138,Ana,Site,Lead,2026-06-03,,6200.0
+OP0139,Ana,Evento,Oportunidade,2026-06-03,,10120.0
+OP0140,Ana,Site,Oportunidade,2026-04-02,,10740.0
+OP0141,Ana,Site,Oportunidade,2026-04-03,,3450.0
+OP0142,Ana,Evento,Proposta,2026-11-04,,8050.0
+OP0143,Ana,Evento,Proposta,2026-02-03,,18470.0
+OP0144,Ana,Site,Lead,2026-08-16,,8880.0
+OP0145,Ana,Evento,Proposta,2026-09-07,,8660.0
+OP0146,Ana,Indicação,Fechado,2026-07-30,2026-08-19,4600.0
+OP0147,Ana,Indicação,Lead,2026-01-19,,6820.0
+OP0148,Ana,Indicação,Fechado,2026-03-16,2026-05-10,20210.0
+OP0149,Ana,Prospecção ativa,Oportunidade,2026-05-15,,5520.0
+OP0150,Ana,Evento,Proposta,2026-06-26,,5990.0
+OP0151,Ana,Prospecção ativa,Lead,2026-02-27,,5550.0
+OP0152,Ana,Evento,Lead,2026-10-03,,8660.0
+OP0153,Ana,Indicação,Lead,2026-04-27,,2670.0
+OP0154,Ana,Prospecção ativa,Proposta,2026-09-20,,14010.0
+OP0155,Ana,Indicação,Lead,2026-08-06,,4930.0
+OP0156,Ana,Site,Lead,2026-09-28,,8990.0
+OP0157,Ana,Site,Oportunidade,2026-02-15,,3280.0
+OP0158,Ana,Prospecção ativa,Proposta,2026-02-22,,10420.0
+OP0159,Ana,Indicação,Lead,2026-04-19,,2950.0
+OP0160,Ana,Prospecção ativa,Lead,2026-05-25,,5060.0
+OP0161,Ana,Indicação,Oportunidade,2026-04-30,,6390.0
+OP0162,Ana,Site,Lead,2026-06-22,,6180.0
+OP0163,Ana,Prospecção ativa,Oportunidade,2026-07-31,,5280.0
+OP0164,Ana,Site,Proposta,2026-02-21,,5570.0
+OP0165,Ana,Site,Oportunidade,2026-09-05,,9630.0
+OP0166,Ana,Indicação,Proposta,2026-11-16,,10370.0
+OP0167,Ana,Site,Proposta,2026-04-07,,5710.0
+OP0168,Ana,Prospecção ativa,Proposta,2026-01-21,,6540.0
+OP0169,Ana,Indicação,Fechado,2026-06-28,2026-08-22,4870.0
+OP0170,Ana,Prospecção ativa,Lead,2026-12-16,,3990.0
+OP0171,Ana,Site,Lead,2026-05-17,,14040.0
+OP0172,Ana,Indicação,Lead,2026-10-17,,6150.0
+OP0173,Ana,Prospecção ativa,Lead,2026-12-08,,8840.0
+OP0174,Ana,Prospecção ativa,Lead,2026-07-19,,20090.0
+OP0175,Ana,Indicação,Lead,2026-06-07,,8470.0
+OP0176,Ana,Indicação,Proposta,2026-08-19,,9620.0
+OP0177,Ana,Site,Oportunidade,2026-10-01,,7220.0
+OP0178,Ana,Indicação,Proposta,2026-09-04,,6450.0
+OP0179,Ana,Site,Lead,2026-11-05,,4520.0
+OP0180,Ana,Evento,Proposta,2026-09-09,,12600.0
+OP0181,Ana,Site,Fechado,2026-04-03,2026-06-01,10130.0
+OP0182,Ana,Indicação,Lead,2026-08-15,,17790.0
+OP0183,Ana,Indicação,Lead,2026-11-20,,13890.0
+OP0184,Ana,Prospecção ativa,Lead,2026-03-14,,4690.0
+OP0185,Ana,Site,Oportunidade,2026-11-25,,13210.0
+OP0186,Ana,Indicação,Fechado,2026-03-28,2026-05-26,13530.0
+OP0187,Ana,Indicação,Lead,2026-06-07,,7480.0
+OP0188,Ana,Site,Lead,2026-04-04,,8460.0
+OP0189,Ana,Evento,Lead,2026-01-29,,9120.0
+OP0190,Ana,Prospecção ativa,Oportunidade,2026-01-13,,2720.0
+OP0191,Ana,Evento,Fechado,2026-10-21,2026-10-30,3780.0
+OP0192,Ana,Indicação,Fechado,2026-06-13,2026-07-01,12470.0
+OP0193,Ana,Evento,Oportunidade,2026-02-16,,7860.0
+OP0194,Ana,Site,Lead,2026-07-02,,5860.0
+OP0195,Ana,Evento,Lead,2026-11-08,,6990.0
+OP0196,Ana,Prospecção ativa,Oportunidade,2026-07-31,,18320.0
+OP0197,Ana,Site,Fechado,2026-03-20,2026-05-14,4940.0
+OP0198,Ana,Site,Oportunidade,2026-07-21,,12350.0
+OP0199,Ana,Site,Oportunidade,2026-12-04,,4550.0
+OP0200,Ana,Indicação,Proposta,2026-11-23,,7620.0
+OP0201,Ana,Prospecção ativa,Oportunidade,2026-01-10,,9290.0
+OP0202,Ana,Evento,Fechado,2026-08-29,2026-10-12,4710.0
+OP0203,Ana,Indicação,Lead,2026-12-14,,7810.0
+OP0204,Ana,Evento,Lead,2026-11-03,,8580.0
+OP0205,Ana,Indicação,Proposta,2026-02-11,,14350.0
+OP0206,Ana,Site,Oportunidade,2026-08-14,,4470.0
+OP0207,Ana,Indicação,Lead,2026-03-24,,7690.0
+OP0208,Ana,Indicação,Lead,2026-05-09,,3830.0
+OP0209,Ana,Indicação,Lead,2026-08-08,,5800.0
+OP0210,Ana,Prospecção ativa,Lead,2026-07-23,,8830.0
+OP0211,Ana,Site,Proposta,2026-11-21,,2540.0
+OP0212,Ana,Site,Fechado,2026-07-20,2026-09-06,6950.0
+OP0213,Ana,Prospecção ativa,Oportunidade,2026-10-14,,12870.0
+OP0214,Ana,Indicação,Lead,2026-03-19,,11380.0
+OP0215,Ana,Evento,Oportunidade,2026-08-09,,7990.0
+OP0216,Ana,Indicação,Lead,2026-07-01,,6230.0
+OP0217,Ana,Prospecção ativa,Proposta,2026-02-22,,8390.0
+OP0218,Ana,Prospecção ativa,Proposta,2026-06-27,,8250.0
+OP0219,Ana,Prospecção ativa,Oportunidade,2026-02-13,,17500.0
+OP0220,Ana,Site,Oportunidade,2026-06-24,,6610.0
+OP0221,Ana,Prospecção ativa,Fechado,2026-03-04,2026-03-27,4770.0
+OP0222,Ana,Prospecção ativa,Lead,2026-05-22,,16240.0
+OP0223,Ana,Indicação,Lead,2026-06-15,,4340.0
+OP0224,Ana,Site,Lead,2026-04-09,,8480.0
+OP0225,Ana,Prospecção ativa,Oportunidade,2026-06-03,,6610.0
+OP0226,Ana,Indicação,Lead,2026-11-11,,18240.0
+OP0227,Ana,Site,Oportunidade,2026-06-30,,4520.0
+OP0228,Ana,Prospecção ativa,Oportunidade,2026-04-16,,14040.0
+OP0229,Ana,Site,Oportunidade,2026-01-26,,6630.0
+OP0230,Ana,Prospecção ativa,Oportunidade,2026-08-28,,7220.0
+OP0231,Ana,Indicação,Fechado,2026-04-27,2026-06-20,12460.0
+OP0232,Ana,Site,Lead,2026-06-23,,12620.0
+OP0233,Ana,Prospecção ativa,Lead,2026-02-19,,8020.0
+OP0234,Ana,Site,Oportunidade,2026-05-02,,8000.0
+OP0235,Ana,Indicação,Proposta,2026-12-06,,11700.0
+OP0236,Ana,Indicação,Fechado,2026-10-05,2026-11-05,13980.0
+OP0237,Ana,Indicação,Fechado,2026-09-02,2026-09-29,5950.0
+OP0238,Ana,Indicação,Lead,2026-02-17,,12720.0
+OP0239,Ana,Site,Fechado,2026-02-14,2026-03-12,6890.0
+OP0240,Ana,Evento,Lead,2026-04-25,,11700.0
+OP0241,Ana,Evento,Oportunidade,2026-05-26,,8370.0
+OP0242,Ana,Site,Oportunidade,2026-09-23,,8360.0
+OP0243,Ana,Evento,Proposta,2026-03-22,,3690.0
+OP0244,Ana,Site,Lead,2026-04-15,,5090.0
+OP0245,Ana,Site,Fechado,2026-08-06,2026-09-27,4690.0
+OP0246,Ana,Prospecção ativa,Lead,2026-03-18,,6280.0
+OP0247,Ana,Evento,Proposta,2026-04-18,,10140.0
+OP0248,Ana,Indicação,Lead,2026-08-10,,4800.0
+OP0249,Ana,Prospecção ativa,Lead,2026-09-21,,7130.0
+OP0250,Ana,Prospecção ativa,Lead,2026-04-10,,6440.0
+OP0251,Ana,Indicação,Lead,2026-09-18,,11610.0
+OP0252,Ana,Indicação,Lead,2026-05-12,,15190.0
+OP0253,Ana,Prospecção ativa,Lead,2026-02-07,,21060.0
+OP0254,Ana,Site,Oportunidade,2026-11-23,,10430.0
+OP0255,Ana,Indicação,Fechado,2026-02-28,2026-04-05,7920.0
+OP0256,Ana,Prospecção ativa,Oportunidade,2026-04-08,,3500.0
+OP0257,Ana,Evento,Fechado,2026-07-17,2026-08-01,6620.0
+OP0258,Ana,Evento,Lead,2026-09-17,,5340.0
+OP0259,Ana,Site,Fechado,2026-02-21,2026-03-14,4930.0
+OP0260,Ana,Indicação,Lead,2026-02-05,,10530.0
+OP0261,Ana,Indicação,Lead,2026-05-28,,5450.0
+OP0262,Ana,Site,Proposta,2026-07-07,,7790.0
+OP0263,Ana,Evento,Lead,2026-02-28,,8350.0
+OP0264,Ana,Site,Lead,2026-11-27,,17650.0
+OP0265,Bruno,Indicação,Oportunidade,2026-03-08,,10230.0
+OP0266,Bruno,Prospecção ativa,Oportunidade,2026-10-12,,9490.0
+OP0267,Bruno,Site,Fechado,2026-08-24,2026-10-11,2870.0
+OP0268,Bruno,Indicação,Oportunidade,2026-11-05,,18560.0
+OP0269,Bruno,Prospecção ativa,Oportunidade,2026-02-01,,4170.0
+OP0270,Bruno,Site,Lead,2026-03-27,,4690.0
+OP0271,Bruno,Site,Lead,2026-04-17,,3360.0
+OP0272,Bruno,Indicação,Lead,2026-02-02,,14110.0
+OP0273,Bruno,Indicação,Lead,2026-09-25,,5300.0
+OP0274,Bruno,Site,Oportunidade,2026-05-22,,4750.0
+OP0275,Bruno,Prospecção ativa,Oportunidade,2026-05-15,,5870.0
+OP0276,Bruno,Evento,Lead,2026-11-11,,4350.0
+OP0277,Bruno,Indicação,Proposta,2026-11-19,,6560.0
+OP0278,Bruno,Evento,Oportunidade,2026-07-08,,5900.0
+OP0279,Bruno,Evento,Lead,2026-05-16,,7270.0
+OP0280,Bruno,Indicação,Fechado,2026-10-27,2026-11-05,7300.0
+OP0281,Bruno,Indicação,Fechado,2026-05-23,2026-06-29,9990.0
+OP0282,Bruno,Site,Oportunidade,2026-07-08,,10900.0
+OP0283,Bruno,Indicação,Oportunidade,2026-09-15,,5360.0
+OP0284,Bruno,Evento,Oportunidade,2026-10-07,,11160.0
+OP0285,Bruno,Evento,Oportunidade,2026-01-25,,8080.0
+OP0286,Bruno,Indicação,Oportunidade,2026-01-22,,19380.0
+OP0287,Bruno,Evento,Fechado,2026-01-29,2026-03-14,8980.0
+OP0288,Bruno,Indicação,Lead,2026-06-12,,6420.0
+OP0289,Bruno,Prospecção ativa,Oportunidade,2026-10-01,,6790.0
+OP0290,Bruno,Prospecção ativa,Oportunidade,2026-10-12,,15160.0
+OP0291,Bruno,Prospecção ativa,Lead,2026-02-16,,12680.0
+OP0292,Bruno,Indicação,Oportunidade,2026-02-10,,6000.0
+OP0293,Bruno,Prospecção ativa,Proposta,2026-11-06,,11260.0
+OP0294,Bruno,Site,Lead,2026-08-08,,23490.0
+OP0295,Bruno,Site,Lead,2026-07-08,,9760.0
+OP0296,Bruno,Prospecção ativa,Oportunidade,2026-07-04,,9630.0
+OP0297,Bruno,Site,Oportunidade,2026-04-27,,12000.0
+OP0298,Bruno,Indicação,Fechado,2026-07-19,2026-08-01,5830.0
+OP0299,Bruno,Indicação,Oportunidade,2026-10-05,,10950.0
+OP0300,Bruno,Site,Lead,2026-01-31,,13810.0
+OP0301,Bruno,Indicação,Oportunidade,2026-04-29,,6910.0
+OP0302,Bruno,Indicação,Oportunidade,2026-07-18,,6360.0
+OP0303,Bruno,Site,Lead,2026-09-08,,4910.0
+OP0304,Bruno,Indicação,Proposta,2026-11-17,,4650.0
+OP0305,Bruno,Indicação,Fechado,2026-06-27,2026-08-03,5350.0
+OP0306,Bruno,Indicação,Oportunidade,2026-03-03,,4750.0
+OP0307,Bruno,Indicação,Oportunidade,2026-06-22,,7700.0
+OP0308,Bruno,Indicação,Lead,2026-02-05,,7790.0
+OP0309,Bruno,Site,Lead,2026-03-26,,9040.0
+OP0310,Bruno,Indicação,Fechado,2026-08-02,2026-09-07,5080.0
+OP0311,Bruno,Evento,Lead,2026-07-23,,4510.0
+OP0312,Bruno,Prospecção ativa,Oportunidade,2026-04-17,,5890.0
+OP0313,Bruno,Site,Lead,2026-06-16,,8760.0
+OP0314,Bruno,Prospecção ativa,Oportunidade,2026-08-07,,8180.0
+OP0315,Bruno,Evento,Lead,2026-06-27,,9140.0
+OP0316,Bruno,Indicação,Lead,2026-06-17,,3120.0
+OP0317,Bruno,Indicação,Proposta,2026-01-17,,11370.0
+OP0318,Bruno,Indicação,Lead,2026-09-20,,6570.0
+OP0319,Bruno,Prospecção ativa,Lead,2026-06-18,,5520.0
+OP0320,Bruno,Site,Lead,2026-11-09,,8330.0
+OP0321,Bruno,Prospecção ativa,Lead,2026-10-31,,16640.0
+OP0322,Bruno,Site,Oportunidade,2026-02-21,,5320.0
+OP0323,Bruno,Prospecção ativa,Proposta,2026-06-13,,4230.0
+OP0324,Bruno,Indicação,Lead,2026-09-03,,10760.0
+OP0325,Bruno,Prospecção ativa,Fechado,2026-04-11,2026-05-27,9030.0
+OP0326,Bruno,Evento,Lead,2026-10-18,,11760.0
+OP0327,Bruno,Prospecção ativa,Lead,2026-08-11,,11040.0
+OP0328,Bruno,Indicação,Lead,2026-02-27,,8950.0
+OP0329,Bruno,Site,Lead,2026-04-24,,5350.0
+OP0330,Bruno,Prospecção ativa,Oportunidade,2026-03-16,,11080.0
+OP0331,Bruno,Site,Lead,2026-04-18,,14420.0
+OP0332,Bruno,Prospecção ativa,Oportunidade,2026-03-17,,16430.0
+OP0333,Bruno,Prospecção ativa,Proposta,2026-10-21,,4930.0
+OP0334,Bruno,Site,Oportunidade,2026-07-06,,7710.0
+OP0335,Bruno,Indicação,Oportunidade,2026-12-15,,12240.0
+OP0336,Bruno,Prospecção ativa,Lead,2026-02-05,,12280.0
+OP0337,Bruno,Site,Lead,2026-09-08,,16800.0
+OP0338,Bruno,Site,Oportunidade,2026-05-09,,5880.0
+OP0339,Bruno,Prospecção ativa,Lead,2026-11-26,,16420.0
+OP0340,Bruno,Prospecção ativa,Oportunidade,2026-06-28,,17650.0
+OP0341,Bruno,Site,Lead,2026-03-18,,6440.0
+OP0342,Bruno,Site,Proposta,2026-12-14,,4810.0
+OP0343,Bruno,Prospecção ativa,Lead,2026-07-10,,3080.0
+OP0344,Bruno,Prospecção ativa,Oportunidade,2026-01-14,,3890.0
+OP0345,Bruno,Indicação,Oportunidade,2026-09-20,,4470.0
+OP0346,Bruno,Site,Proposta,2026-08-27,,3450.0
+OP0347,Bruno,Indicação,Oportunidade,2026-11-07,,9780.0
+OP0348,Bruno,Prospecção ativa,Proposta,2026-12-07,,7500.0
+OP0349,Bruno,Evento,Oportunidade,2026-01-05,,12990.0
+OP0350,Bruno,Prospecção ativa,Lead,2026-01-24,,13040.0
+OP0351,Bruno,Site,Proposta,2026-03-04,,7510.0
+OP0352,Bruno,Site,Lead,2026-10-17,,20800.0
+OP0353,Bruno,Prospecção ativa,Oportunidade,2026-07-04,,7970.0
+OP0354,Bruno,Evento,Proposta,2026-02-09,,3410.0
+OP0355,Bruno,Site,Lead,2026-01-24,,5120.0
+OP0356,Bruno,Site,Fechado,2026-08-14,2026-08-24,14270.0
+OP0357,Bruno,Prospecção ativa,Lead,2026-01-25,,6860.0
+OP0358,Bruno,Indicação,Oportunidade,2026-01-24,,11660.0
+OP0359,Bruno,Evento,Lead,2026-06-10,,6050.0
+OP0360,Bruno,Indicação,Lead,2026-01-24,,6420.0
+OP0361,Bruno,Indicação,Lead,2026-01-24,,14830.0
+OP0362,Bruno,Indicação,Fechado,2026-05-24,2026-06-07,9780.0
+OP0363,Bruno,Site,Oportunidade,2026-10-16,,9400.0
+OP0364,Bruno,Indicação,Lead,2026-09-13,,10080.0
+OP0365,Bruno,Prospecção ativa,Oportunidade,2026-05-12,,12550.0
+OP0366,Bruno,Prospecção ativa,Fechado,2026-08-16,2026-10-10,3140.0
+OP0367,Bruno,Prospecção ativa,Proposta,2026-11-20,,5620.0
+OP0368,Bruno,Prospecção ativa,Lead,2026-04-29,,17130.0
+OP0369,Bruno,Evento,Oportunidade,2026-10-28,,6980.0
+OP0370,Bruno,Evento,Lead,2026-01-28,,5190.0
+OP0371,Bruno,Indicação,Oportunidade,2026-07-23,,8610.0
+OP0372,Bruno,Site,Oportunidade,2026-01-11,,8820.0
+OP0373,Bruno,Evento,Oportunidade,2026-11-23,,16760.0
+OP0374,Bruno,Site,Proposta,2026-11-24,,18980.0
+OP0375,Bruno,Site,Oportunidade,2026-04-23,,16850.0
+OP0376,Bruno,Indicação,Oportunidade,2026-12-04,,7770.0
+OP0377,Bruno,Site,Oportunidade,2026-01-04,,14130.0
+OP0378,Bruno,Indicação,Lead,2026-03-04,,4360.0
+OP0379,Bruno,Site,Oportunidade,2026-01-15,,7030.0
+OP0380,Bruno,Prospecção ativa,Oportunidade,2026-11-23,,3420.0
+OP0381,Bruno,Indicação,Lead,2026-02-11,,17090.0
+OP0382,Bruno,Evento,Lead,2026-01-19,,6470.0
+OP0383,Bruno,Prospecção ativa,Oportunidade,2026-02-16,,4270.0
+OP0384,Bruno,Prospecção ativa,Proposta,2026-04-23,,3040.0
+OP0385,Bruno,Site,Oportunidade,2026-06-11,,5670.0
+OP0386,Bruno,Indicação,Lead,2026-08-24,,5300.0
+OP0387,Bruno,Site,Oportunidade,2026-04-22,,10640.0
+OP0388,Bruno,Site,Lead,2026-11-04,,4240.0
+OP0389,Bruno,Site,Lead,2026-11-02,,16970.0
+OP0390,Bruno,Indicação,Fechado,2026-06-20,2026-08-10,3650.0
+OP0391,Bruno,Indicação,Lead,2026-02-20,,8190.0
+OP0392,Bruno,Evento,Lead,2026-04-13,,5850.0
+OP0393,Bruno,Indicação,Lead,2026-09-24,,2350.0
+OP0394,Bruno,Prospecção ativa,Oportunidade,2026-06-14,,4980.0
+OP0395,Bruno,Site,Fechado,2026-02-13,2026-03-07,6740.0
+OP0396,Bruno,Prospecção ativa,Lead,2026-01-31,,2920.0
+OP0397,Bruno,Indicação,Lead,2026-09-18,,12690.0
+OP0398,Bruno,Indicação,Fechado,2026-09-16,2026-11-01,31750.0
+OP0399,Bruno,Site,Lead,2026-05-14,,18310.0
+OP0400,Bruno,Prospecção ativa,Proposta,2026-06-27,,4660.0
+OP0401,Bruno,Site,Lead,2026-09-23,,10360.0
+OP0402,Bruno,Evento,Lead,2026-02-10,,5800.0
+OP0403,Bruno,Evento,Lead,2026-03-14,,11670.0
+OP0404,Bruno,Indicação,Lead,2026-04-16,,3750.0
+OP0405,Bruno,Indicação,Oportunidade,2026-07-29,,14900.0
+OP0406,Bruno,Prospecção ativa,Proposta,2026-04-16,,3840.0
+OP0407,Bruno,Indicação,Lead,2026-10-12,,5180.0
+OP0408,Bruno,Evento,Oportunidade,2026-05-02,,11780.0
+OP0409,Bruno,Site,Lead,2026-03-31,,8070.0
+OP0410,Bruno,Prospecção ativa,Oportunidade,2026-05-04,,7560.0
+OP0411,Bruno,Prospecção ativa,Oportunidade,2026-10-03,,7630.0
+OP0412,Bruno,Prospecção ativa,Lead,2026-11-22,,4480.0
+OP0413,Bruno,Prospecção ativa,Oportunidade,2026-09-11,,7030.0
+OP0414,Bruno,Indicação,Lead,2026-08-30,,5870.0
+OP0415,Bruno,Site,Lead,2026-06-02,,15780.0
+OP0416,Bruno,Evento,Proposta,2026-03-12,,16460.0
+OP0417,Bruno,Indicação,Lead,2026-08-14,,9450.0
+OP0418,Bruno,Prospecção ativa,Oportunidade,2026-07-30,,4360.0
+OP0419,Bruno,Indicação,Lead,2026-07-14,,16660.0
+OP0420,Bruno,Site,Lead,2026-09-01,,8300.0
+OP0421,Bruno,Prospecção ativa,Lead,2026-09-14,,4370.0
+OP0422,Bruno,Site,Oportunidade,2026-08-06,,6700.0
+OP0423,Bruno,Site,Lead,2026-06-09,,6010.0
+OP0424,Bruno,Evento,Fechado,2026-03-19,2026-05-05,5120.0
+OP0425,Bruno,Prospecção ativa,Oportunidade,2026-11-16,,6570.0
+OP0426,Bruno,Indicação,Proposta,2026-09-12,,7060.0
+OP0427,Bruno,Indicação,Lead,2026-08-08,,8340.0
+OP0428,Bruno,Prospecção ativa,Proposta,2026-07-18,,8730.0
+OP0429,Bruno,Indicação,Oportunidade,2026-06-05,,20040.0
+OP0430,Bruno,Indicação,Proposta,2026-11-26,,10290.0
+OP0431,Bruno,Site,Lead,2026-07-15,,4830.0
+OP0432,Bruno,Indicação,Fechado,2026-02-12,2026-04-13,6530.0
+OP0433,Bruno,Site,Proposta,2026-10-01,,12270.0
+OP0434,Bruno,Prospecção ativa,Lead,2026-07-06,,14900.0
+OP0435,Bruno,Prospecção ativa,Proposta,2026-11-04,,5170.0
+OP0436,Bruno,Site,Proposta,2026-06-04,,9800.0
+OP0437,Bruno,Prospecção ativa,Lead,2026-10-15,,3420.0
+OP0438,Bruno,Indicação,Lead,2026-09-15,,11340.0
+OP0439,Bruno,Site,Lead,2026-05-23,,13210.0
+OP0440,Bruno,Evento,Oportunidade,2026-02-01,,12840.0
+OP0441,Bruno,Indicação,Lead,2026-11-28,,6550.0
+OP0442,Bruno,Prospecção ativa,Proposta,2026-12-09,,5030.0
+OP0443,Bruno,Evento,Lead,2026-10-05,,9480.0
+OP0444,Bruno,Site,Lead,2026-12-16,,3600.0
+OP0445,Bruno,Indicação,Lead,2026-01-06,,5900.0
+OP0446,Bruno,Indicação,Fechado,2026-10-30,2026-12-01,8620.0
+OP0447,Bruno,Site,Lead,2026-01-17,,8230.0
+OP0448,Bruno,Indicação,Lead,2026-08-29,,6310.0
+OP0449,Bruno,Prospecção ativa,Proposta,2026-01-14,,11460.0
+OP0450,Bruno,Prospecção ativa,Proposta,2026-02-28,,7460.0
+OP0451,Bruno,Site,Oportunidade,2026-01-01,,5430.0
+OP0452,Bruno,Indicação,Lead,2026-05-01,,11750.0
+OP0453,Bruno,Site,Lead,2026-06-13,,6090.0
+OP0454,Bruno,Prospecção ativa,Lead,2026-07-17,,5350.0
+OP0455,Bruno,Indicação,Oportunidade,2026-09-19,,10010.0
+OP0456,Bruno,Indicação,Oportunidade,2026-08-14,,7410.0
+OP0457,Bruno,Evento,Oportunidade,2026-08-27,,4840.0
+OP0458,Bruno,Prospecção ativa,Proposta,2026-07-01,,4830.0
+OP0459,Bruno,Indicação,Lead,2026-11-27,,5400.0
+OP0460,Bruno,Site,Fechado,2026-04-06,2026-06-02,9220.0
+OP0461,Bruno,Evento,Lead,2026-04-05,,8180.0
+OP0462,Bruno,Indicação,Oportunidade,2026-08-04,,7170.0
+OP0463,Bruno,Evento,Lead,2026-07-17,,5380.0
+OP0464,Bruno,Site,Proposta,2026-07-07,,6960.0
+OP0465,Bruno,Prospecção ativa,Fechado,2026-09-23,2026-10-18,10300.0
+OP0466,Bruno,Indicação,Proposta,2026-04-19,,10230.0
+OP0467,Bruno,Indicação,Oportunidade,2026-06-14,,5060.0
+OP0468,Bruno,Indicação,Lead,2026-04-17,,13890.0
+OP0469,Bruno,Indicação,Oportunidade,2026-11-11,,2180.0
+OP0470,Bruno,Indicação,Lead,2026-06-29,,7960.0
+OP0471,Bruno,Evento,Oportunidade,2026-06-25,,3900.0
+OP0472,Bruno,Site,Oportunidade,2026-08-15,,6300.0
+OP0473,Bruno,Prospecção ativa,Lead,2026-01-27,,4290.0
+OP0474,Bruno,Site,Fechado,2026-02-06,2026-02-20,8360.0
+OP0475,Bruno,Indicação,Fechado,2026-05-09,2026-05-26,3500.0
+OP0476,Bruno,Prospecção ativa,Oportunidade,2026-07-02,,10730.0
+OP0477,Bruno,Site,Oportunidade,2026-08-31,,8760.0
+OP0478,Bruno,Evento,Oportunidade,2026-12-01,,10160.0
+OP0479,Bruno,Site,Proposta,2026-12-08,,10330.0
+OP0480,Bruno,Indicação,Oportunidade,2026-01-02,,3200.0
+OP0481,Bruno,Prospecção ativa,Lead,2026-01-29,,11540.0
+OP0482,Bruno,Evento,Lead,2026-08-23,,13770.0
+OP0483,Bruno,Evento,Oportunidade,2026-07-23,,16380.0
+OP0484,Bruno,Evento,Oportunidade,2026-02-26,,8890.0
+OP0485,Bruno,Indicação,Lead,2026-08-29,,9520.0
+OP0486,Bruno,Indicação,Fechado,2026-04-03,2026-05-17,11970.0
+OP0487,Bruno,Site,Lead,2026-09-15,,7340.0
+OP0488,Bruno,Site,Oportunidade,2026-04-12,,5400.0
+OP0489,Bruno,Site,Lead,2026-06-06,,5470.0
+OP0490,Bruno,Prospecção ativa,Oportunidade,2026-07-22,,4980.0
+OP0491,Bruno,Evento,Lead,2026-09-24,,13630.0
+OP0492,Bruno,Prospecção ativa,Lead,2026-10-16,,13860.0
+OP0493,Bruno,Prospecção ativa,Oportunidade,2026-07-24,,8810.0
+OP0494,Bruno,Evento,Lead,2026-10-31,,6420.0
+OP0495,Bruno,Evento,Oportunidade,2026-11-19,,11050.0
+OP0496,Bruno,Prospecção ativa,Fechado,2026-05-26,2026-07-07,3670.0
+OP0497,Bruno,Indicação,Lead,2026-03-22,,15590.0
+OP0498,Bruno,Site,Lead,2026-04-08,,7450.0
+OP0499,Bruno,Site,Oportunidade,2026-10-13,,5580.0
+OP0500,Bruno,Site,Lead,2026-07-17,,7950.0
+OP0501,Bruno,Indicação,Lead,2026-05-21,,12100.0
+OP0502,Bruno,Evento,Oportunidade,2026-11-10,,19010.0
+OP0503,Bruno,Site,Oportunidade,2026-10-31,,6010.0
+OP0504,Bruno,Prospecção ativa,Oportunidade,2026-07-11,,4930.0
+OP0505,Carla,Indicação,Proposta,2026-08-18,,8900.0
+OP0506,Carla,Site,Oportunidade,2026-10-26,,7170.0
+OP0507,Carla,Prospecção ativa,Proposta,2026-07-29,,22500.0
+OP0508,Carla,Prospecção ativa,Proposta,2026-07-11,,5610.0
+OP0509,Carla,Prospecção ativa,Oportunidade,2026-09-21,,4740.0
+OP0510,Carla,Indicação,Oportunidade,2026-10-30,,3990.0
+OP0511,Carla,Indicação,Oportunidade,2026-03-17,,3020.0
+OP0512,Carla,Site,Oportunidade,2026-09-21,,5930.0
+OP0513,Carla,Prospecção ativa,Oportunidade,2026-03-23,,4030.0
+OP0514,Carla,Site,Proposta,2026-01-15,,2840.0
+OP0515,Carla,Indicação,Lead,2026-07-22,,7330.0
+OP0516,Carla,Prospecção ativa,Lead,2026-12-01,,7560.0
+OP0517,Carla,Prospecção ativa,Lead,2026-04-15,,9280.0
+OP0518,Carla,Indicação,Fechado,2026-08-01,2026-09-22,6160.0
+OP0519,Carla,Prospecção ativa,Proposta,2026-10-24,,8280.0
+OP0520,Carla,Indicação,Fechado,2026-03-04,2026-04-30,10110.0
+OP0521,Carla,Indicação,Lead,2026-04-22,,2570.0
+OP0522,Carla,Indicação,Lead,2026-11-14,,15380.0
+OP0523,Carla,Indicação,Fechado,2026-09-25,2026-10-30,9310.0
+OP0524,Carla,Prospecção ativa,Proposta,2026-11-14,,5110.0
+OP0525,Carla,Prospecção ativa,Proposta,2026-01-06,,7380.0
+OP0526,Carla,Indicação,Oportunidade,2026-12-14,,4590.0
+OP0527,Carla,Evento,Oportunidade,2026-12-12,,10610.0
+OP0528,Carla,Evento,Lead,2026-05-30,,6340.0
+OP0529,Carla,Site,Proposta,2026-08-01,,13540.0
+OP0530,Carla,Evento,Lead,2026-01-09,,25110.0
+OP0531,Carla,Prospecção ativa,Oportunidade,2026-09-21,,11220.0
+OP0532,Carla,Site,Fechado,2026-05-15,2026-06-09,6450.0
+OP0533,Carla,Site,Lead,2026-08-14,,13430.0
+OP0534,Carla,Site,Oportunidade,2026-07-29,,10380.0
+OP0535,Carla,Prospecção ativa,Lead,2026-12-12,,6850.0
+OP0536,Carla,Indicação,Oportunidade,2026-04-07,,22200.0
+OP0537,Carla,Indicação,Lead,2026-05-11,,11500.0
+OP0538,Carla,Site,Fechado,2026-01-09,2026-02-08,5290.0
+OP0539,Carla,Prospecção ativa,Oportunidade,2026-08-24,,4060.0
+OP0540,Carla,Prospecção ativa,Proposta,2026-10-26,,6350.0
+OP0541,Carla,Evento,Lead,2026-10-03,,5530.0
+OP0542,Carla,Prospecção ativa,Oportunidade,2026-02-28,,7810.0
+OP0543,Carla,Site,Lead,2026-10-15,,8410.0
+OP0544,Carla,Site,Proposta,2026-04-27,,6900.0
+OP0545,Carla,Evento,Oportunidade,2026-04-14,,15560.0
+OP0546,Carla,Evento,Proposta,2026-03-14,,8120.0
+OP0547,Carla,Indicação,Fechado,2026-08-17,2026-09-03,5250.0
+OP0548,Carla,Indicação,Lead,2026-12-07,,4470.0
+OP0549,Carla,Indicação,Proposta,2026-08-05,,5600.0
+OP0550,Carla,Evento,Lead,2026-07-29,,5380.0
+OP0551,Carla,Prospecção ativa,Lead,2026-03-13,,3120.0
+OP0552,Carla,Indicação,Lead,2026-07-02,,5060.0
+OP0553,Carla,Site,Fechado,2026-07-16,2026-08-13,5990.0
+OP0554,Carla,Indicação,Lead,2026-06-25,,7300.0
+OP0555,Carla,Indicação,Oportunidade,2026-06-03,,2580.0
+OP0556,Carla,Indicação,Fechado,2026-02-14,2026-03-04,5000.0
+OP0557,Carla,Evento,Oportunidade,2026-01-21,,3450.0
+OP0558,Carla,Site,Oportunidade,2026-10-03,,7940.0
+OP0559,Carla,Indicação,Oportunidade,2026-06-22,,14510.0
+OP0560,Carla,Site,Lead,2026-02-22,,3550.0
+OP0561,Carla,Indicação,Lead,2026-10-29,,5700.0
+OP0562,Carla,Site,Oportunidade,2026-10-12,,17800.0
+OP0563,Carla,Indicação,Oportunidade,2026-06-28,,9930.0
+OP0564,Carla,Site,Oportunidade,2026-10-14,,6670.0
+OP0565,Carla,Evento,Proposta,2026-01-11,,5730.0
+OP0566,Carla,Site,Proposta,2026-10-07,,16570.0
+OP0567,Carla,Indicação,Lead,2026-09-13,,10600.0
+OP0568,Carla,Prospecção ativa,Lead,2026-05-30,,7930.0
+OP0569,Carla,Indicação,Lead,2026-10-24,,5550.0
+OP0570,Carla,Indicação,Fechado,2026-10-19,2026-11-12,5940.0
+OP0571,Carla,Indicação,Proposta,2026-11-21,,6440.0
+OP0572,Carla,Site,Proposta,2026-06-19,,4350.0
+OP0573,Carla,Site,Lead,2026-07-19,,4980.0
+OP0574,Carla,Indicação,Fechado,2026-09-26,2026-11-11,7500.0
+OP0575,Carla,Prospecção ativa,Proposta,2026-10-28,,12440.0
+OP0576,Carla,Site,Lead,2026-05-31,,6150.0
+OP0577,Carla,Indicação,Lead,2026-10-29,,15270.0
+OP0578,Carla,Evento,Oportunidade,2026-03-07,,5310.0
+OP0579,Carla,Prospecção ativa,Fechado,2026-06-08,2026-07-30,9040.0
+OP0580,Carla,Indicação,Proposta,2026-12-07,,6170.0
+OP0581,Carla,Indicação,Oportunidade,2026-09-23,,3520.0
+OP0582,Carla,Indicação,Fechado,2026-04-04,2026-05-07,6730.0
+OP0583,Carla,Indicação,Fechado,2026-01-29,2026-02-28,4260.0
+OP0584,Carla,Site,Fechado,2026-02-03,2026-02-13,13790.0
+OP0585,Carla,Indicação,Oportunidade,2026-05-11,,3620.0
+OP0586,Carla,Site,Fechado,2026-05-19,2026-06-30,5410.0
+OP0587,Carla,Evento,Proposta,2026-06-17,,8660.0
+OP0588,Carla,Indicação,Fechado,2026-02-02,2026-02-10,17670.0
+OP0589,Carla,Site,Fechado,2026-03-07,2026-03-28,8680.0
+OP0590,Carla,Indicação,Proposta,2026-06-27,,11770.0
+OP0591,Carla,Indicação,Oportunidade,2026-05-01,,4790.0
+OP0592,Carla,Indicação,Lead,2026-04-21,,5950.0
+OP0593,Carla,Prospecção ativa,Proposta,2026-11-21,,7330.0
+OP0594,Carla,Prospecção ativa,Lead,2026-12-15,,5830.0
+OP0595,Carla,Prospecção ativa,Oportunidade,2026-03-27,,13670.0
+OP0596,Carla,Evento,Fechado,2026-08-18,2026-10-03,8020.0
+OP0597,Carla,Site,Oportunidade,2026-01-01,,3900.0
+OP0598,Carla,Evento,Lead,2026-03-01,,11860.0
+OP0599,Carla,Evento,Lead,2026-03-03,,3180.0
+OP0600,Carla,Indicação,Lead,2026-03-31,,2960.0
+OP0601,Carla,Site,Lead,2026-02-13,,9860.0
+OP0602,Carla,Indicação,Lead,2026-03-09,,3790.0
+OP0603,Carla,Evento,Oportunidade,2026-03-01,,6860.0
+OP0604,Carla,Site,Oportunidade,2026-03-18,,17780.0
+OP0605,Carla,Prospecção ativa,Proposta,2026-08-27,,7350.0
+OP0606,Carla,Evento,Lead,2026-06-04,,5310.0
+OP0607,Carla,Site,Oportunidade,2026-09-21,,5980.0
+OP0608,Carla,Indicação,Proposta,2026-12-05,,5430.0
+OP0609,Carla,Prospecção ativa,Proposta,2026-10-28,,6570.0
+OP0610,Carla,Site,Lead,2026-10-18,,8320.0
+OP0611,Carla,Indicação,Oportunidade,2026-01-25,,5780.0
+OP0612,Carla,Site,Proposta,2026-06-02,,4280.0
+OP0613,Carla,Indicação,Oportunidade,2026-04-16,,13580.0
+OP0614,Carla,Evento,Proposta,2026-11-11,,4650.0
+OP0615,Carla,Prospecção ativa,Lead,2026-05-13,,9350.0
+OP0616,Carla,Indicação,Oportunidade,2026-02-02,,19580.0
+OP0617,Carla,Prospecção ativa,Lead,2026-07-29,,4510.0
+OP0618,Carla,Prospecção ativa,Lead,2026-03-19,,8990.0
+OP0619,Carla,Evento,Proposta,2026-06-20,,9760.0
+OP0620,Carla,Indicação,Fechado,2026-06-13,2026-06-27,18250.0
+OP0621,Carla,Prospecção ativa,Oportunidade,2026-03-31,,17200.0
+OP0622,Carla,Indicação,Lead,2026-08-05,,2450.0
+OP0623,Carla,Indicação,Oportunidade,2026-01-02,,19930.0
+OP0624,Carla,Site,Proposta,2026-10-28,,7050.0
+OP0625,Carla,Prospecção ativa,Oportunidade,2026-05-05,,8600.0
+OP0626,Carla,Evento,Lead,2026-07-13,,9170.0
+OP0627,Carla,Site,Lead,2026-02-03,,9370.0
+OP0628,Carla,Indicação,Fechado,2026-04-20,2026-05-13,6640.0
+OP0629,Carla,Indicação,Fechado,2026-03-22,2026-05-07,5620.0
+OP0630,Carla,Site,Proposta,2026-03-21,,16300.0
+OP0631,Carla,Site,Oportunidade,2026-09-17,,15510.0
+OP0632,Carla,Prospecção ativa,Lead,2026-03-11,,5520.0
+OP0633,Carla,Indicação,Lead,2026-11-26,,12940.0
+OP0634,Carla,Evento,Oportunidade,2026-05-01,,11810.0
+OP0635,Carla,Indicação,Proposta,2026-08-19,,6830.0
+OP0636,Carla,Prospecção ativa,Lead,2026-12-12,,3190.0
+OP0637,Carla,Site,Lead,2026-09-03,,11370.0
+OP0638,Carla,Prospecção ativa,Proposta,2026-02-23,,3910.0
+OP0639,Carla,Site,Oportunidade,2026-03-09,,6630.0
+OP0640,Carla,Site,Oportunidade,2026-09-24,,3910.0
+OP0641,Carla,Prospecção ativa,Lead,2026-10-15,,10200.0
+OP0642,Carla,Indicação,Oportunidade,2026-04-25,,8220.0
+OP0643,Carla,Prospecção ativa,Oportunidade,2026-05-16,,8810.0
+OP0644,Carla,Indicação,Lead,2026-08-21,,4580.0
+OP0645,Carla,Prospecção ativa,Proposta,2026-07-01,,4400.0
+OP0646,Carla,Prospecção ativa,Lead,2026-11-12,,8030.0
+OP0647,Carla,Evento,Proposta,2026-09-24,,6080.0
+OP0648,Carla,Site,Oportunidade,2026-02-06,,5210.0
+OP0649,Carla,Indicação,Fechado,2026-04-24,2026-05-25,4320.0
+OP0650,Carla,Indicação,Lead,2026-12-07,,7880.0
+OP0651,Carla,Evento,Oportunidade,2026-12-07,,5060.0
+OP0652,Carla,Site,Lead,2026-01-14,,3960.0
+OP0653,Carla,Site,Lead,2026-08-10,,12150.0
+OP0654,Carla,Site,Oportunidade,2026-11-20,,6410.0
+OP0655,Carla,Evento,Oportunidade,2026-03-23,,7840.0
+OP0656,Carla,Evento,Lead,2026-01-28,,5570.0
+OP0657,Carla,Site,Fechado,2026-10-14,2026-11-10,1610.0
+OP0658,Carla,Prospecção ativa,Fechado,2026-04-02,2026-05-01,14310.0
+OP0659,Carla,Site,Fechado,2026-03-10,2026-04-22,6150.0
+OP0660,Carla,Evento,Lead,2026-05-30,,8230.0
+OP0661,Carla,Site,Lead,2026-07-06,,7980.0
+OP0662,Carla,Site,Oportunidade,2026-11-15,,3860.0
+OP0663,Carla,Site,Oportunidade,2026-02-16,,5500.0
+OP0664,Carla,Indicação,Fechado,2026-02-27,2026-04-16,6180.0
+OP0665,Carla,Site,Fechado,2026-07-13,2026-08-08,4070.0
+OP0666,Carla,Indicação,Lead,2026-03-24,,7740.0
+OP0667,Carla,Evento,Proposta,2026-08-21,,5660.0
+OP0668,Carla,Indicação,Oportunidade,2026-03-09,,4950.0
+OP0669,Carla,Prospecção ativa,Lead,2026-09-22,,5150.0
+OP0670,Carla,Evento,Proposta,2026-11-05,,9410.0
+OP0671,Carla,Site,Fechado,2026-10-09,2026-12-07,11430.0
+OP0672,Carla,Indicação,Proposta,2026-06-20,,4360.0
+OP0673,Carla,Site,Fechado,2026-03-27,2026-05-08,7550.0
+OP0674,Carla,Indicação,Fechado,2026-08-25,2026-10-21,3650.0
+OP0675,Carla,Site,Lead,2026-08-29,,14070.0
+OP0676,Carla,Prospecção ativa,Oportunidade,2026-01-02,,7810.0
+OP0677,Carla,Site,Oportunidade,2026-09-28,,9440.0
+OP0678,Carla,Indicação,Oportunidade,2026-12-05,,9770.0
+OP0679,Carla,Prospecção ativa,Proposta,2026-05-19,,3820.0
+OP0680,Carla,Indicação,Fechado,2026-07-03,2026-07-25,4620.0
+OP0681,Carla,Indicação,Lead,2026-07-02,,5370.0
+OP0682,Carla,Evento,Oportunidade,2026-03-14,,10300.0
+OP0683,Carla,Indicação,Lead,2026-04-22,,8290.0
+OP0684,Carla,Indicação,Fechado,2026-02-17,2026-04-10,21640.0
+OP0685,Carla,Site,Oportunidade,2026-01-09,,4140.0
+OP0686,Carla,Evento,Oportunidade,2026-03-03,,5310.0
+OP0687,Carla,Indicação,Lead,2026-12-04,,8310.0
+OP0688,Carla,Evento,Fechado,2026-05-13,2026-07-11,3590.0
+OP0689,Carla,Prospecção ativa,Lead,2026-04-13,,3180.0
+OP0690,Carla,Evento,Lead,2026-05-09,,5170.0
+OP0691,Carla,Site,Lead,2026-10-21,,9430.0
+OP0692,Carla,Evento,Lead,2026-05-22,,2560.0
+OP0693,Carla,Prospecção ativa,Lead,2026-07-22,,5250.0
+OP0694,Carla,Indicação,Fechado,2026-02-20,2026-04-13,2890.0
+OP0695,Carla,Indicação,Oportunidade,2026-10-21,,5130.0
+OP0696,Carla,Site,Proposta,2026-10-23,,5860.0
+OP0697,Carla,Indicação,Oportunidade,2026-08-10,,5730.0
+OP0698,Carla,Site,Lead,2026-07-14,,9200.0
+OP0699,Carla,Evento,Oportunidade,2026-06-02,,8680.0
+OP0700,Carla,Site,Lead,2026-12-07,,5370.0
+OP0701,Carla,Indicação,Fechado,2026-07-16,2026-08-03,16510.0
+OP0702,Carla,Site,Lead,2026-05-14,,8220.0
+OP0703,Carla,Site,Oportunidade,2026-02-08,,12540.0
+OP0704,Carla,Indicação,Lead,2026-02-09,,6900.0
+OP0705,Carla,Prospecção ativa,Lead,2026-11-05,,9510.0
+OP0706,Carla,Prospecção ativa,Lead,2026-05-31,,6570.0
+OP0707,Carla,Indicação,Lead,2026-04-26,,11880.0
+OP0708,Carla,Site,Oportunidade,2026-10-14,,3460.0
+OP0709,Carla,Indicação,Oportunidade,2026-02-26,,12020.0
+OP0710,Carla,Indicação,Fechado,2026-03-26,2026-05-05,5150.0
+OP0711,Carla,Prospecção ativa,Fechado,2026-04-24,2026-05-23,8130.0
+OP0712,Carla,Site,Lead,2026-10-29,,5830.0
+OP0713,Carla,Indicação,Oportunidade,2026-03-24,,4880.0
+OP0714,Carla,Site,Proposta,2026-05-20,,5500.0
+OP0715,Carla,Prospecção ativa,Oportunidade,2026-12-02,,4530.0
+OP0716,Carla,Prospecção ativa,Proposta,2026-08-30,,25230.0
+OP0717,Carla,Indicação,Lead,2026-07-02,,4310.0
+OP0718,Carla,Prospecção ativa,Oportunidade,2026-07-13,,5730.0
+OP0719,Carla,Site,Fechado,2026-10-25,2026-12-16,15940.0
+OP0720,Carla,Prospecção ativa,Lead,2026-11-13,,7930.0
+OP0721,Carla,Prospecção ativa,Oportunidade,2026-06-14,,5920.0
+OP0722,Carla,Evento,Proposta,2026-04-05,,11630.0
+OP0723,Carla,Prospecção ativa,Proposta,2026-10-20,,7310.0
+OP0724,Carla,Site,Lead,2026-05-04,,3470.0
+OP0725,Carla,Site,Oportunidade,2026-03-07,,16420.0
+OP0726,Carla,Indicação,Fechado,2026-08-27,2026-10-13,8050.0
+OP0727,Carla,Site,Oportunidade,2026-07-19,,17760.0
+OP0728,Carla,Prospecção ativa,Oportunidade,2026-02-01,,7790.0
+OP0729,Carla,Prospecção ativa,Oportunidade,2026-01-05,,5060.0
+OP0730,Carla,Prospecção ativa,Oportunidade,2026-10-22,,6750.0
+OP0731,Carla,Site,Proposta,2026-09-26,,9500.0
+OP0732,Carla,Indicação,Fechado,2026-01-15,2026-03-03,11390.0
+OP0733,Carla,Evento,Lead,2026-01-09,,9600.0
+OP0734,Carla,Prospecção ativa,Lead,2026-03-24,,6580.0
+OP0735,Carla,Evento,Proposta,2026-01-30,,7430.0
+OP0736,Carla,Indicação,Oportunidade,2026-01-19,,11460.0
+OP0737,Carla,Prospecção ativa,Oportunidade,2026-05-30,,13000.0
+OP0738,Carla,Site,Proposta,2026-01-08,,3580.0
+OP0739,Carla,Prospecção ativa,Proposta,2026-06-03,,6120.0
+OP0740,Carla,Prospecção ativa,Lead,2026-02-21,,15580.0
+OP0741,Carla,Prospecção ativa,Fechado,2026-11-08,2026-11-18,4740.0
+OP0742,Carla,Prospecção ativa,Proposta,2026-06-10,,13220.0
+OP0743,Carla,Site,Proposta,2026-08-11,,7910.0
+OP0744,Carla,Evento,Lead,2026-01-22,,16380.0
+OP0745,Carla,Indicação,Lead,2026-01-26,,5060.0
+OP0746,Carla,Prospecção ativa,Proposta,2026-07-18,,10540.0
+OP0747,Carla,Site,Proposta,2026-07-21,,5670.0
+OP0748,Carla,Prospecção ativa,Lead,2026-07-13,,11900.0
+OP0749,Carla,Site,Oportunidade,2026-01-06,,14720.0
+OP0750,Carla,Site,Proposta,2026-05-07,,7080.0
+OP0751,Carla,Prospecção ativa,Proposta,2026-10-10,,13640.0
+OP0752,Carla,Site,Lead,2026-02-06,,4470.0
+OP0753,Carla,Indicação,Oportunidade,2026-06-18,,2550.0
+OP0754,Carla,Evento,Lead,2026-01-05,,9480.0
+OP0755,Carla,Prospecção ativa,Lead,2026-11-27,,12150.0
+OP0756,Carla,Prospecção ativa,Lead,2026-08-26,,4550.0
+OP0757,Carla,Site,Oportunidade,2026-06-07,,11410.0
+OP0758,Carla,Indicação,Oportunidade,2026-05-02,,5020.0
+OP0759,Carla,Evento,Lead,2026-08-22,,6360.0
+OP0760,Carla,Indicação,Lead,2026-12-07,,9900.0
+OP0761,Carla,Prospecção ativa,Lead,2026-02-21,,6280.0
+OP0762,Carla,Evento,Lead,2026-10-13,,3300.0
+OP0763,Carla,Site,Lead,2026-03-26,,4480.0
+OP0764,Carla,Indicação,Lead,2026-09-20,,2670.0
+OP0765,Carla,Site,Lead,2026-03-28,,9840.0
+OP0766,Carla,Site,Lead,2026-11-04,,7320.0
+OP0767,Carla,Prospecção ativa,Oportunidade,2026-08-06,,7940.0
+OP0768,Carla,Prospecção ativa,Lead,2026-06-23,,6550.0
+OP0769,Diego,Indicação,Proposta,2026-04-09,,3680.0
+OP0770,Diego,Site,Lead,2026-06-23,,4570.0
+OP0771,Diego,Evento,Lead,2026-11-03,,12950.0
+OP0772,Diego,Site,Lead,2026-01-23,,12010.0
+OP0773,Diego,Evento,Lead,2026-10-01,,3590.0
+OP0774,Diego,Indicação,Lead,2026-03-26,,5600.0
+OP0775,Diego,Site,Lead,2026-04-24,,15360.0
+OP0776,Diego,Prospecção ativa,Proposta,2026-02-19,,9530.0
+OP0777,Diego,Prospecção ativa,Lead,2026-05-10,,11940.0
+OP0778,Diego,Prospecção ativa,Oportunidade,2026-07-10,,4010.0
+OP0779,Diego,Evento,Oportunidade,2026-05-17,,5190.0
+OP0780,Diego,Site,Lead,2026-03-26,,15590.0
+OP0781,Diego,Indicação,Oportunidade,2026-09-21,,12170.0
+OP0782,Diego,Evento,Oportunidade,2026-06-12,,8600.0
+OP0783,Diego,Evento,Lead,2026-05-29,,6180.0
+OP0784,Diego,Indicação,Lead,2026-04-29,,3540.0
+OP0785,Diego,Site,Oportunidade,2026-05-14,,5520.0
+OP0786,Diego,Prospecção ativa,Oportunidade,2026-03-19,,2780.0
+OP0787,Diego,Indicação,Oportunidade,2026-10-17,,14860.0
+OP0788,Diego,Prospecção ativa,Oportunidade,2026-03-10,,4240.0
+OP0789,Diego,Indicação,Fechado,2026-07-30,2026-09-14,7440.0
+OP0790,Diego,Prospecção ativa,Oportunidade,2026-04-02,,14620.0
+OP0791,Diego,Site,Oportunidade,2026-07-08,,5180.0
+OP0792,Diego,Prospecção ativa,Oportunidade,2026-05-02,,6070.0
+OP0793,Diego,Site,Lead,2026-02-07,,3550.0
+OP0794,Diego,Site,Lead,2026-03-13,,4010.0
+OP0795,Diego,Indicação,Oportunidade,2026-03-27,,8840.0
+OP0796,Diego,Indicação,Lead,2026-06-01,,6010.0
+OP0797,Diego,Site,Oportunidade,2026-05-05,,11540.0
+OP0798,Diego,Evento,Lead,2026-04-12,,6700.0
+OP0799,Diego,Site,Lead,2026-02-22,,6540.0
+OP0800,Diego,Site,Lead,2026-12-10,,3100.0
+OP0801,Diego,Prospecção ativa,Oportunidade,2026-03-08,,3110.0
+OP0802,Diego,Prospecção ativa,Lead,2026-09-11,,3060.0
+OP0803,Diego,Evento,Oportunidade,2026-09-23,,4810.0
+OP0804,Diego,Prospecção ativa,Proposta,2026-10-04,,23150.0
+OP0805,Diego,Indicação,Oportunidade,2026-02-06,,9140.0
+OP0806,Diego,Site,Lead,2026-02-06,,7820.0
+OP0807,Diego,Prospecção ativa,Lead,2026-03-17,,7680.0
+OP0808,Diego,Evento,Lead,2026-04-14,,13690.0
+OP0809,Diego,Site,Proposta,2026-01-03,,13860.0
+OP0810,Diego,Indicação,Proposta,2026-11-22,,3620.0
+OP0811,Diego,Prospecção ativa,Lead,2026-05-06,,8030.0
+OP0812,Diego,Site,Oportunidade,2026-07-15,,7230.0
+OP0813,Diego,Prospecção ativa,Oportunidade,2026-06-14,,14580.0
+OP0814,Diego,Evento,Fechado,2026-04-22,2026-05-13,15260.0
+OP0815,Diego,Indicação,Oportunidade,2026-01-22,,12610.0
+OP0816,Diego,Indicação,Oportunidade,2026-05-18,,13430.0
+OP0817,Diego,Evento,Lead,2026-12-15,,5060.0
+OP0818,Diego,Site,Proposta,2026-12-09,,6840.0
+OP0819,Diego,Site,Lead,2026-04-28,,9030.0
+OP0820,Diego,Indicação,Lead,2026-01-21,,11460.0
+OP0821,Diego,Evento,Lead,2026-10-24,,11820.0
+OP0822,Diego,Indicação,Proposta,2026-02-09,,4440.0
+OP0823,Diego,Site,Oportunidade,2026-05-01,,14620.0
+OP0824,Diego,Site,Lead,2026-07-25,,5690.0
+OP0825,Diego,Site,Lead,2026-11-10,,6500.0
+OP0826,Diego,Evento,Fechado,2026-01-09,2026-01-24,10430.0
+OP0827,Diego,Indicação,Lead,2026-10-18,,8850.0
+OP0828,Diego,Prospecção ativa,Proposta,2026-02-15,,6170.0
+OP0829,Diego,Indicação,Lead,2026-10-30,,4390.0
+OP0830,Diego,Site,Proposta,2026-03-17,,12070.0
+OP0831,Diego,Site,Lead,2026-02-16,,2960.0
+OP0832,Diego,Site,Lead,2026-11-18,,9270.0
+OP0833,Diego,Prospecção ativa,Lead,2026-03-15,,6380.0
+OP0834,Diego,Site,Lead,2026-03-27,,5820.0
+OP0835,Diego,Site,Oportunidade,2026-01-10,,8520.0
+OP0836,Diego,Prospecção ativa,Proposta,2026-11-19,,10470.0
+OP0837,Diego,Indicação,Proposta,2026-05-25,,7440.0
+OP0838,Diego,Prospecção ativa,Lead,2026-01-13,,30060.0
+OP0839,Diego,Site,Lead,2026-08-31,,8590.0
+OP0840,Diego,Site,Lead,2026-09-20,,8640.0
+OP0841,Diego,Indicação,Oportunidade,2026-07-24,,9660.0
+OP0842,Diego,Prospecção ativa,Lead,2026-09-22,,3220.0
+OP0843,Diego,Indicação,Oportunidade,2026-05-27,,9670.0
+OP0844,Diego,Prospecção ativa,Oportunidade,2026-05-16,,6430.0
+OP0845,Diego,Site,Lead,2026-04-14,,1530.0
+OP0846,Diego,Prospecção ativa,Lead,2026-02-01,,12750.0
+OP0847,Diego,Site,Lead,2026-09-24,,5600.0
+OP0848,Diego,Evento,Lead,2026-03-25,,6170.0
+OP0849,Diego,Site,Oportunidade,2026-05-15,,6270.0
+OP0850,Diego,Evento,Oportunidade,2026-01-20,,8020.0
+OP0851,Diego,Evento,Oportunidade,2026-06-20,,9160.0
+OP0852,Diego,Prospecção ativa,Lead,2026-01-29,,4490.0
+OP0853,Diego,Site,Fechado,2026-04-24,2026-06-15,11450.0
+OP0854,Diego,Site,Lead,2026-11-02,,14280.0
+OP0855,Diego,Site,Lead,2026-01-14,,15530.0
+OP0856,Diego,Site,Oportunidade,2026-10-13,,10810.0
+OP0857,Diego,Site,Proposta,2026-04-11,,3620.0
+OP0858,Diego,Indicação,Lead,2026-05-04,,6560.0
+OP0859,Diego,Site,Fechado,2026-11-02,2026-12-07,5290.0
+OP0860,Diego,Prospecção ativa,Lead,2026-12-09,,11450.0
+OP0861,Diego,Prospecção ativa,Proposta,2026-06-17,,4440.0
+OP0862,Diego,Prospecção ativa,Oportunidade,2026-06-28,,9920.0
+OP0863,Diego,Indicação,Oportunidade,2026-11-29,,15010.0
+OP0864,Diego,Prospecção ativa,Lead,2026-06-04,,5480.0
+OP0865,Diego,Prospecção ativa,Lead,2026-11-17,,15760.0
+OP0866,Diego,Evento,Lead,2026-08-31,,3040.0
+OP0867,Diego,Indicação,Oportunidade,2026-04-05,,12160.0
+OP0868,Diego,Evento,Lead,2026-09-10,,8960.0
+OP0869,Diego,Site,Oportunidade,2026-02-21,,9980.0
+OP0870,Diego,Site,Oportunidade,2026-11-20,,17970.0
+OP0871,Diego,Indicação,Fechado,2026-07-06,2026-08-20,9620.0
+OP0872,Diego,Site,Oportunidade,2026-06-01,,5190.0
+OP0873,Diego,Prospecção ativa,Lead,2026-08-19,,5420.0
+OP0874,Diego,Indicação,Lead,2026-04-19,,3840.0
+OP0875,Diego,Indicação,Proposta,2026-07-09,,10240.0
+OP0876,Diego,Evento,Lead,2026-04-26,,5980.0
+OP0877,Diego,Indicação,Oportunidade,2026-05-25,,10250.0
+OP0878,Diego,Evento,Oportunidade,2026-05-15,,9800.0
+OP0879,Diego,Prospecção ativa,Proposta,2026-05-16,,24600.0
+OP0880,Diego,Indicação,Lead,2026-12-10,,4300.0
+OP0881,Diego,Prospecção ativa,Proposta,2026-05-18,,6160.0
+OP0882,Diego,Indicação,Oportunidade,2026-01-19,,7430.0
+OP0883,Diego,Prospecção ativa,Lead,2026-10-15,,9580.0
+OP0884,Diego,Site,Lead,2026-10-31,,15000.0
+OP0885,Diego,Prospecção ativa,Lead,2026-07-07,,3410.0
+OP0886,Diego,Indicação,Lead,2026-10-02,,5670.0
+OP0887,Diego,Evento,Lead,2026-04-03,,3440.0
+OP0888,Diego,Prospecção ativa,Lead,2026-05-05,,4040.0
+OP0889,Diego,Evento,Lead,2026-10-08,,10170.0
+OP0890,Diego,Prospecção ativa,Oportunidade,2026-01-28,,9190.0
+OP0891,Diego,Evento,Lead,2026-05-23,,7170.0
+OP0892,Diego,Prospecção ativa,Lead,2026-05-01,,10000.0
+OP0893,Diego,Evento,Proposta,2026-11-19,,25460.0
+OP0894,Diego,Prospecção ativa,Oportunidade,2026-09-10,,11920.0
+OP0895,Diego,Indicação,Oportunidade,2026-10-31,,3920.0
+OP0896,Diego,Site,Lead,2026-01-19,,6090.0
+OP0897,Diego,Site,Lead,2026-02-24,,11160.0
+OP0898,Diego,Evento,Oportunidade,2026-01-02,,10210.0
+OP0899,Diego,Site,Oportunidade,2026-09-02,,3940.0
+OP0900,Diego,Site,Lead,2026-03-02,,8500.0
+OP0901,Diego,Indicação,Lead,2026-03-18,,6950.0
+OP0902,Diego,Indicação,Oportunidade,2026-11-02,,8770.0
+OP0903,Diego,Indicação,Oportunidade,2026-10-09,,10090.0
+OP0904,Diego,Site,Lead,2026-05-28,,9840.0
+OP0905,Diego,Site,Oportunidade,2026-03-25,,7300.0
+OP0906,Diego,Evento,Lead,2026-01-02,,6980.0
+OP0907,Diego,Indicação,Lead,2026-05-07,,7660.0
+OP0908,Diego,Prospecção ativa,Oportunidade,2026-02-12,,4250.0
+OP0909,Diego,Site,Proposta,2026-02-15,,9390.0
+OP0910,Diego,Prospecção ativa,Oportunidade,2026-01-11,,7340.0
+OP0911,Diego,Site,Lead,2026-06-17,,3910.0
+OP0912,Diego,Prospecção ativa,Lead,2026-12-14,,9670.0
+OP0913,Diego,Prospecção ativa,Lead,2026-05-17,,5000.0
+OP0914,Diego,Prospecção ativa,Oportunidade,2026-08-11,,13310.0
+OP0915,Diego,Prospecção ativa,Oportunidade,2026-10-31,,7660.0
+OP0916,Diego,Indicação,Lead,2026-05-31,,5070.0
+OP0917,Diego,Indicação,Oportunidade,2026-01-05,,12670.0
+OP0918,Diego,Prospecção ativa,Lead,2026-05-30,,26190.0
+OP0919,Diego,Site,Lead,2026-03-12,,6700.0
+OP0920,Diego,Prospecção ativa,Oportunidade,2026-06-13,,3280.0
+OP0921,Diego,Site,Lead,2026-08-22,,11430.0
+OP0922,Diego,Site,Oportunidade,2026-04-08,,10250.0
+OP0923,Diego,Site,Lead,2026-02-05,,1820.0
+OP0924,Diego,Prospecção ativa,Lead,2026-03-23,,13190.0
+OP0925,Diego,Site,Lead,2026-06-22,,8540.0
+OP0926,Diego,Site,Proposta,2026-12-03,,10170.0
+OP0927,Diego,Indicação,Lead,2026-11-09,,8380.0
+OP0928,Diego,Site,Oportunidade,2026-03-27,,5220.0
+OP0929,Diego,Prospecção ativa,Lead,2026-02-25,,14480.0
+OP0930,Diego,Prospecção ativa,Oportunidade,2026-11-15,,11580.0
+OP0931,Diego,Indicação,Fechado,2026-03-03,2026-03-21,7210.0
+OP0932,Diego,Evento,Oportunidade,2026-06-16,,5010.0
+OP0933,Diego,Site,Proposta,2026-04-08,,12760.0
+OP0934,Diego,Evento,Lead,2026-05-11,,14060.0
+OP0935,Diego,Prospecção ativa,Oportunidade,2026-04-03,,10430.0
+OP0936,Diego,Site,Oportunidade,2026-10-11,,5200.0
+OP0937,Diego,Evento,Oportunidade,2026-02-17,,9180.0
+OP0938,Diego,Prospecção ativa,Oportunidade,2026-01-05,,6850.0
+OP0939,Diego,Site,Proposta,2026-03-23,,13100.0
+OP0940,Diego,Site,Oportunidade,2026-10-24,,17020.0
+OP0941,Diego,Prospecção ativa,Lead,2026-07-17,,8360.0
+OP0942,Diego,Indicação,Lead,2026-06-20,,14170.0
+OP0943,Diego,Indicação,Oportunidade,2026-10-06,,4260.0
+OP0944,Diego,Indicação,Lead,2026-10-21,,16420.0
+OP0945,Diego,Indicação,Oportunidade,2026-03-18,,7370.0
+OP0946,Diego,Site,Oportunidade,2026-03-18,,6600.0
+OP0947,Diego,Site,Lead,2026-05-27,,4150.0
+OP0948,Diego,Indicação,Lead,2026-04-14,,10250.0
+OP0949,Diego,Indicação,Lead,2026-01-10,,2910.0
+OP0950,Diego,Site,Proposta,2026-02-14,,2490.0
+OP0951,Diego,Evento,Proposta,2026-02-24,,20450.0
+OP0952,Diego,Indicação,Fechado,2026-08-11,2026-09-07,4990.0
+OP0953,Diego,Indicação,Lead,2026-10-25,,8560.0
+OP0954,Diego,Prospecção ativa,Oportunidade,2026-10-25,,6780.0
+OP0955,Diego,Indicação,Lead,2026-06-29,,9070.0
+OP0956,Diego,Prospecção ativa,Oportunidade,2026-09-12,,5290.0
+OP0957,Diego,Evento,Lead,2026-09-28,,3200.0
+OP0958,Diego,Site,Lead,2026-10-04,,6020.0
+OP0959,Diego,Indicação,Lead,2026-06-12,,24670.0
+OP0960,Diego,Site,Proposta,2026-07-05,,2970.0
+OP0961,Elisa,Indicação,Oportunidade,2026-11-07,,3780.0
+OP0962,Elisa,Site,Oportunidade,2026-07-06,,4970.0
+OP0963,Elisa,Evento,Oportunidade,2026-11-30,,8780.0
+OP0964,Elisa,Prospecção ativa,Oportunidade,2026-05-15,,8920.0
+OP0965,Elisa,Site,Proposta,2026-06-13,,7940.0
+OP0966,Elisa,Site,Oportunidade,2026-12-05,,6650.0
+OP0967,Elisa,Site,Lead,2026-04-07,,4030.0
+OP0968,Elisa,Prospecção ativa,Lead,2026-02-26,,4150.0
+OP0969,Elisa,Prospecção ativa,Fechado,2026-09-13,2026-10-31,5960.0
+OP0970,Elisa,Prospecção ativa,Oportunidade,2026-07-25,,15610.0
+OP0971,Elisa,Prospecção ativa,Oportunidade,2026-02-04,,4080.0
+OP0972,Elisa,Site,Fechado,2026-08-01,2026-09-12,9260.0
+OP0973,Elisa,Site,Oportunidade,2026-08-23,,7590.0
+OP0974,Elisa,Evento,Lead,2026-04-25,,4230.0
+OP0975,Elisa,Indicação,Lead,2026-04-05,,4580.0
+OP0976,Elisa,Site,Lead,2026-08-28,,7020.0
+OP0977,Elisa,Site,Fechado,2026-03-02,2026-03-23,10980.0
+OP0978,Elisa,Evento,Oportunidade,2026-12-08,,4680.0
+OP0979,Elisa,Evento,Lead,2026-09-04,,18740.0
+OP0980,Elisa,Site,Lead,2026-11-04,,3820.0
+OP0981,Elisa,Indicação,Lead,2026-03-19,,7200.0
+OP0982,Elisa,Prospecção ativa,Lead,2026-02-16,,12080.0
+OP0983,Elisa,Indicação,Lead,2026-05-12,,12430.0
+OP0984,Elisa,Evento,Lead,2026-06-12,,7000.0
+OP0985,Elisa,Site,Oportunidade,2026-02-25,,12620.0
+OP0986,Elisa,Prospecção ativa,Proposta,2026-10-19,,9390.0
+OP0987,Elisa,Indicação,Lead,2026-04-16,,5920.0
+OP0988,Elisa,Site,Proposta,2026-05-30,,3640.0
+OP0989,Elisa,Evento,Lead,2026-06-02,,9400.0
+OP0990,Elisa,Indicação,Proposta,2026-10-23,,9010.0
+OP0991,Elisa,Site,Lead,2026-11-16,,8990.0
+OP0992,Elisa,Site,Fechado,2026-05-01,2026-05-23,7090.0
+OP0993,Elisa,Indicação,Lead,2026-02-04,,3820.0
+OP0994,Elisa,Indicação,Fechado,2026-02-16,2026-03-21,7420.0
+OP0995,Elisa,Indicação,Lead,2026-11-06,,12130.0
+OP0996,Elisa,Prospecção ativa,Proposta,2026-08-28,,11670.0
+OP0997,Elisa,Prospecção ativa,Proposta,2026-11-16,,29070.0
+OP0998,Elisa,Site,Lead,2026-06-25,,5150.0
+OP0999,Elisa,Site,Oportunidade,2026-10-03,,4360.0
+OP1000,Elisa,Site,Oportunidade,2026-12-09,,10800.0
+OP1001,Elisa,Evento,Proposta,2026-10-22,,10610.0
+OP1002,Elisa,Prospecção ativa,Lead,2026-04-15,,5260.0
+OP1003,Elisa,Indicação,Proposta,2026-12-15,,6210.0
+OP1004,Elisa,Indicação,Lead,2026-09-15,,6360.0
+OP1005,Elisa,Indicação,Oportunidade,2026-08-02,,7220.0
+OP1006,Elisa,Site,Oportunidade,2026-11-19,,12480.0
+OP1007,Elisa,Prospecção ativa,Oportunidade,2026-07-18,,7450.0
+OP1008,Elisa,Indicação,Fechado,2026-06-16,2026-08-03,4720.0
+OP1009,Elisa,Indicação,Oportunidade,2026-07-18,,3630.0
+OP1010,Elisa,Site,Fechado,2026-04-08,2026-04-17,9410.0
+OP1011,Elisa,Indicação,Fechado,2026-07-07,2026-08-11,8330.0
+OP1012,Elisa,Prospecção ativa,Proposta,2026-10-30,,4520.0
+OP1013,Elisa,Prospecção ativa,Oportunidade,2026-02-21,,7510.0
+OP1014,Elisa,Prospecção ativa,Proposta,2026-11-12,,26080.0
+OP1015,Elisa,Indicação,Fechado,2026-07-23,2026-08-14,11030.0
+OP1016,Elisa,Indicação,Lead,2026-06-27,,4520.0
+OP1017,Elisa,Indicação,Lead,2026-03-17,,3040.0
+OP1018,Elisa,Indicação,Lead,2026-01-24,,7100.0
+OP1019,Elisa,Indicação,Fechado,2026-04-01,2026-05-19,5940.0
+OP1020,Elisa,Site,Lead,2026-09-25,,13180.0
+OP1021,Elisa,Site,Lead,2026-08-17,,7840.0
+OP1022,Elisa,Indicação,Fechado,2026-02-14,2026-03-02,11670.0
+OP1023,Elisa,Indicação,Lead,2026-09-07,,4740.0
+OP1024,Elisa,Site,Proposta,2026-04-12,,14130.0
+OP1025,Elisa,Site,Lead,2026-04-01,,15640.0
+OP1026,Elisa,Site,Lead,2026-06-01,,10700.0
+OP1027,Elisa,Site,Proposta,2026-12-09,,4460.0
+OP1028,Elisa,Site,Oportunidade,2026-09-17,,6850.0
+OP1029,Elisa,Evento,Oportunidade,2026-11-05,,8660.0
+OP1030,Elisa,Site,Lead,2026-09-03,,8330.0
+OP1031,Elisa,Prospecção ativa,Lead,2026-03-26,,7690.0
+OP1032,Elisa,Indicação,Oportunidade,2026-11-17,,10920.0
+OP1033,Elisa,Prospecção ativa,Lead,2026-11-12,,31540.0
+OP1034,Elisa,Indicação,Lead,2026-06-19,,10270.0
+OP1035,Elisa,Site,Oportunidade,2026-05-03,,7470.0
+OP1036,Elisa,Site,Proposta,2026-03-28,,3950.0
+OP1037,Elisa,Evento,Lead,2026-09-28,,12080.0
+OP1038,Elisa,Prospecção ativa,Lead,2026-12-03,,3990.0
+OP1039,Elisa,Prospecção ativa,Lead,2026-08-18,,6430.0
+OP1040,Elisa,Indicação,Oportunidade,2026-06-09,,9030.0
+OP1041,Elisa,Prospecção ativa,Oportunidade,2026-10-28,,3210.0
+OP1042,Elisa,Prospecção ativa,Oportunidade,2026-05-04,,3670.0
+OP1043,Elisa,Site,Lead,2026-06-12,,12440.0
+OP1044,Elisa,Site,Oportunidade,2026-10-21,,17380.0
+OP1045,Elisa,Prospecção ativa,Proposta,2026-02-24,,21500.0
+OP1046,Elisa,Indicação,Fechado,2026-07-02,2026-07-25,6320.0
+OP1047,Elisa,Site,Lead,2026-04-06,,25430.0
+OP1048,Elisa,Site,Oportunidade,2026-02-26,,5250.0
+OP1049,Elisa,Site,Proposta,2026-08-05,,2680.0
+OP1050,Elisa,Prospecção ativa,Proposta,2026-04-16,,10670.0
+OP1051,Elisa,Evento,Oportunidade,2026-11-26,,5230.0
+OP1052,Elisa,Site,Fechado,2026-08-24,2026-09-16,11980.0
+OP1053,Elisa,Prospecção ativa,Oportunidade,2026-06-05,,5490.0
+OP1054,Elisa,Prospecção ativa,Lead,2026-08-11,,5010.0
+OP1055,Elisa,Prospecção ativa,Proposta,2026-05-09,,7620.0
+OP1056,Elisa,Site,Lead,2026-01-06,,9530.0
+OP1057,Elisa,Indicação,Proposta,2026-04-02,,10250.0
+OP1058,Elisa,Prospecção ativa,Proposta,2026-06-20,,7500.0
+OP1059,Elisa,Site,Oportunidade,2026-06-01,,4090.0
+OP1060,Elisa,Prospecção ativa,Lead,2026-09-09,,9600.0
+OP1061,Elisa,Site,Lead,2026-07-11,,8690.0
+OP1062,Elisa,Prospecção ativa,Proposta,2026-04-25,,4710.0
+OP1063,Elisa,Prospecção ativa,Oportunidade,2026-09-08,,9360.0
+OP1064,Elisa,Site,Oportunidade,2026-09-01,,6460.0
+OP1065,Elisa,Site,Oportunidade,2026-05-17,,4880.0
+OP1066,Elisa,Evento,Lead,2026-09-19,,5580.0
+OP1067,Elisa,Evento,Lead,2026-01-25,,9930.0
+OP1068,Elisa,Site,Oportunidade,2026-12-09,,2040.0
+OP1069,Elisa,Prospecção ativa,Lead,2026-05-19,,12300.0
+OP1070,Elisa,Site,Oportunidade,2026-05-18,,3690.0
+OP1071,Elisa,Indicação,Fechado,2026-02-27,2026-03-20,6800.0
+OP1072,Elisa,Evento,Lead,2026-06-01,,13860.0
+OP1073,Elisa,Indicação,Proposta,2026-05-11,,7430.0
+OP1074,Elisa,Indicação,Lead,2026-04-09,,5760.0
+OP1075,Elisa,Indicação,Oportunidade,2026-02-09,,17680.0
+OP1076,Elisa,Indicação,Proposta,2026-09-12,,6530.0
+OP1077,Elisa,Indicação,Fechado,2026-07-21,2026-08-26,9030.0
+OP1078,Elisa,Site,Proposta,2026-11-08,,4890.0
+OP1079,Elisa,Indicação,Lead,2026-03-29,,5320.0
+OP1080,Elisa,Indicação,Oportunidade,2026-01-18,,9820.0
+OP1081,Elisa,Evento,Lead,2026-03-23,,12390.0
+OP1082,Elisa,Site,Oportunidade,2026-05-28,,6640.0
+OP1083,Elisa,Prospecção ativa,Lead,2026-10-10,,9240.0
+OP1084,Elisa,Indicação,Lead,2026-06-26,,4580.0
+OP1085,Elisa,Indicação,Lead,2026-10-07,,12520.0
+OP1086,Elisa,Indicação,Lead,2026-11-21,,5510.0
+OP1087,Elisa,Prospecção ativa,Oportunidade,2026-01-12,,12910.0
+OP1088,Elisa,Evento,Lead,2026-01-25,,8470.0
+OP1089,Elisa,Prospecção ativa,Oportunidade,2026-01-04,,2520.0
+OP1090,Elisa,Indicação,Lead,2026-05-04,,9760.0
+OP1091,Elisa,Indicação,Lead,2026-09-26,,5680.0
+OP1092,Elisa,Prospecção ativa,Lead,2026-10-14,,5000.0
+OP1093,Elisa,Site,Lead,2026-05-15,,10970.0
+OP1094,Elisa,Indicação,Lead,2026-10-07,,9460.0
+OP1095,Elisa,Evento,Proposta,2026-12-11,,9170.0
+OP1096,Elisa,Indicação,Proposta,2026-09-08,,5280.0
+OP1097,Elisa,Indicação,Oportunidade,2026-04-01,,14580.0
+OP1098,Elisa,Indicação,Oportunidade,2026-06-06,,19800.0
+OP1099,Elisa,Indicação,Lead,2026-09-10,,2150.0
+OP1100,Elisa,Indicação,Oportunidade,2026-05-23,,5600.0
+OP1101,Elisa,Prospecção ativa,Lead,2026-08-21,,2660.0
+OP1102,Elisa,Evento,Lead,2026-11-17,,16660.0
+OP1103,Elisa,Site,Oportunidade,2026-11-30,,7200.0
+OP1104,Elisa,Site,Oportunidade,2026-12-14,,10770.0
+OP1105,Elisa,Site,Proposta,2026-10-31,,6370.0
+OP1106,Elisa,Prospecção ativa,Lead,2026-03-18,,16430.0
+OP1107,Elisa,Indicação,Lead,2026-03-09,,11500.0
+OP1108,Elisa,Site,Fechado,2026-04-01,2026-05-26,5420.0
+OP1109,Elisa,Prospecção ativa,Proposta,2026-09-21,,1500.0
+OP1110,Elisa,Indicação,Oportunidade,2026-08-11,,10420.0
+OP1111,Elisa,Prospecção ativa,Lead,2026-11-18,,9900.0
+OP1112,Elisa,Indicação,Proposta,2026-09-24,,4790.0
+OP1113,Elisa,Site,Lead,2026-06-26,,4730.0
+OP1114,Elisa,Evento,Lead,2026-07-27,,15220.0
+OP1115,Elisa,Site,Fechado,2026-09-16,2026-10-07,4090.0
+OP1116,Elisa,Evento,Proposta,2026-01-18,,10660.0
+OP1117,Elisa,Indicação,Lead,2026-10-08,,2290.0
+OP1118,Elisa,Evento,Oportunidade,2026-01-23,,5630.0
+OP1119,Elisa,Prospecção ativa,Lead,2026-09-02,,16810.0
+OP1120,Elisa,Site,Lead,2026-03-29,,4020.0
+OP1121,Elisa,Indicação,Lead,2026-08-13,,8700.0
+OP1122,Elisa,Prospecção ativa,Oportunidade,2026-02-09,,15650.0
+OP1123,Elisa,Indicação,Oportunidade,2026-08-21,,6110.0
+OP1124,Elisa,Indicação,Fechado,2026-11-13,2026-11-25,5420.0
+OP1125,Elisa,Prospecção ativa,Oportunidade,2026-07-24,,15080.0
+OP1126,Elisa,Prospecção ativa,Proposta,2026-06-09,,11530.0
+OP1127,Elisa,Site,Oportunidade,2026-02-20,,7070.0
+OP1128,Elisa,Prospecção ativa,Lead,2026-03-01,,5420.0
+OP1129,Elisa,Site,Fechado,2026-09-21,2026-10-07,5430.0
+OP1130,Elisa,Prospecção ativa,Oportunidade,2026-07-24,,13020.0
+OP1131,Elisa,Evento,Proposta,2026-01-19,,12480.0
+OP1132,Elisa,Evento,Lead,2026-02-01,,10280.0
+OP1133,Elisa,Indicação,Fechado,2026-06-05,2026-07-03,9650.0
+OP1134,Elisa,Prospecção ativa,Lead,2026-07-01,,10880.0
+OP1135,Elisa,Prospecção ativa,Lead,2026-08-09,,2590.0
+OP1136,Elisa,Evento,Lead,2026-11-12,,4330.0
+OP1137,Elisa,Prospecção ativa,Lead,2026-04-14,,4600.0
+OP1138,Elisa,Site,Lead,2026-07-26,,4770.0
+OP1139,Elisa,Site,Oportunidade,2026-02-05,,10580.0
+OP1140,Elisa,Prospecção ativa,Oportunidade,2026-01-19,,8790.0
+OP1141,Elisa,Indicação,Oportunidade,2026-03-23,,5860.0
+OP1142,Elisa,Site,Oportunidade,2026-11-10,,20880.0
+OP1143,Elisa,Site,Oportunidade,2026-01-27,,6440.0
+OP1144,Elisa,Site,Oportunidade,2026-04-30,,8570.0
+OP1145,Elisa,Indicação,Fechado,2026-11-10,2026-11-26,5340.0
+OP1146,Elisa,Prospecção ativa,Oportunidade,2026-10-29,,13160.0
+OP1147,Elisa,Indicação,Lead,2026-10-16,,6960.0
+OP1148,Elisa,Indicação,Lead,2026-07-06,,4990.0
+OP1149,Elisa,Indicação,Fechado,2026-08-02,2026-09-09,6790.0
+OP1150,Elisa,Prospecção ativa,Oportunidade,2026-11-22,,3580.0
+OP1151,Elisa,Site,Lead,2026-05-28,,6180.0
+OP1152,Elisa,Site,Proposta,2026-11-09,,3300.0
+OP1153,Elisa,Prospecção ativa,Lead,2026-04-03,,5540.0
+OP1154,Elisa,Prospecção ativa,Fechado,2026-07-23,2026-08-20,6490.0
+OP1155,Elisa,Evento,Lead,2026-09-02,,8450.0
+OP1156,Elisa,Indicação,Proposta,2026-05-28,,4810.0
+OP1157,Elisa,Indicação,Oportunidade,2026-07-31,,7730.0
+OP1158,Elisa,Prospecção ativa,Lead,2026-04-12,,12040.0
+OP1159,Elisa,Site,Oportunidade,2026-10-24,,6640.0
+OP1160,Elisa,Evento,Lead,2026-02-02,,5890.0
+OP1161,Elisa,Site,Oportunidade,2026-01-15,,9680.0
+OP1162,Elisa,Indicação,Oportunidade,2026-02-16,,5240.0
+OP1163,Elisa,Prospecção ativa,Lead,2026-03-23,,20190.0
+OP1164,Elisa,Prospecção ativa,Oportunidade,2026-01-24,,4940.0
+OP1165,Elisa,Site,Lead,2026-10-16,,11670.0
+OP1166,Elisa,Site,Lead,2026-01-12,,11050.0
+OP1167,Elisa,Indicação,Lead,2026-01-27,,7440.0
+OP1168,Elisa,Site,Fechado,2026-02-18,2026-04-06,6730.0
+OP1169,Elisa,Indicação,Lead,2026-05-30,,4090.0
+OP1170,Elisa,Site,Lead,2026-01-18,,24160.0
+OP1171,Elisa,Indicação,Lead,2026-05-24,,4730.0
+OP1172,Elisa,Site,Fechado,2026-06-17,2026-08-06,4330.0
+OP1173,Elisa,Indicação,Fechado,2026-09-13,2026-10-11,5000.0
+OP1174,Elisa,Prospecção ativa,Proposta,2026-01-24,,17670.0
+OP1175,Elisa,Site,Proposta,2026-01-06,,9120.0
+OP1176,Elisa,Indicação,Oportunidade,2026-01-27,,8670.0
+OP1177,Elisa,Evento,Fechado,2026-03-09,2026-05-02,4950.0
+OP1178,Elisa,Site,Lead,2026-05-04,,10910.0
+OP1179,Elisa,Indicação,Oportunidade,2026-04-06,,7700.0
+OP1180,Elisa,Indicação,Oportunidade,2026-11-14,,3540.0
+OP1181,Elisa,Evento,Proposta,2026-04-04,,30140.0
+OP1182,Elisa,Site,Oportunidade,2026-08-03,,7360.0
+OP1183,Elisa,Prospecção ativa,Lead,2026-10-23,,6940.0
+OP1184,Elisa,Evento,Oportunidade,2026-03-24,,4060.0
+OP1185,Elisa,Site,Oportunidade,2026-03-09,,8850.0
+OP1186,Elisa,Site,Proposta,2026-05-28,,21920.0
+OP1187,Elisa,Prospecção ativa,Fechado,2026-03-10,2026-05-02,5340.0
+OP1188,Elisa,Site,Oportunidade,2026-02-15,,7890.0
+OP1189,Elisa,Indicação,Lead,2026-08-03,,4990.0
+OP1190,Elisa,Indicação,Lead,2026-02-28,,8190.0
+OP1191,Elisa,Site,Lead,2026-08-11,,9790.0
+OP1192,Elisa,Evento,Lead,2026-01-31,,5230.0
+OP1193,Elisa,Prospecção ativa,Lead,2026-12-07,,11670.0
+OP1194,Elisa,Indicação,Lead,2026-10-23,,7220.0
+OP1195,Elisa,Evento,Oportunidade,2026-10-16,,7470.0
+OP1196,Elisa,Prospecção ativa,Proposta,2026-02-20,,7320.0
+OP1197,Elisa,Site,Proposta,2026-07-22,,3710.0
+OP1198,Elisa,Evento,Lead,2026-01-28,,10150.0
+OP1199,Elisa,Site,Oportunidade,2026-09-25,,9500.0
+OP1200,Elisa,Indicação,Oportunidade,2026-01-03,,10230.0
+OP1201,Fábio,Indicação,Oportunidade,2026-08-25,,11040.0
+OP1202,Fábio,Evento,Lead,2026-04-10,,7810.0
+OP1203,Fábio,Prospecção ativa,Lead,2026-11-14,,5630.0
+OP1204,Fábio,Site,Oportunidade,2026-10-31,,14410.0
+OP1205,Fábio,Evento,Lead,2026-11-12,,10770.0
+OP1206,Fábio,Site,Lead,2026-09-26,,9810.0
+OP1207,Fábio,Prospecção ativa,Lead,2026-09-09,,7270.0
+OP1208,Fábio,Evento,Lead,2026-03-20,,3650.0
+OP1209,Fábio,Evento,Oportunidade,2026-01-07,,10240.0
+OP1210,Fábio,Prospecção ativa,Oportunidade,2026-07-06,,9730.0
+OP1211,Fábio,Indicação,Oportunidade,2026-07-08,,9970.0
+OP1212,Fábio,Prospecção ativa,Oportunidade,2026-02-15,,16710.0
+OP1213,Fábio,Prospecção ativa,Oportunidade,2026-05-11,,3210.0
+OP1214,Fábio,Site,Lead,2026-03-16,,5300.0
+OP1215,Fábio,Site,Lead,2026-11-29,,4750.0
+OP1216,Fábio,Site,Oportunidade,2026-11-30,,4290.0
+OP1217,Fábio,Evento,Oportunidade,2026-08-19,,4710.0
+OP1218,Fábio,Site,Oportunidade,2026-12-06,,6830.0
+OP1219,Fábio,Site,Oportunidade,2026-04-12,,11830.0
+OP1220,Fábio,Indicação,Lead,2026-10-01,,5510.0
+OP1221,Fábio,Site,Lead,2026-02-17,,8570.0
+OP1222,Fábio,Indicação,Lead,2026-04-20,,6870.0
+OP1223,Fábio,Evento,Lead,2026-12-16,,9950.0
+OP1224,Fábio,Indicação,Lead,2026-06-03,,5710.0
+OP1225,Fábio,Indicação,Lead,2026-04-06,,4610.0
+OP1226,Fábio,Prospecção ativa,Fechado,2026-09-14,2026-11-09,6370.0
+OP1227,Fábio,Site,Lead,2026-12-03,,4300.0
+OP1228,Fábio,Prospecção ativa,Lead,2026-11-04,,6390.0
+OP1229,Fábio,Site,Lead,2026-04-02,,2420.0
+OP1230,Fábio,Prospecção ativa,Oportunidade,2026-08-22,,5880.0
+OP1231,Fábio,Site,Lead,2026-05-14,,10930.0
+OP1232,Fábio,Indicação,Oportunidade,2026-01-20,,11160.0
+OP1233,Fábio,Evento,Oportunidade,2026-05-27,,7260.0
+OP1234,Fábio,Evento,Oportunidade,2026-01-11,,9930.0
+OP1235,Fábio,Site,Lead,2026-04-23,,17750.0
+OP1236,Fábio,Indicação,Oportunidade,2026-12-09,,5050.0
+OP1237,Fábio,Indicação,Oportunidade,2026-01-25,,13820.0
+OP1238,Fábio,Site,Oportunidade,2026-08-18,,23640.0
+OP1239,Fábio,Site,Oportunidade,2026-07-11,,10490.0
+OP1240,Fábio,Indicação,Lead,2026-05-19,,6550.0
+OP1241,Fábio,Evento,Proposta,2026-07-16,,5520.0
+OP1242,Fábio,Evento,Lead,2026-11-22,,6790.0
+OP1243,Fábio,Site,Proposta,2026-04-19,,4690.0
+OP1244,Fábio,Indicação,Lead,2026-06-29,,5370.0
+OP1245,Fábio,Indicação,Lead,2026-07-27,,10710.0
+OP1246,Fábio,Evento,Lead,2026-02-03,,6760.0
+OP1247,Fábio,Indicação,Oportunidade,2026-10-08,,4130.0
+OP1248,Fábio,Prospecção ativa,Lead,2026-02-07,,4740.0
+OP1249,Fábio,Site,Lead,2026-11-14,,7830.0
+OP1250,Fábio,Site,Lead,2026-01-10,,12380.0
+OP1251,Fábio,Prospecção ativa,Lead,2026-02-23,,3830.0
+OP1252,Fábio,Evento,Oportunidade,2026-07-23,,9040.0
+OP1253,Fábio,Prospecção ativa,Proposta,2026-08-03,,5160.0
+OP1254,Fábio,Indicação,Lead,2026-11-23,,10630.0
+OP1255,Fábio,Indicação,Oportunidade,2026-12-10,,4830.0
+OP1256,Fábio,Evento,Lead,2026-05-21,,6080.0
+OP1257,Fábio,Prospecção ativa,Oportunidade,2026-06-07,,3680.0
+OP1258,Fábio,Site,Oportunidade,2026-06-09,,3740.0
+OP1259,Fábio,Prospecção ativa,Lead,2026-04-16,,3200.0
+OP1260,Fábio,Evento,Oportunidade,2026-10-11,,4080.0
+OP1261,Fábio,Indicação,Oportunidade,2026-06-07,,3010.0
+OP1262,Fábio,Evento,Lead,2026-01-11,,5910.0
+OP1263,Fábio,Evento,Oportunidade,2026-11-22,,10310.0
+OP1264,Fábio,Indicação,Proposta,2026-03-16,,13000.0
+OP1265,Fábio,Prospecção ativa,Oportunidade,2026-04-30,,5660.0
+OP1266,Fábio,Evento,Lead,2026-07-20,,6710.0
+OP1267,Fábio,Indicação,Fechado,2026-03-08,2026-03-29,5040.0
+OP1268,Fábio,Evento,Proposta,2026-08-10,,9020.0
+OP1269,Fábio,Site,Oportunidade,2026-03-08,,7630.0
+OP1270,Fábio,Indicação,Oportunidade,2026-12-08,,10970.0
+OP1271,Fábio,Site,Oportunidade,2026-02-22,,4400.0
+OP1272,Fábio,Evento,Lead,2026-12-15,,9140.0
+OP1273,Fábio,Prospecção ativa,Lead,2026-01-15,,3820.0
+OP1274,Fábio,Site,Oportunidade,2026-07-03,,6300.0
+OP1275,Fábio,Prospecção ativa,Lead,2026-06-27,,8410.0
+OP1276,Fábio,Indicação,Fechado,2026-03-08,2026-04-18,7140.0
+OP1277,Fábio,Evento,Lead,2026-05-03,,5940.0
+OP1278,Fábio,Site,Oportunidade,2026-11-23,,20930.0
+OP1279,Fábio,Prospecção ativa,Oportunidade,2026-09-17,,2900.0
+OP1280,Fábio,Prospecção ativa,Fechado,2026-08-15,2026-09-02,11170.0
+OP1281,Fábio,Site,Lead,2026-09-07,,7730.0
+OP1282,Fábio,Indicação,Lead,2026-11-17,,11180.0
+OP1283,Fábio,Indicação,Proposta,2026-01-31,,8970.0
+OP1284,Fábio,Evento,Lead,2026-09-11,,44770.0
+OP1285,Fábio,Site,Lead,2026-03-24,,3590.0
+OP1286,Fábio,Evento,Lead,2026-07-09,,5860.0
+OP1287,Fábio,Prospecção ativa,Oportunidade,2026-10-21,,6550.0
+OP1288,Fábio,Site,Proposta,2026-06-12,,11010.0
+OP1289,Fábio,Site,Proposta,2026-06-23,,9010.0
+OP1290,Fábio,Indicação,Oportunidade,2026-07-21,,3480.0
+OP1291,Fábio,Site,Fechado,2026-11-03,2026-11-24,8220.0
+OP1292,Fábio,Evento,Lead,2026-11-03,,8360.0
+OP1293,Fábio,Site,Lead,2026-10-20,,8510.0
+OP1294,Fábio,Site,Lead,2026-05-29,,9580.0
+OP1295,Fábio,Evento,Oportunidade,2026-06-21,,5450.0
+OP1296,Fábio,Indicação,Lead,2026-09-26,,5360.0
+OP1297,Fábio,Site,Lead,2026-07-15,,14020.0
+OP1298,Fábio,Site,Lead,2026-04-02,,7840.0
+OP1299,Fábio,Indicação,Fechado,2026-09-06,2026-10-27,13960.0
+OP1300,Fábio,Prospecção ativa,Oportunidade,2026-11-02,,30780.0
+OP1301,Fábio,Indicação,Oportunidade,2026-04-10,,6350.0
+OP1302,Fábio,Site,Lead,2026-08-15,,4380.0
+OP1303,Fábio,Evento,Lead,2026-05-07,,4180.0
+OP1304,Fábio,Site,Oportunidade,2026-05-01,,4400.0
+OP1305,Fábio,Prospecção ativa,Lead,2026-02-04,,10240.0
+OP1306,Fábio,Site,Lead,2026-02-23,,14300.0
+OP1307,Fábio,Prospecção ativa,Lead,2026-09-05,,11280.0
+OP1308,Fábio,Site,Oportunidade,2026-03-04,,5750.0
+OP1309,Fábio,Evento,Lead,2026-02-15,,11310.0
+OP1310,Fábio,Prospecção ativa,Lead,2026-08-10,,7650.0
+OP1311,Fábio,Site,Oportunidade,2026-03-24,,3870.0
+OP1312,Fábio,Evento,Oportunidade,2026-10-16,,3210.0
+OP1313,Fábio,Site,Oportunidade,2026-10-25,,5370.0
+OP1314,Fábio,Prospecção ativa,Oportunidade,2026-01-25,,7380.0
+OP1315,Fábio,Site,Lead,2026-10-11,,7560.0
+OP1316,Fábio,Indicação,Lead,2026-01-06,,6560.0
+OP1317,Fábio,Prospecção ativa,Oportunidade,2026-07-24,,6460.0
+OP1318,Fábio,Indicação,Oportunidade,2026-05-01,,9860.0
+OP1319,Fábio,Site,Oportunidade,2026-09-22,,7680.0
+OP1320,Fábio,Indicação,Lead,2026-08-19,,10970.0
+OP1321,Fábio,Prospecção ativa,Oportunidade,2026-12-01,,16860.0
+OP1322,Fábio,Prospecção ativa,Oportunidade,2026-10-28,,10340.0
+OP1323,Fábio,Indicação,Oportunidade,2026-10-19,,6300.0
+OP1324,Fábio,Indicação,Lead,2026-06-08,,6950.0
+OP1325,Fábio,Prospecção ativa,Lead,2026-07-07,,4040.0
+OP1326,Fábio,Indicação,Proposta,2026-04-11,,5420.0
+OP1327,Fábio,Site,Lead,2026-07-12,,8420.0
+OP1328,Fábio,Indicação,Lead,2026-09-29,,12700.0
+OP1329,Fábio,Indicação,Oportunidade,2026-03-16,,8720.0
+OP1330,Fábio,Indicação,Lead,2026-05-23,,9010.0
+OP1331,Fábio,Indicação,Oportunidade,2026-04-19,,13370.0
+OP1332,Fábio,Evento,Lead,2026-07-03,,6380.0
+OP1333,Fábio,Indicação,Lead,2026-11-08,,6050.0
+OP1334,Fábio,Site,Lead,2026-07-08,,5180.0
+OP1335,Fábio,Evento,Lead,2026-04-24,,6340.0
+OP1336,Fábio,Indicação,Fechado,2026-08-22,2026-10-12,7840.0
+OP1337,Fábio,Site,Lead,2026-05-23,,3090.0
+OP1338,Fábio,Prospecção ativa,Oportunidade,2026-03-28,,11070.0
+OP1339,Fábio,Site,Lead,2026-02-01,,6650.0
+OP1340,Fábio,Indicação,Lead,2026-03-27,,3610.0
+OP1341,Fábio,Prospecção ativa,Lead,2026-11-24,,5240.0
+OP1342,Fábio,Indicação,Proposta,2026-08-29,,16040.0
+OP1343,Fábio,Evento,Oportunidade,2026-02-16,,6630.0
+OP1344,Fábio,Prospecção ativa,Lead,2026-05-01,,5200.0
+OP1345,Fábio,Indicação,Oportunidade,2026-01-09,,4720.0
+OP1346,Fábio,Indicação,Lead,2026-11-08,,5230.0
+OP1347,Fábio,Site,Oportunidade,2026-08-20,,19570.0
+OP1348,Fábio,Site,Lead,2026-11-18,,11030.0
+OP1349,Fábio,Site,Lead,2026-10-25,,11270.0
+OP1350,Fábio,Indicação,Lead,2026-03-03,,10790.0
+OP1351,Fábio,Evento,Lead,2026-10-01,,4790.0
+OP1352,Fábio,Site,Oportunidade,2026-03-02,,5930.0
+OP1353,Fábio,Evento,Lead,2026-04-07,,7480.0
+OP1354,Fábio,Indicação,Fechado,2026-03-02,2026-03-28,29160.0
+OP1355,Fábio,Evento,Proposta,2026-10-20,,19330.0
+OP1356,Fábio,Indicação,Oportunidade,2026-05-19,,7210.0
+OP1357,Fábio,Site,Lead,2026-01-24,,4920.0
+OP1358,Fábio,Site,Oportunidade,2026-03-29,,6330.0
+OP1359,Fábio,Indicação,Lead,2026-02-05,,11070.0
+OP1360,Fábio,Prospecção ativa,Oportunidade,2026-07-25,,6360.0
+OP1361,Fábio,Evento,Lead,2026-06-16,,5010.0
+OP1362,Fábio,Evento,Lead,2026-02-16,,4710.0
+OP1363,Fábio,Evento,Lead,2026-09-18,,10690.0
+OP1364,Fábio,Site,Lead,2026-01-03,,5220.0
+OP1365,Fábio,Prospecção ativa,Lead,2026-01-29,,14070.0
+OP1366,Fábio,Indicação,Fechado,2026-09-11,2026-10-13,1720.0
+OP1367,Fábio,Indicação,Fechado,2026-05-08,2026-06-30,4670.0
+OP1368,Fábio,Site,Fechado,2026-08-17,2026-10-08,11450.0
+OP1369,Gabi,Indicação,Lead,2026-06-28,,8560.0
+OP1370,Gabi,Indicação,Fechado,2026-09-13,2026-11-05,5990.0
+OP1371,Gabi,Site,Lead,2026-02-28,,5780.0
+OP1372,Gabi,Evento,Lead,2026-06-18,,2700.0
+OP1373,Gabi,Site,Lead,2026-11-17,,11220.0
+OP1374,Gabi,Indicação,Oportunidade,2026-12-13,,4570.0
+OP1375,Gabi,Prospecção ativa,Lead,2026-02-01,,9880.0
+OP1376,Gabi,Indicação,Lead,2026-08-30,,8420.0
+OP1377,Gabi,Indicação,Lead,2026-01-27,,2110.0
+OP1378,Gabi,Prospecção ativa,Lead,2026-08-17,,10450.0
+OP1379,Gabi,Prospecção ativa,Fechado,2026-10-16,2026-11-01,8320.0
+OP1380,Gabi,Site,Lead,2026-10-01,,11630.0
+OP1381,Gabi,Prospecção ativa,Proposta,2026-11-26,,7770.0
+OP1382,Gabi,Site,Oportunidade,2026-10-07,,11330.0
+OP1383,Gabi,Prospecção ativa,Oportunidade,2026-02-05,,10180.0
+OP1384,Gabi,Site,Lead,2026-06-21,,4740.0
+OP1385,Gabi,Indicação,Lead,2026-04-12,,5800.0
+OP1386,Gabi,Indicação,Lead,2026-03-04,,15510.0
+OP1387,Gabi,Indicação,Proposta,2026-11-18,,13050.0
+OP1388,Gabi,Prospecção ativa,Proposta,2026-01-16,,8430.0
+OP1389,Gabi,Indicação,Lead,2026-04-06,,7100.0
+OP1390,Gabi,Indicação,Oportunidade,2026-08-06,,7000.0
+OP1391,Gabi,Indicação,Fechado,2026-03-29,2026-05-12,15320.0
+OP1392,Gabi,Prospecção ativa,Lead,2026-03-09,,8460.0
+OP1393,Gabi,Indicação,Fechado,2026-07-11,2026-07-19,5650.0
+OP1394,Gabi,Site,Lead,2026-12-16,,5030.0
+OP1395,Gabi,Prospecção ativa,Oportunidade,2026-03-15,,2700.0
+OP1396,Gabi,Prospecção ativa,Lead,2026-07-18,,6570.0
+OP1397,Gabi,Site,Fechado,2026-09-22,2026-10-13,6340.0
+OP1398,Gabi,Indicação,Lead,2026-05-27,,6480.0
+OP1399,Gabi,Evento,Lead,2026-04-08,,7520.0
+OP1400,Gabi,Indicação,Oportunidade,2026-09-28,,6480.0
+OP1401,Gabi,Indicação,Proposta,2026-10-30,,4780.0
+OP1402,Gabi,Prospecção ativa,Lead,2026-07-12,,13940.0
+OP1403,Gabi,Indicação,Lead,2026-05-15,,15280.0
+OP1404,Gabi,Site,Proposta,2026-11-16,,7780.0
+OP1405,Gabi,Site,Lead,2026-07-03,,7910.0
+OP1406,Gabi,Indicação,Oportunidade,2026-01-17,,6520.0
+OP1407,Gabi,Indicação,Lead,2026-12-07,,5130.0
+OP1408,Gabi,Indicação,Fechado,2026-07-10,2026-07-30,2750.0
+OP1409,Gabi,Prospecção ativa,Lead,2026-04-12,,5120.0
+OP1410,Gabi,Evento,Lead,2026-09-23,,2420.0
+OP1411,Gabi,Indicação,Lead,2026-04-12,,15730.0
+OP1412,Gabi,Prospecção ativa,Lead,2026-07-08,,18350.0
+OP1413,Gabi,Prospecção ativa,Lead,2026-05-30,,10340.0
+OP1414,Gabi,Prospecção ativa,Oportunidade,2026-05-24,,4590.0
+OP1415,Gabi,Prospecção ativa,Lead,2026-04-02,,5910.0
+OP1416,Gabi,Site,Oportunidade,2026-06-25,,4560.0
+OP1417,Gabi,Evento,Lead,2026-03-15,,8600.0
+OP1418,Gabi,Prospecção ativa,Lead,2026-09-22,,6350.0
+OP1419,Gabi,Evento,Fechado,2026-08-09,2026-10-03,6440.0
+OP1420,Gabi,Evento,Proposta,2026-12-16,,32090.0
+OP1421,Gabi,Site,Lead,2026-02-12,,6110.0
+OP1422,Gabi,Indicação,Fechado,2026-02-26,2026-04-08,6670.0
+OP1423,Gabi,Evento,Proposta,2026-03-01,,4570.0
+OP1424,Gabi,Site,Lead,2026-03-18,,6820.0
+OP1425,Gabi,Evento,Lead,2026-01-18,,9360.0
+OP1426,Gabi,Prospecção ativa,Oportunidade,2026-10-03,,11830.0
+OP1427,Gabi,Prospecção ativa,Lead,2026-02-08,,4720.0
+OP1428,Gabi,Indicação,Lead,2026-10-06,,10540.0
+OP1429,Gabi,Evento,Lead,2026-05-03,,8720.0
+OP1430,Gabi,Site,Proposta,2026-01-15,,3350.0
+OP1431,Gabi,Site,Proposta,2026-12-08,,2150.0
+OP1432,Gabi,Prospecção ativa,Fechado,2026-10-10,2026-11-23,8920.0
+OP1433,Gabi,Indicação,Fechado,2026-01-27,2026-03-01,5190.0
+OP1434,Gabi,Prospecção ativa,Proposta,2026-07-06,,6170.0
+OP1435,Gabi,Prospecção ativa,Proposta,2026-03-20,,15200.0
+OP1436,Gabi,Prospecção ativa,Proposta,2026-12-01,,7580.0
+OP1437,Gabi,Site,Lead,2026-07-20,,6980.0
+OP1438,Gabi,Indicação,Proposta,2026-06-17,,16800.0
+OP1439,Gabi,Indicação,Oportunidade,2026-01-06,,2820.0
+OP1440,Gabi,Site,Fechado,2026-11-10,2026-11-27,6260.0
+OP1441,Gabi,Site,Lead,2026-02-14,,16080.0
+OP1442,Gabi,Evento,Oportunidade,2026-10-10,,16710.0
+OP1443,Gabi,Indicação,Lead,2026-09-12,,10530.0
+OP1444,Gabi,Site,Oportunidade,2026-09-02,,24000.0
+OP1445,Gabi,Evento,Oportunidade,2026-05-29,,4010.0
+OP1446,Gabi,Prospecção ativa,Oportunidade,2026-06-10,,6340.0
+OP1447,Gabi,Site,Oportunidade,2026-10-18,,6280.0
+OP1448,Gabi,Site,Proposta,2026-02-26,,8160.0
+OP1449,Gabi,Prospecção ativa,Lead,2026-01-05,,5320.0
+OP1450,Gabi,Evento,Fechado,2026-06-09,2026-07-27,8340.0
+OP1451,Gabi,Prospecção ativa,Proposta,2026-11-11,,10860.0
+OP1452,Gabi,Indicação,Proposta,2026-12-13,,6240.0
+OP1453,Gabi,Prospecção ativa,Lead,2026-02-16,,3560.0
+OP1454,Gabi,Prospecção ativa,Lead,2026-05-21,,8990.0
+OP1455,Gabi,Site,Lead,2026-11-08,,8680.0
+OP1456,Gabi,Evento,Oportunidade,2026-04-21,,5160.0
+OP1457,Gabi,Indicação,Lead,2026-05-14,,7800.0
+OP1458,Gabi,Site,Lead,2026-11-17,,6550.0
+OP1459,Gabi,Indicação,Oportunidade,2026-09-19,,9640.0
+OP1460,Gabi,Prospecção ativa,Oportunidade,2026-09-18,,6140.0
+OP1461,Gabi,Evento,Lead,2026-07-19,,8490.0
+OP1462,Gabi,Evento,Oportunidade,2026-09-27,,10250.0
+OP1463,Gabi,Site,Lead,2026-04-29,,10820.0
+OP1464,Gabi,Prospecção ativa,Proposta,2026-06-26,,4070.0
+OP1465,Gabi,Evento,Lead,2026-03-18,,5500.0
+OP1466,Gabi,Evento,Lead,2026-07-01,,13200.0
+OP1467,Gabi,Evento,Oportunidade,2026-04-28,,3710.0
+OP1468,Gabi,Site,Lead,2026-09-20,,6490.0
+OP1469,Gabi,Indicação,Lead,2026-05-15,,9290.0
+OP1470,Gabi,Prospecção ativa,Oportunidade,2026-05-27,,4490.0
+OP1471,Gabi,Prospecção ativa,Oportunidade,2026-02-09,,3600.0
+OP1472,Gabi,Indicação,Fechado,2026-05-17,2026-06-16,2430.0
+OP1473,Gabi,Prospecção ativa,Lead,2026-07-21,,4130.0
+OP1474,Gabi,Indicação,Lead,2026-04-26,,6570.0
+OP1475,Gabi,Evento,Oportunidade,2026-07-22,,7150.0
+OP1476,Gabi,Site,Lead,2026-08-17,,9080.0
+OP1477,Gabi,Prospecção ativa,Lead,2026-11-07,,8060.0
+OP1478,Gabi,Site,Lead,2026-08-13,,2200.0
+OP1479,Gabi,Prospecção ativa,Lead,2026-04-25,,3580.0
+OP1480,Gabi,Indicação,Proposta,2026-09-11,,4820.0
+OP1481,Gabi,Site,Lead,2026-11-11,,5820.0
+OP1482,Gabi,Evento,Oportunidade,2026-12-15,,23410.0
+OP1483,Gabi,Site,Lead,2026-01-11,,23110.0
+OP1484,Gabi,Indicação,Lead,2026-09-23,,9270.0
+OP1485,Gabi,Indicação,Oportunidade,2026-01-17,,5700.0
+OP1486,Gabi,Prospecção ativa,Fechado,2026-08-25,2026-09-19,7390.0
+OP1487,Gabi,Site,Oportunidade,2026-08-27,,21680.0
+OP1488,Gabi,Indicação,Lead,2026-10-26,,7480.0
+OP1489,Gabi,Prospecção ativa,Lead,2026-06-27,,3290.0
+OP1490,Gabi,Indicação,Fechado,2026-10-15,2026-11-26,7240.0
+OP1491,Gabi,Evento,Lead,2026-03-09,,15410.0
+OP1492,Gabi,Indicação,Oportunidade,2026-02-12,,7240.0
+OP1493,Gabi,Evento,Oportunidade,2026-03-07,,3710.0
+OP1494,Gabi,Site,Proposta,2026-07-11,,5780.0
+OP1495,Gabi,Site,Lead,2026-03-13,,14390.0
+OP1496,Gabi,Indicação,Lead,2026-10-03,,5410.0
+OP1497,Gabi,Site,Oportunidade,2026-04-08,,9580.0
+OP1498,Gabi,Site,Lead,2026-11-13,,9500.0
+OP1499,Gabi,Indicação,Oportunidade,2026-08-25,,7630.0
+OP1500,Gabi,Evento,Fechado,2026-04-30,2026-05-25,3030.0
+OP1501,Gabi,Site,Lead,2026-01-04,,3920.0
+OP1502,Gabi,Site,Oportunidade,2026-10-06,,6240.0
+OP1503,Gabi,Site,Lead,2026-01-30,,8770.0
+OP1504,Gabi,Indicação,Lead,2026-07-21,,3500.0
+OP1505,Gabi,Indicação,Lead,2026-02-09,,12560.0
+OP1506,Gabi,Site,Lead,2026-04-24,,13680.0
+OP1507,Gabi,Evento,Proposta,2026-05-04,,6840.0
+OP1508,Gabi,Indicação,Fechado,2026-04-06,2026-04-23,4490.0
+OP1509,Gabi,Prospecção ativa,Oportunidade,2026-04-13,,11080.0
+OP1510,Gabi,Site,Lead,2026-03-23,,5000.0
+OP1511,Gabi,Prospecção ativa,Oportunidade,2026-11-26,,6280.0
+OP1512,Gabi,Site,Oportunidade,2026-08-18,,3930.0
+OP1513,Gabi,Indicação,Lead,2026-10-24,,7910.0
+OP1514,Gabi,Indicação,Fechado,2026-01-21,2026-02-04,5030.0
+OP1515,Gabi,Indicação,Proposta,2026-12-03,,3600.0
+OP1516,Gabi,Indicação,Oportunidade,2026-09-14,,4200.0
+OP1517,Gabi,Site,Lead,2026-11-22,,6240.0
+OP1518,Gabi,Indicação,Fechado,2026-02-05,2026-04-03,13390.0
+OP1519,Gabi,Prospecção ativa,Oportunidade,2026-02-10,,5290.0
+OP1520,Gabi,Prospecção ativa,Oportunidade,2026-02-26,,5800.0
+OP1521,Gabi,Indicação,Lead,2026-07-30,,5000.0
+OP1522,Gabi,Site,Lead,2026-05-03,,4290.0
+OP1523,Gabi,Site,Oportunidade,2026-09-26,,11520.0
+OP1524,Gabi,Indicação,Lead,2026-02-04,,6670.0
+OP1525,Gabi,Indicação,Lead,2026-07-10,,6410.0
+OP1526,Gabi,Site,Lead,2026-04-11,,9590.0
+OP1527,Gabi,Site,Lead,2026-03-01,,16060.0
+OP1528,Gabi,Indicação,Oportunidade,2026-07-21,,8220.0
+OP1529,Gabi,Evento,Oportunidade,2026-11-20,,3260.0
+OP1530,Gabi,Indicação,Lead,2026-09-17,,4040.0
+OP1531,Gabi,Prospecção ativa,Proposta,2026-02-21,,14040.0
+OP1532,Gabi,Site,Oportunidade,2026-07-09,,5770.0
+OP1533,Gabi,Indicação,Fechado,2026-06-22,2026-08-15,3540.0
+OP1534,Gabi,Prospecção ativa,Proposta,2026-11-30,,12200.0
+OP1535,Gabi,Indicação,Lead,2026-09-30,,4870.0
+OP1536,Gabi,Site,Oportunidade,2026-07-06,,4160.0
+OP1537,Gabi,Evento,Proposta,2026-06-25,,7670.0
+OP1538,Gabi,Indicação,Lead,2026-06-24,,7140.0
+OP1539,Gabi,Evento,Oportunidade,2026-10-30,,8350.0
+OP1540,Gabi,Site,Lead,2026-01-23,,11150.0
+OP1541,Gabi,Evento,Oportunidade,2026-09-08,,3700.0
+OP1542,Gabi,Indicação,Lead,2026-06-14,,8110.0
+OP1543,Gabi,Evento,Oportunidade,2026-10-28,,11730.0
+OP1544,Gabi,Site,Lead,2026-08-13,,12850.0
+OP1545,Gabi,Prospecção ativa,Oportunidade,2026-07-13,,8110.0
+OP1546,Gabi,Site,Fechado,2026-01-23,2026-03-12,10850.0
+OP1547,Gabi,Site,Fechado,2026-07-17,2026-08-05,29180.0
+OP1548,Gabi,Site,Lead,2026-03-09,,11680.0
+OP1549,Gabi,Evento,Lead,2026-03-31,,9680.0
+OP1550,Gabi,Indicação,Proposta,2026-01-18,,4340.0
+OP1551,Gabi,Indicação,Proposta,2026-06-07,,8840.0
+OP1552,Gabi,Evento,Fechado,2026-04-16,2026-06-04,6170.0
+OP1553,Gabi,Site,Oportunidade,2026-02-28,,7970.0
+OP1554,Gabi,Indicação,Lead,2026-02-04,,5060.0
+OP1555,Gabi,Site,Oportunidade,2026-07-13,,14910.0
+OP1556,Gabi,Evento,Lead,2026-02-18,,8610.0
+OP1557,Gabi,Prospecção ativa,Lead,2026-08-31,,5950.0
+OP1558,Gabi,Prospecção ativa,Lead,2026-10-21,,4740.0
+OP1559,Gabi,Indicação,Oportunidade,2026-06-28,,4180.0
+OP1560,Gabi,Prospecção ativa,Lead,2026-01-10,,1940.0
+OP1561,Gabi,Indicação,Oportunidade,2026-11-22,,9350.0
+OP1562,Gabi,Evento,Oportunidade,2026-03-06,,4540.0
+OP1563,Gabi,Indicação,Oportunidade,2026-12-02,,9820.0
+OP1564,Gabi,Indicação,Proposta,2026-10-12,,7880.0
+OP1565,Gabi,Site,Lead,2026-05-03,,5590.0
+OP1566,Gabi,Indicação,Lead,2026-06-23,,7120.0
+OP1567,Gabi,Indicação,Lead,2026-07-10,,14150.0
+OP1568,Gabi,Site,Lead,2026-03-31,,9030.0
+OP1569,Gabi,Evento,Proposta,2026-05-11,,5920.0
+OP1570,Gabi,Prospecção ativa,Lead,2026-11-01,,6410.0
+OP1571,Gabi,Indicação,Lead,2026-01-15,,4060.0
+OP1572,Gabi,Indicação,Oportunidade,2026-08-17,,5800.0
+OP1573,Gabi,Indicação,Lead,2026-08-02,,4110.0
+OP1574,Gabi,Site,Lead,2026-01-30,,5760.0
+OP1575,Gabi,Prospecção ativa,Oportunidade,2026-05-01,,3950.0
+OP1576,Gabi,Evento,Lead,2026-02-23,,6120.0
+OP1577,Gabi,Evento,Oportunidade,2026-01-02,,8250.0
+OP1578,Gabi,Indicação,Lead,2026-06-05,,3310.0
+OP1579,Gabi,Site,Oportunidade,2026-11-22,,5970.0
+OP1580,Gabi,Site,Fechado,2026-07-09,2026-09-05,7820.0
+OP1581,Gabi,Site,Proposta,2026-09-28,,19780.0
+OP1582,Gabi,Evento,Lead,2026-01-12,,8180.0
+OP1583,Gabi,Site,Lead,2026-08-16,,3970.0
+OP1584,Gabi,Site,Lead,2026-07-28,,3910.0
+OP1585,Gabi,Indicação,Proposta,2026-04-20,,3610.0
+OP1586,Gabi,Site,Lead,2026-09-16,,9320.0
+OP1587,Gabi,Site,Lead,2026-09-01,,8950.0
+OP1588,Gabi,Site,Proposta,2026-09-18,,22380.0
+OP1589,Gabi,Evento,Oportunidade,2026-02-16,,5890.0
+OP1590,Gabi,Evento,Fechado,2026-07-30,2026-08-31,7700.0
+OP1591,Gabi,Evento,Oportunidade,2026-08-29,,3640.0
+OP1592,Gabi,Indicação,Oportunidade,2026-11-19,,9970.0
+OP1593,Gabi,Prospecção ativa,Lead,2026-11-16,,3780.0
+OP1594,Gabi,Indicação,Lead,2026-05-31,,6020.0
+OP1595,Gabi,Indicação,Lead,2026-12-14,,4840.0
+OP1596,Gabi,Site,Lead,2026-01-07,,5160.0
+OP1597,Hugo,Site,Oportunidade,2026-08-14,,11620.0
+OP1598,Hugo,Prospecção ativa,Fechado,2026-01-29,2026-02-09,9400.0
+OP1599,Hugo,Evento,Oportunidade,2026-08-12,,8070.0
+OP1600,Hugo,Site,Oportunidade,2026-02-20,,8690.0
+OP1601,Hugo,Indicação,Lead,2026-02-26,,7300.0
+OP1602,Hugo,Indicação,Oportunidade,2026-07-14,,13750.0
+OP1603,Hugo,Site,Oportunidade,2026-09-28,,13020.0
+OP1604,Hugo,Site,Lead,2026-03-24,,4020.0
+OP1605,Hugo,Prospecção ativa,Proposta,2026-12-14,,12350.0
+OP1606,Hugo,Indicação,Lead,2026-06-29,,5860.0
+OP1607,Hugo,Site,Lead,2026-04-07,,9410.0
+OP1608,Hugo,Indicação,Lead,2026-02-09,,5990.0
+OP1609,Hugo,Prospecção ativa,Lead,2026-05-04,,14330.0
+OP1610,Hugo,Indicação,Lead,2026-09-16,,8940.0
+OP1611,Hugo,Prospecção ativa,Lead,2026-05-30,,14140.0
+OP1612,Hugo,Site,Lead,2026-11-04,,12590.0
+OP1613,Hugo,Site,Fechado,2026-03-23,2026-04-28,10860.0
+OP1614,Hugo,Site,Oportunidade,2026-10-30,,4280.0
+OP1615,Hugo,Evento,Lead,2026-05-20,,2590.0
+OP1616,Hugo,Evento,Proposta,2026-01-13,,12440.0
+OP1617,Hugo,Site,Lead,2026-04-03,,6510.0
+OP1618,Hugo,Site,Lead,2026-06-09,,10690.0
+OP1619,Hugo,Evento,Lead,2026-01-15,,4470.0
+OP1620,Hugo,Indicação,Lead,2026-11-08,,7250.0
+OP1621,Hugo,Prospecção ativa,Oportunidade,2026-11-06,,8450.0
+OP1622,Hugo,Site,Oportunidade,2026-06-11,,5710.0
+OP1623,Hugo,Evento,Lead,2026-10-25,,6880.0
+OP1624,Hugo,Evento,Proposta,2026-07-25,,4920.0
+OP1625,Hugo,Prospecção ativa,Lead,2026-03-29,,10070.0
+OP1626,Hugo,Indicação,Fechado,2026-04-07,2026-05-29,11320.0
+OP1627,Hugo,Site,Lead,2026-06-16,,6470.0
+OP1628,Hugo,Evento,Proposta,2026-09-03,,16830.0
+OP1629,Hugo,Indicação,Oportunidade,2026-07-07,,4910.0
+OP1630,Hugo,Prospecção ativa,Lead,2026-06-03,,6920.0
+OP1631,Hugo,Site,Oportunidade,2026-03-18,,7110.0
+OP1632,Hugo,Evento,Oportunidade,2026-12-16,,4230.0
+OP1633,Hugo,Site,Lead,2026-03-03,,8500.0
+OP1634,Hugo,Site,Lead,2026-10-27,,15480.0
+OP1635,Hugo,Prospecção ativa,Lead,2026-10-11,,6930.0
+OP1636,Hugo,Indicação,Lead,2026-07-08,,7020.0
+OP1637,Hugo,Site,Proposta,2026-10-30,,7370.0
+OP1638,Hugo,Indicação,Oportunidade,2026-07-18,,8000.0
+OP1639,Hugo,Site,Fechado,2026-01-28,2026-03-21,5740.0
+OP1640,Hugo,Site,Oportunidade,2026-04-23,,4800.0
+OP1641,Hugo,Indicação,Lead,2026-08-17,,6280.0
+OP1642,Hugo,Site,Lead,2026-01-16,,19110.0
+OP1643,Hugo,Prospecção ativa,Lead,2026-10-05,,6070.0
+OP1644,Hugo,Site,Oportunidade,2026-06-26,,18450.0
+OP1645,Hugo,Prospecção ativa,Lead,2026-05-24,,10770.0
+OP1646,Hugo,Site,Lead,2026-01-13,,7700.0
+OP1647,Hugo,Indicação,Lead,2026-07-16,,4240.0
+OP1648,Hugo,Indicação,Lead,2026-02-11,,9940.0
+OP1649,Hugo,Evento,Proposta,2026-03-14,,13970.0
+OP1650,Hugo,Evento,Oportunidade,2026-01-08,,2890.0
+OP1651,Hugo,Evento,Lead,2026-08-01,,3730.0
+OP1652,Hugo,Prospecção ativa,Proposta,2026-07-24,,12170.0
+OP1653,Hugo,Prospecção ativa,Oportunidade,2026-06-22,,6420.0
+OP1654,Hugo,Prospecção ativa,Fechado,2026-04-11,2026-05-03,3400.0
+OP1655,Hugo,Evento,Lead,2026-06-27,,3030.0
+OP1656,Hugo,Site,Oportunidade,2026-06-04,,5680.0
+OP1657,Hugo,Evento,Lead,2026-07-31,,9070.0
+OP1658,Hugo,Prospecção ativa,Lead,2026-01-25,,7560.0
+OP1659,Hugo,Site,Oportunidade,2026-11-05,,5270.0
+OP1660,Hugo,Evento,Oportunidade,2026-03-01,,8280.0
+OP1661,Hugo,Site,Lead,2026-04-02,,5470.0
+OP1662,Hugo,Site,Proposta,2026-04-18,,3080.0
+OP1663,Hugo,Indicação,Lead,2026-09-04,,8850.0
+OP1664,Hugo,Evento,Proposta,2026-01-20,,8320.0
+OP1665,Hugo,Prospecção ativa,Lead,2026-02-07,,4310.0
+OP1666,Hugo,Site,Lead,2026-02-14,,10050.0
+OP1667,Hugo,Site,Proposta,2026-01-25,,5570.0
+OP1668,Hugo,Indicação,Oportunidade,2026-06-16,,2740.0
+OP1669,Hugo,Prospecção ativa,Lead,2026-09-03,,4210.0
+OP1670,Hugo,Prospecção ativa,Proposta,2026-01-05,,7830.0
+OP1671,Hugo,Evento,Oportunidade,2026-10-17,,11750.0
+OP1672,Hugo,Indicação,Lead,2026-03-26,,3640.0
+OP1673,Hugo,Indicação,Lead,2026-03-03,,12660.0
+OP1674,Hugo,Indicação,Lead,2026-06-02,,3520.0
+OP1675,Hugo,Site,Lead,2026-05-23,,4610.0
+OP1676,Hugo,Prospecção ativa,Proposta,2026-04-17,,17150.0
+OP1677,Hugo,Indicação,Oportunidade,2026-05-17,,7680.0
+OP1678,Hugo,Indicação,Lead,2026-11-16,,9520.0
+OP1679,Hugo,Evento,Lead,2026-05-26,,12980.0
+OP1680,Hugo,Indicação,Lead,2026-10-02,,4810.0
+OP1681,Hugo,Indicação,Oportunidade,2026-07-30,,7840.0
+OP1682,Hugo,Indicação,Fechado,2026-10-17,2026-11-23,8920.0
+OP1683,Hugo,Indicação,Fechado,2026-06-04,2026-06-30,11310.0
+OP1684,Hugo,Site,Oportunidade,2026-07-13,,12440.0
+OP1685,Hugo,Indicação,Oportunidade,2026-02-01,,4860.0
+OP1686,Hugo,Site,Lead,2026-09-16,,8700.0
+OP1687,Hugo,Site,Oportunidade,2026-06-06,,3440.0
+OP1688,Hugo,Evento,Fechado,2026-05-27,2026-07-12,6930.0
+OP1689,Hugo,Evento,Oportunidade,2026-08-08,,7730.0
+OP1690,Hugo,Prospecção ativa,Lead,2026-07-19,,5080.0
+OP1691,Hugo,Indicação,Oportunidade,2026-10-04,,9550.0
+OP1692,Hugo,Indicação,Lead,2026-10-03,,10970.0
+OP1693,Hugo,Site,Oportunidade,2026-12-10,,8370.0
+OP1694,Hugo,Site,Lead,2026-01-23,,11490.0
+OP1695,Hugo,Prospecção ativa,Proposta,2026-11-29,,12670.0
+OP1696,Hugo,Evento,Lead,2026-12-09,,8070.0
+OP1697,Hugo,Indicação,Lead,2026-09-12,,16710.0
+OP1698,Hugo,Prospecção ativa,Oportunidade,2026-08-14,,14080.0
+OP1699,Hugo,Evento,Lead,2026-06-16,,5890.0
+OP1700,Hugo,Indicação,Proposta,2026-03-11,,5510.0
+OP1701,Hugo,Indicação,Oportunidade,2026-05-22,,5370.0
+OP1702,Hugo,Site,Lead,2026-03-22,,4080.0
+OP1703,Hugo,Evento,Lead,2026-06-02,,9530.0
+OP1704,Hugo,Prospecção ativa,Oportunidade,2026-08-05,,4230.0
+OP1705,Hugo,Site,Oportunidade,2026-10-12,,5600.0
+OP1706,Hugo,Site,Lead,2026-03-24,,9530.0
+OP1707,Hugo,Indicação,Oportunidade,2026-01-06,,3200.0
+OP1708,Hugo,Prospecção ativa,Lead,2026-04-06,,8930.0
+OP1709,Hugo,Site,Proposta,2026-12-12,,6630.0
+OP1710,Hugo,Site,Lead,2026-08-09,,2820.0
+OP1711,Hugo,Site,Lead,2026-02-21,,21920.0
+OP1712,Hugo,Indicação,Lead,2026-02-09,,4740.0
+OP1713,Hugo,Prospecção ativa,Lead,2026-08-28,,5920.0
+OP1714,Hugo,Evento,Fechado,2026-01-15,2026-02-17,6560.0
+OP1715,Hugo,Evento,Lead,2026-10-04,,8880.0
+OP1716,Hugo,Site,Lead,2026-06-08,,13190.0
+OP1717,Hugo,Site,Oportunidade,2026-06-12,,8420.0
+OP1718,Hugo,Prospecção ativa,Lead,2026-01-23,,6790.0
+OP1719,Hugo,Site,Lead,2026-08-26,,11120.0
+OP1720,Hugo,Indicação,Lead,2026-05-15,,11870.0
+OP1721,Hugo,Site,Lead,2026-11-01,,9140.0
+OP1722,Hugo,Indicação,Oportunidade,2026-09-16,,7320.0
+OP1723,Hugo,Site,Proposta,2026-05-16,,5580.0
+OP1724,Hugo,Site,Lead,2026-11-17,,6820.0
+OP1725,Hugo,Site,Oportunidade,2026-07-04,,3230.0
+OP1726,Hugo,Indicação,Lead,2026-10-17,,14330.0
+OP1727,Hugo,Indicação,Oportunidade,2026-02-06,,13230.0
+OP1728,Hugo,Indicação,Proposta,2026-10-14,,8350.0
+OP1729,Hugo,Evento,Lead,2026-09-05,,6950.0
+OP1730,Hugo,Prospecção ativa,Oportunidade,2026-02-26,,14610.0
+OP1731,Hugo,Site,Lead,2026-01-24,,9280.0
+OP1732,Hugo,Prospecção ativa,Lead,2026-01-16,,4170.0
+OP1733,Hugo,Indicação,Oportunidade,2026-10-09,,5760.0
+OP1734,Hugo,Indicação,Fechado,2026-04-26,2026-05-30,4790.0
+OP1735,Hugo,Site,Lead,2026-07-09,,11920.0
+OP1736,Hugo,Indicação,Oportunidade,2026-01-10,,9280.0
+OP1737,Hugo,Indicação,Fechado,2026-03-23,2026-05-15,5190.0
+OP1738,Hugo,Prospecção ativa,Oportunidade,2026-10-14,,14010.0
+OP1739,Hugo,Indicação,Oportunidade,2026-03-10,,6970.0
+OP1740,Hugo,Indicação,Lead,2026-06-19,,6170.0
+OP1741,Hugo,Site,Lead,2026-09-10,,6020.0
+OP1742,Hugo,Site,Lead,2026-08-23,,12420.0
+OP1743,Hugo,Prospecção ativa,Oportunidade,2026-02-26,,6760.0
+OP1744,Hugo,Prospecção ativa,Lead,2026-08-03,,8330.0
+OP1745,Hugo,Site,Lead,2026-11-26,,8720.0
+OP1746,Hugo,Site,Lead,2026-04-16,,9620.0
+OP1747,Hugo,Evento,Proposta,2026-05-09,,7220.0
+OP1748,Hugo,Indicação,Lead,2026-05-31,,5560.0
+OP1749,Hugo,Evento,Proposta,2026-03-04,,8440.0
+OP1750,Hugo,Prospecção ativa,Oportunidade,2026-07-15,,3530.0
+OP1751,Hugo,Site,Oportunidade,2026-03-16,,12640.0
+OP1752,Hugo,Evento,Lead,2026-07-03,,10510.0
+OP1753,Hugo,Indicação,Fechado,2026-03-02,2026-03-23,11560.0
+OP1754,Hugo,Site,Lead,2026-08-29,,2420.0
+OP1755,Hugo,Indicação,Oportunidade,2026-05-26,,8690.0
+OP1756,Hugo,Evento,Lead,2026-01-19,,7150.0
+OP1757,Hugo,Indicação,Oportunidade,2026-02-13,,10780.0
+OP1758,Hugo,Indicação,Fechado,2026-05-26,2026-06-23,6930.0
+OP1759,Hugo,Indicação,Lead,2026-08-22,,11320.0
+OP1760,Hugo,Evento,Oportunidade,2026-03-17,,5190.0
+OP1761,Hugo,Indicação,Lead,2026-04-11,,3510.0
+OP1762,Hugo,Indicação,Lead,2026-06-12,,5640.0
+OP1763,Hugo,Prospecção ativa,Proposta,2026-05-18,,16450.0
+OP1764,Hugo,Site,Oportunidade,2026-09-25,,3560.0
+OP1765,Hugo,Evento,Proposta,2026-06-26,,8340.0
+OP1766,Hugo,Site,Lead,2026-06-12,,4030.0
+OP1767,Hugo,Indicação,Lead,2026-09-05,,3460.0
+OP1768,Hugo,Site,Lead,2026-07-31,,7020.0
+OP1769,Hugo,Prospecção ativa,Oportunidade,2026-06-25,,14000.0
+OP1770,Hugo,Prospecção ativa,Lead,2026-07-02,,10000.0
+OP1771,Hugo,Indicação,Oportunidade,2026-05-21,,3270.0
+OP1772,Hugo,Indicação,Lead,2026-03-22,,7410.0
+OP1773,Hugo,Evento,Lead,2026-07-08,,10620.0
+OP1774,Hugo,Evento,Oportunidade,2026-05-26,,8150.0
+OP1775,Hugo,Site,Oportunidade,2026-06-02,,7880.0
+OP1776,Hugo,Prospecção ativa,Lead,2026-10-17,,4230.0
+OP1777,Hugo,Indicação,Lead,2026-02-25,,7640.0
+OP1778,Hugo,Indicação,Oportunidade,2026-09-16,,6520.0
+OP1779,Hugo,Site,Oportunidade,2026-03-01,,2980.0
+OP1780,Hugo,Prospecção ativa,Lead,2026-09-14,,6800.0
+OP1781,Hugo,Site,Proposta,2026-02-21,,5980.0
+OP1782,Hugo,Site,Oportunidade,2026-10-15,,7710.0
+OP1783,Hugo,Indicação,Fechado,2026-05-22,2026-06-14,7370.0
+OP1784,Hugo,Indicação,Fechado,2026-04-14,2026-05-24,5550.0
+OP1785,Hugo,Indicação,Lead,2026-02-23,,8090.0
+OP1786,Hugo,Indicação,Oportunidade,2026-04-16,,4750.0
+OP1787,Hugo,Indicação,Proposta,2026-05-25,,4650.0
+OP1788,Hugo,Evento,Lead,2026-05-09,,12260.0
+OP1789,Hugo,Evento,Lead,2026-05-13,,4680.0
+OP1790,Hugo,Evento,Oportunidade,2026-12-02,,5870.0
+OP1791,Hugo,Indicação,Oportunidade,2026-03-14,,13480.0
+OP1792,Hugo,Indicação,Fechado,2026-10-07,2026-11-12,4500.0
+OP1793,Hugo,Indicação,Oportunidade,2026-08-22,,5820.0
+OP1794,Hugo,Indicação,Proposta,2026-10-12,,7090.0
+OP1795,Hugo,Prospecção ativa,Lead,2026-11-09,,7070.0
+OP1796,Hugo,Prospecção ativa,Oportunidade,2026-12-12,,7990.0
+OP1797,Hugo,Prospecção ativa,Lead,2026-10-07,,8920.0
+OP1798,Hugo,Prospecção ativa,Oportunidade,2026-02-25,,23290.0
+OP1799,Hugo,Site,Oportunidade,2026-01-20,,10200.0
+OP1800,Hugo,Evento,Fechado,2026-05-27,2026-07-26,5600.0
+OP1801,Hugo,Site,Oportunidade,2026-08-08,,8690.0
+OP1802,Hugo,Site,Proposta,2026-09-17,,7620.0
+OP1803,Hugo,Indicação,Oportunidade,2026-03-28,,7350.0
+OP1804,Hugo,Prospecção ativa,Oportunidade,2026-04-23,,5730.0
+OP1805,Hugo,Indicação,Oportunidade,2026-06-04,,4350.0
+OP1806,Hugo,Evento,Lead,2026-12-14,,7440.0
+OP1807,Hugo,Site,Proposta,2026-05-01,,12210.0
+OP1808,Hugo,Prospecção ativa,Oportunidade,2026-04-18,,11200.0
+OP1809,Hugo,Indicação,Proposta,2026-06-16,,4840.0
+OP1810,Hugo,Prospecção ativa,Lead,2026-01-23,,2940.0
+OP1811,Hugo,Site,Oportunidade,2026-05-16,,5170.0
+OP1812,Hugo,Evento,Lead,2026-10-31,,12580.0

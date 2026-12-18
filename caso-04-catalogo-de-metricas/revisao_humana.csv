@@ -1,0 +1,52 @@
+grupo_a,texto_a,grupo_b,texto_b,similaridade
+C37,TICKET MÉDIO DO PEDIDO DE COMPRA,C28,Valor comprado total,0.67
+C02,Percentual de cancelamento de pedidos,C01,Tx de cancelamento,0.67
+C28,Valor comprado total,C37,VALOR MÉDIO POR PEDIDO DE COMPRA,0.67
+C09,Saving em negociação,C16,ECONOMIA OBTIDA EM NEGOCIAÇÃO,0.67
+C32,QTD DE COMPRAS EMERGENCIAIS,C36,Número de POs,0.67
+C34,Percentual de compras emergenciais,C40,Tx de emergenciais,0.67
+C13,% MÉDIO DE DESCONTO OBTIDO,C26,DESCONTO MÉDIO CONSEGUIDO,0.67
+C01,Tx de cancelamento,C02,Taxa de cancelamento de pedidos,0.67
+C26,Valor médio de desconto obtido,C13,% MÉDIO DE DESCONTO OBTIDO,0.67
+C05,NÚMERO DE COTAÇÕES REALIZADAS,C38,Qtd de cotações,0.67
+C36,Número de POs,C32,COMPRAS EMERGENCIAIS,0.67
+C19,Vlr comprado fora de contrato,C29,Total comprado sem contrato,0.6
+C25,Qtd de NFs com divergência,C39,Número de notas com divergência,0.5
+C25,Qtd de NFs com divergência,C17,PERCENTUAL DE DIVERGÊNCIA DE NOTAS FISCAIS,0.5
+C30,Pedidos aguardando aprovação,C36,Número de POs,0.5
+C08,Tempo médio para cotar,C06,Lead time de fornecedor,0.5
+C08,Tempo médio para cotar,C11,Prazo médio de entrega,0.5
+C08,Tempo médio para cotar,C31,Propostas por cotação (média),0.5
+C25,Qtd de NFs com divergência,C14,Total de NF recebidas,0.5
+C21,OTD (ENTREGA NO PRAZO),C27,Tx de atraso de entrega,0.5
+C21,OTD (ENTREGA NO PRAZO),C11,Prazo médio de entrega,0.5
+C02,Percentual de cancelamento de pedidos,C34,Percentual de compras emergenciais,0.5
+C04,PMP (prazo médio de pagamento),C35,LEAD TIME DE APROVAÇÃO,0.5
+C04,PMP (prazo médio de pagamento),C06,Lead time de fornecedor,0.5
+C04,PMP (prazo médio de pagamento),C11,Prazo médio de entrega,0.5
+C04,PMP (prazo médio de pagamento),C08,Prazo médio de cotação,0.5
+C31,Propostas por cotação (média),C08,Prazo médio de cotação,0.5
+C08,Tempo médio para cotar,C04,PMP (prazo médio de pagamento),0.5
+C08,Tempo médio para cotar,C35,LEAD TIME DE APROVAÇÃO,0.5
+C14,Total de NF recebidas,C25,NF divergentes,0.5
+C19,Vlr comprado fora de contrato,C28,VLR TOTAL DE COMPRAS,0.5
+C03,Quantidade de fornecedores ativos,C10,Contratos vigentes,0.5
+C10,Contratos ativos,C03,Quantidade de fornecedores ativos,0.5
+C28,Valor comprado total,C19,Vlr comprado fora de contrato,0.5
+C21,OTD (ENTREGA NO PRAZO),C22,Percentual de entregas atrasadas,0.5
+C06,Lead time de fornecedor,C11,Prazo médio de entrega,0.5
+C06,Lead time de fornecedor,C08,LEAD TIME DE COTAÇÃO,0.5
+C17,PERCENTUAL DE DIVERGÊNCIA DE NOTAS FISCAIS,C25,NF divergentes,0.5
+C30,Número de pedidos em aprovação,C32,QTD DE COMPRAS EMERGENCIAIS,0.5
+C03,Quantidade de fornecedores ativos,C07,Qtd de fornecedores novos,0.5
+C34,Percentual de compras emergenciais,C32,COMPRAS EMERGENCIAIS,0.5
+C32,QTD DE COMPRAS EMERGENCIAIS,C34,Percentual de compras emergenciais,0.5
+C06,Lead time de fornecedor,C35,LEAD TIME DE APROVAÇÃO,0.5
+C11,Prazo médio de entrega,C35,LEAD TIME DE APROVAÇÃO,0.5
+C11,Prazo médio de entrega,C21,% de entregas no prazo,0.5
+C27,Tx de atraso de entrega,C22,Percentual de entregas atrasadas,0.5
+C27,Tx de atraso de entrega,C21,% de entregas no prazo,0.5
+C22,Percentual de entregas atrasadas,C27,TAXA DE ATRASO DE ENTREGA,0.5
+C36,Número de POs,C29,Total comprado sem contrato,0.5
+C36,Número de POs,C30,Qtd de pedidos aguardando aprovação,0.5
+C29,Total comprado sem contrato,C36,Qtde de pedidos,0.5

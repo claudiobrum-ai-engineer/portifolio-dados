@@ -1,0 +1,901 @@
+chamado,tipo,squad,prioridade,sla_horas,criado_em,resolvido_em
+DAD-0437,Dashboard novo,Operações,Baixa,120,2026-01-01T19:24,2026-01-09T04:38
+DAD-0292,Bug em dashboard,Marketing,Baixa,120,2026-01-02T09:25,2026-01-17T00:32
+DAD-0735,Ajuste em relatório,Comercial,Média,72,2026-01-03T18:53,2026-01-04T12:30
+DAD-0065,Ajuste em relatório,Operações,Baixa,120,2026-01-04T10:33,2026-01-06T18:05
+DAD-0110,Ajuste em relatório,Marketing,Média,72,2026-01-04T11:12,2026-01-12T17:27
+DAD-0323,Ajuste em relatório,Marketing,Média,72,2026-01-05T04:20,2026-01-09T09:25
+DAD-0082,Dashboard novo,Comercial,Crítica,8,2026-01-05T06:42,2026-01-05T11:30
+DAD-0484,Dashboard novo,Marketing,Média,72,2026-01-05T12:05,2026-01-20T22:18
+DAD-0645,Dúvida de dados,Compras,Alta,24,2026-01-05T12:07,2026-01-07T04:57
+DAD-0218,Dúvida de dados,Compras,Média,72,2026-01-05T22:10,2026-01-06T19:55
+DAD-0018,Ajuste em relatório,Compras,Alta,24,2026-01-06T02:37,2026-01-07T23:57
+DAD-0758,Dashboard novo,Financeiro,Baixa,120,2026-01-06T05:22,2026-01-08T11:57
+DAD-0826,Ajuste em relatório,Marketing,Alta,24,2026-01-06T08:14,2026-01-06T20:52
+DAD-0769,Bug em dashboard,Operações,Crítica,8,2026-01-06T08:49,2026-01-07T20:32
+DAD-0297,Bug em dashboard,Marketing,Alta,24,2026-01-06T14:33,2026-01-09T05:55
+DAD-0832,Dashboard novo,Marketing,Baixa,120,2026-01-06T15:32,2026-01-12T12:05
+DAD-0803,Dashboard novo,Marketing,Alta,24,2026-01-07T01:54,2026-01-09T13:02
+DAD-0500,Acesso/permissão,Comercial,Alta,24,2026-01-08T09:06,2026-01-09T08:18
+DAD-0203,Dúvida de dados,Comercial,Média,72,2026-01-08T13:41,2026-01-12T15:17
+DAD-0089,Ajuste em relatório,Operações,Média,72,2026-01-08T22:15,2026-01-10T19:17
+DAD-0309,Acesso/permissão,Financeiro,Média,72,2026-01-09T08:36,2026-01-12T02:19
+DAD-0822,Acesso/permissão,Operações,Média,72,2026-01-09T14:11,2026-01-15T02:12
+DAD-0024,Ajuste em relatório,Marketing,Crítica,8,2026-01-10T09:21,2026-01-10T13:20
+DAD-0627,Ajuste em relatório,Financeiro,Crítica,8,2026-01-10T12:53,2026-01-10T23:25
+DAD-0288,Acesso/permissão,Compras,Baixa,120,2026-01-11T00:15,2026-01-14T12:48
+DAD-0768,Ajuste em relatório,Operações,Alta,24,2026-01-11T05:12,2026-01-12T07:28
+DAD-0369,Dúvida de dados,Comercial,Baixa,120,2026-01-11T10:07,2026-01-12T22:32
+DAD-0308,Ajuste em relatório,Financeiro,Média,72,2026-01-11T13:07,2026-01-12T23:08
+DAD-0434,Dashboard novo,Compras,Média,72,2026-01-12T04:43,2026-01-13T16:49
+DAD-0806,Acesso/permissão,Comercial,Baixa,120,2026-01-13T03:20,2026-02-01T16:04
+DAD-0507,Dúvida de dados,Marketing,Média,72,2026-01-14T11:39,2026-01-16T04:41
+DAD-0300,Ajuste em relatório,Financeiro,Baixa,120,2026-01-15T04:56,2026-01-21T13:16
+DAD-0794,Acesso/permissão,Comercial,Baixa,120,2026-01-15T06:36,2026-01-21T01:45
+DAD-0644,Bug em dashboard,Comercial,Média,72,2026-01-15T12:31,2026-01-18T09:53
+DAD-0120,Ajuste em relatório,Operações,Média,72,2026-01-16T00:44,2026-01-18T01:51
+DAD-0063,Acesso/permissão,Financeiro,Média,72,2026-01-16T03:24,2026-01-17T20:42
+DAD-0117,Bug em dashboard,Compras,Média,72,2026-01-17T19:36,2026-01-21T12:08
+DAD-0415,Ajuste em relatório,Operações,Alta,24,2026-01-18T10:01,2026-01-19T09:17
+DAD-0510,Ajuste em relatório,Marketing,Baixa,120,2026-01-18T13:35,2026-02-01T04:54
+DAD-0835,Acesso/permissão,Operações,Alta,24,2026-01-18T14:46,2026-01-19T20:21
+DAD-0492,Ajuste em relatório,Comercial,Alta,24,2026-01-19T06:23,2026-01-20T17:11
+DAD-0250,Dúvida de dados,Comercial,Média,72,2026-01-20T00:36,2026-01-21T15:20
+DAD-0176,Dashboard novo,Marketing,Alta,24,2026-01-20T21:41,2026-01-21T04:16
+DAD-0852,Acesso/permissão,Marketing,Média,72,2026-01-20T21:58,2026-01-25T13:41
+DAD-0289,Bug em dashboard,Operações,Média,72,2026-01-21T09:32,2026-02-01T21:46
+DAD-0054,Bug em dashboard,Financeiro,Média,72,2026-01-21T11:34,2026-01-22T08:04
+DAD-0663,Bug em dashboard,Financeiro,Média,72,2026-01-21T23:05,2026-01-24T16:11
+DAD-0808,Ajuste em relatório,Marketing,Alta,24,2026-01-23T02:47,2026-01-23T22:55
+DAD-0848,Bug em dashboard,Marketing,Média,72,2026-01-23T13:15,2026-01-24T05:22
+DAD-0280,Acesso/permissão,Marketing,Baixa,120,2026-01-23T19:52,2026-01-27T02:25
+DAD-0629,Ajuste em relatório,Compras,Média,72,2026-01-24T05:20,2026-01-25T08:03
+DAD-0017,Dúvida de dados,Marketing,Média,72,2026-01-24T09:49,2026-01-27T01:36
+DAD-0298,Dúvida de dados,Operações,Média,72,2026-01-24T12:21,2026-01-26T06:47
+DAD-0711,Bug em dashboard,Marketing,Média,72,2026-01-24T18:25,2026-01-30T13:41
+DAD-0574,Dúvida de dados,Operações,Baixa,120,2026-01-24T18:46,2026-01-27T09:49
+DAD-0514,Acesso/permissão,Financeiro,Média,72,2026-01-24T23:01,2026-01-27T14:04
+DAD-0573,Ajuste em relatório,Compras,Média,72,2026-01-24T23:52,2026-02-02T09:50
+DAD-0859,Ajuste em relatório,Comercial,Baixa,120,2026-01-25T00:09,2026-01-27T14:11
+DAD-0180,Acesso/permissão,Comercial,Baixa,120,2026-01-25T07:49,2026-01-28T17:07
+DAD-0314,Dashboard novo,Marketing,Baixa,120,2026-01-25T14:09,2026-02-01T06:52
+DAD-0671,Ajuste em relatório,Operações,Média,72,2026-01-26T01:55,2026-02-01T23:02
+DAD-0658,Dashboard novo,Operações,Alta,24,2026-01-27T00:25,2026-01-29T09:09
+DAD-0555,Ajuste em relatório,Operações,Média,72,2026-01-28T10:08,2026-01-30T06:19
+DAD-0253,Dúvida de dados,Comercial,Crítica,8,2026-01-28T18:12,2026-01-28T22:22
+DAD-0537,Dashboard novo,Comercial,Média,72,2026-01-29T19:02,2026-02-12T02:01
+DAD-0593,Bug em dashboard,Comercial,Alta,24,2026-01-30T06:47,2026-01-31T01:04
+DAD-0875,Bug em dashboard,Compras,Baixa,120,2026-01-30T20:36,2026-02-06T19:09
+DAD-0481,Dúvida de dados,Marketing,Alta,24,2026-01-31T09:10,2026-01-31T17:50
+DAD-0255,Dúvida de dados,Compras,Alta,24,2026-01-31T15:14,2026-02-04T04:11
+DAD-0791,Dúvida de dados,Compras,Baixa,120,2026-01-31T22:01,2026-02-17T16:31
+DAD-0568,Ajuste em relatório,Compras,Crítica,8,2026-02-01T16:41,2026-02-03T10:16
+DAD-0412,Bug em dashboard,Comercial,Baixa,120,2026-02-03T03:43,2026-02-11T16:28
+DAD-0519,Dúvida de dados,Marketing,Média,72,2026-02-03T21:45,2026-02-10T03:03
+DAD-0247,Dúvida de dados,Operações,Alta,24,2026-02-04T03:44,2026-02-04T18:33
+DAD-0041,Ajuste em relatório,Marketing,Média,72,2026-02-04T04:14,2026-02-06T06:07
+DAD-0139,Ajuste em relatório,Financeiro,Alta,24,2026-02-05T08:20,2026-02-06T19:59
+DAD-0649,Dashboard novo,Marketing,Baixa,120,2026-02-05T17:24,2026-02-11T14:26
+DAD-0718,Ajuste em relatório,Compras,Alta,24,2026-02-06T06:42,2026-02-09T05:23
+DAD-0417,Acesso/permissão,Operações,Alta,24,2026-02-06T08:11,2026-02-11T01:07
+DAD-0475,Dúvida de dados,Marketing,Média,72,2026-02-06T08:40,2026-02-09T20:29
+DAD-0469,Ajuste em relatório,Comercial,Média,72,2026-02-06T14:25,2026-02-12T08:26
+DAD-0708,Ajuste em relatório,Financeiro,Baixa,120,2026-02-06T17:32,2026-02-19T03:06
+DAD-0605,Ajuste em relatório,Compras,Média,72,2026-02-06T18:18,2026-02-08T07:42
+DAD-0511,Acesso/permissão,Compras,Média,72,2026-02-07T18:59,2026-02-09T16:12
+DAD-0225,Dashboard novo,Comercial,Média,72,2026-02-08T06:35,2026-02-10T21:19
+DAD-0125,Ajuste em relatório,Comercial,Baixa,120,2026-02-08T11:15,2026-02-16T20:14
+DAD-0095,Dúvida de dados,Comercial,Baixa,120,2026-02-08T17:25,2026-02-13T21:57
+DAD-0427,Dúvida de dados,Operações,Média,72,2026-02-08T22:21,2026-02-23T18:32
+DAD-0086,Dúvida de dados,Comercial,Crítica,8,2026-02-09T08:12,2026-02-09T09:56
+DAD-0222,Bug em dashboard,Compras,Média,72,2026-02-09T09:43,2026-02-11T05:46
+DAD-0524,Dashboard novo,Financeiro,Alta,24,2026-02-09T17:01,2026-02-15T02:12
+DAD-0456,Ajuste em relatório,Operações,Alta,24,2026-02-09T20:17,2026-02-13T06:44
+DAD-0717,Ajuste em relatório,Marketing,Alta,24,2026-02-10T00:26,2026-02-11T19:25
+DAD-0190,Bug em dashboard,Financeiro,Baixa,120,2026-02-10T11:52,2026-02-15T14:48
+DAD-0659,Ajuste em relatório,Comercial,Média,72,2026-02-10T23:32,2026-02-11T14:17
+DAD-0720,Ajuste em relatório,Marketing,Baixa,120,2026-02-11T03:32,2026-02-18T05:25
+DAD-0457,Ajuste em relatório,Marketing,Média,72,2026-02-11T04:35,2026-02-11T20:49
+DAD-0698,Ajuste em relatório,Financeiro,Alta,24,2026-02-11T14:35,2026-02-13T09:27
+DAD-0067,Dúvida de dados,Comercial,Média,72,2026-02-12T11:43,2026-02-14T08:19
+DAD-0713,Ajuste em relatório,Marketing,Crítica,8,2026-02-12T13:25,2026-02-13T01:14
+DAD-0001,Dúvida de dados,Comercial,Média,72,2026-02-13T08:53,2026-02-17T18:59
+DAD-0378,Dúvida de dados,Financeiro,Baixa,120,2026-02-13T21:09,2026-02-16T11:20
+DAD-0614,Ajuste em relatório,Operações,Média,72,2026-02-13T23:51,2026-02-19T11:56
+DAD-0760,Ajuste em relatório,Comercial,Baixa,120,2026-02-14T02:30,2026-02-20T10:38
+DAD-0424,Dúvida de dados,Marketing,Baixa,120,2026-02-14T06:47,2026-02-16T05:20
+DAD-0338,Dúvida de dados,Financeiro,Baixa,120,2026-02-14T10:46,2026-02-18T18:21
+DAD-0124,Dúvida de dados,Compras,Média,72,2026-02-14T11:30,2026-02-17T08:15
+DAD-0664,Bug em dashboard,Operações,Média,72,2026-02-14T17:29,2026-02-16T14:19
+DAD-0588,Dúvida de dados,Marketing,Média,72,2026-02-15T00:19,2026-02-27T01:32
+DAD-0151,Ajuste em relatório,Operações,Média,72,2026-02-15T12:34,2026-02-21T19:25
+DAD-0438,Ajuste em relatório,Operações,Alta,24,2026-02-16T04:23,2026-02-17T00:53
+DAD-0785,Dúvida de dados,Marketing,Alta,24,2026-02-16T06:41,2026-02-17T16:06
+DAD-0666,Ajuste em relatório,Operações,Alta,24,2026-02-17T18:26,2026-02-18T03:35
+DAD-0547,Bug em dashboard,Marketing,Baixa,120,2026-02-17T21:34,2026-02-25T02:13
+DAD-0258,Dúvida de dados,Financeiro,Média,72,2026-02-18T02:07,2026-03-03T13:44
+DAD-0021,Ajuste em relatório,Financeiro,Média,72,2026-02-19T02:27,2026-02-22T10:35
+DAD-0240,Ajuste em relatório,Operações,Média,72,2026-02-19T12:41,2026-02-23T22:54
+DAD-0419,Ajuste em relatório,Financeiro,Média,72,2026-02-19T17:26,2026-02-20T23:43
+DAD-0328,Dashboard novo,Marketing,Média,72,2026-02-20T04:15,2026-02-25T03:55
+DAD-0111,Bug em dashboard,Financeiro,Alta,24,2026-02-20T05:24,2026-02-23T20:08
+DAD-0656,Bug em dashboard,Operações,Crítica,8,2026-02-20T10:15,2026-02-20T16:34
+DAD-0538,Bug em dashboard,Operações,Média,72,2026-02-20T18:27,2026-02-22T16:11
+DAD-0468,Ajuste em relatório,Financeiro,Baixa,120,2026-02-21T04:13,2026-02-22T12:31
+DAD-0356,Ajuste em relatório,Comercial,Baixa,120,2026-02-22T02:59,2026-02-25T09:10
+DAD-0279,Ajuste em relatório,Financeiro,Crítica,8,2026-02-22T05:20,2026-02-22T11:09
+DAD-0436,Dashboard novo,Marketing,Crítica,8,2026-02-22T07:31,2026-02-22T19:13
+DAD-0099,Dúvida de dados,Compras,Alta,24,2026-02-22T10:05,2026-02-22T23:20
+DAD-0278,Ajuste em relatório,Marketing,Baixa,120,2026-02-22T17:06,2026-02-25T01:19
+DAD-0077,Dashboard novo,Marketing,Média,72,2026-02-22T22:11,2026-02-25T11:25
+DAD-0204,Ajuste em relatório,Comercial,Baixa,120,2026-02-23T01:14,2026-03-07T16:36
+DAD-0480,Acesso/permissão,Comercial,Média,72,2026-02-23T20:43,2026-03-01T13:24
+DAD-0828,Dúvida de dados,Financeiro,Alta,24,2026-02-24T04:02,2026-02-28T21:03
+DAD-0229,Dúvida de dados,Operações,Média,72,2026-02-24T12:35,2026-02-27T01:56
+DAD-0616,Ajuste em relatório,Marketing,Baixa,120,2026-02-24T23:43,2026-02-25T23:16
+DAD-0889,Acesso/permissão,Operações,Crítica,8,2026-02-25T01:20,2026-02-25T09:35
+DAD-0020,Acesso/permissão,Compras,Crítica,8,2026-02-26T08:19,2026-02-26T16:49
+DAD-0660,Ajuste em relatório,Operações,Baixa,120,2026-02-26T15:19,2026-03-02T16:51
+DAD-0254,Dúvida de dados,Comercial,Alta,24,2026-02-26T23:26,2026-02-27T13:22
+DAD-0361,Dashboard novo,Operações,Média,72,2026-02-27T00:38,2026-03-02T11:27
+DAD-0109,Dashboard novo,Operações,Alta,24,2026-02-27T13:12,2026-02-28T15:59
+DAD-0710,Dúvida de dados,Financeiro,Média,72,2026-02-27T16:15,2026-03-01T13:18
+DAD-0362,Dúvida de dados,Operações,Média,72,2026-02-27T20:44,2026-03-07T09:25
+DAD-0567,Acesso/permissão,Compras,Baixa,120,2026-02-27T23:18,2026-03-07T06:34
+DAD-0237,Dashboard novo,Operações,Média,72,2026-02-28T15:11,2026-03-05T02:42
+DAD-0765,Dúvida de dados,Financeiro,Baixa,120,2026-03-01T02:34,2026-03-03T23:50
+DAD-0400,Dashboard novo,Comercial,Baixa,120,2026-03-01T22:06,2026-03-14T19:14
+DAD-0147,Dashboard novo,Financeiro,Baixa,120,2026-03-02T09:27,2026-03-15T11:30
+DAD-0145,Ajuste em relatório,Financeiro,Alta,24,2026-03-03T05:20,2026-03-03T12:30
+DAD-0584,Bug em dashboard,Financeiro,Baixa,120,2026-03-03T10:20,2026-03-10T19:26
+DAD-0761,Ajuste em relatório,Comercial,Média,72,2026-03-03T11:25,2026-03-11T06:29
+DAD-0341,Ajuste em relatório,Financeiro,Baixa,120,2026-03-03T15:30,2026-03-07T15:29
+DAD-0554,Ajuste em relatório,Financeiro,Média,72,2026-03-03T20:23,2026-03-05T14:44
+DAD-0866,Dúvida de dados,Comercial,Média,72,2026-03-03T23:44,2026-03-06T18:58
+DAD-0418,Bug em dashboard,Marketing,Crítica,8,2026-03-05T00:12,2026-03-05T14:11
+DAD-0336,Dashboard novo,Comercial,Média,72,2026-03-05T05:00,2026-03-06T06:51
+DAD-0812,Bug em dashboard,Operações,Baixa,120,2026-03-05T13:39,2026-03-17T11:45
+DAD-0031,Ajuste em relatório,Operações,Alta,24,2026-03-05T14:30,2026-03-06T09:06
+DAD-0528,Bug em dashboard,Financeiro,Alta,24,2026-03-05T15:14,2026-03-07T20:39
+DAD-0273,Dúvida de dados,Financeiro,Crítica,8,2026-03-05T16:40,2026-03-06T02:38
+DAD-0446,Ajuste em relatório,Operações,Baixa,120,2026-03-06T04:27,2026-04-04T01:14
+DAD-0615,Ajuste em relatório,Compras,Média,72,2026-03-06T10:17,2026-03-13T14:17
+DAD-0613,Dúvida de dados,Operações,Média,72,2026-03-06T17:11,2026-03-25T08:23
+DAD-0755,Bug em dashboard,Compras,Média,72,2026-03-07T18:29,2026-03-09T03:58
+DAD-0274,Ajuste em relatório,Operações,Crítica,8,2026-03-07T18:55,2026-03-08T02:15
+DAD-0676,Ajuste em relatório,Financeiro,Alta,24,2026-03-07T20:50,2026-03-08T04:03
+DAD-0161,Dashboard novo,Financeiro,Alta,24,2026-03-07T22:38,2026-03-08T07:27
+DAD-0397,Ajuste em relatório,Comercial,Alta,24,2026-03-08T10:33,2026-03-09T01:05
+DAD-0657,Acesso/permissão,Compras,Média,72,2026-03-08T11:54,2026-03-12T22:50
+DAD-0379,Dashboard novo,Comercial,Baixa,120,2026-03-08T22:18,2026-06-11T08:35
+DAD-0038,Bug em dashboard,Marketing,Média,72,2026-03-09T12:52,2026-03-10T00:57
+DAD-0583,Bug em dashboard,Comercial,Média,72,2026-03-10T13:58,2026-03-16T11:10
+DAD-0355,Ajuste em relatório,Comercial,Média,72,2026-03-11T09:43,2026-03-16T06:34
+DAD-0867,Dúvida de dados,Financeiro,Média,72,2026-03-11T20:15,2026-03-13T16:28
+DAD-0871,Dashboard novo,Operações,Baixa,120,2026-03-12T08:35,2026-04-04T03:08
+DAD-0548,Dúvida de dados,Operações,Baixa,120,2026-03-12T10:04,2026-03-18T19:11
+DAD-0636,Dashboard novo,Marketing,Alta,24,2026-03-12T15:12,2026-03-14T08:40
+DAD-0367,Dúvida de dados,Compras,Média,72,2026-03-12T18:20,2026-03-16T13:29
+DAD-0407,Ajuste em relatório,Financeiro,Alta,24,2026-03-14T15:59,2026-03-15T02:04
+DAD-0753,Ajuste em relatório,Operações,Baixa,120,2026-03-15T04:21,2026-03-31T05:04
+DAD-0873,Acesso/permissão,Comercial,Média,72,2026-03-15T06:20,2026-04-29T15:46
+DAD-0863,Ajuste em relatório,Marketing,Baixa,120,2026-03-15T14:37,2026-03-18T13:30
+DAD-0643,Acesso/permissão,Operações,Média,72,2026-03-16T07:38,2026-03-19T10:48
+DAD-0445,Dúvida de dados,Operações,Média,72,2026-03-17T03:32,2026-03-22T04:25
+DAD-0333,Ajuste em relatório,Financeiro,Média,72,2026-03-17T19:32,2026-03-20T09:18
+DAD-0635,Bug em dashboard,Compras,Alta,24,2026-03-18T05:09,2026-03-19T04:04
+DAD-0257,Ajuste em relatório,Comercial,Baixa,120,2026-03-19T23:14,2026-03-31T06:37
+DAD-0869,Bug em dashboard,Marketing,Baixa,120,2026-03-19T23:56,2026-04-10T05:52
+DAD-0393,Acesso/permissão,Comercial,Média,72,2026-03-20T10:57,2026-03-22T21:41
+DAD-0742,Acesso/permissão,Operações,Média,72,2026-03-20T20:36,2026-03-25T16:59
+DAD-0619,Acesso/permissão,Marketing,Alta,24,2026-03-21T09:30,2026-03-21T15:23
+DAD-0223,Ajuste em relatório,Financeiro,Crítica,8,2026-03-21T16:22,2026-03-21T18:40
+DAD-0450,Ajuste em relatório,Operações,Média,72,2026-03-21T18:25,2026-03-24T21:46
+DAD-0527,Dashboard novo,Compras,Média,72,2026-03-21T20:07,2026-03-23T17:09
+DAD-0543,Ajuste em relatório,Compras,Crítica,8,2026-03-22T09:34,2026-03-23T02:31
+DAD-0797,Ajuste em relatório,Comercial,Média,72,2026-03-22T13:03,2026-03-25T05:48
+DAD-0780,Bug em dashboard,Comercial,Baixa,120,2026-03-23T04:03,2026-03-28T09:22
+DAD-0440,Dúvida de dados,Comercial,Crítica,8,2026-03-24T02:46,2026-03-24T23:15
+DAD-0153,Ajuste em relatório,Compras,Baixa,120,2026-03-24T05:19,2026-03-30T04:15
+DAD-0865,Ajuste em relatório,Financeiro,Média,72,2026-03-24T10:11,2026-04-13T05:45
+DAD-0530,Acesso/permissão,Marketing,Média,72,2026-03-24T16:00,2026-03-29T17:08
+DAD-0680,Acesso/permissão,Compras,Alta,24,2026-03-24T21:40,2026-03-26T12:23
+DAD-0011,Bug em dashboard,Operações,Baixa,120,2026-03-25T08:23,2026-04-07T02:57
+DAD-0896,Acesso/permissão,Operações,Alta,24,2026-03-26T02:22,2026-03-26T15:37
+DAD-0870,Ajuste em relatório,Operações,Alta,24,2026-03-26T02:42,2026-03-26T13:54
+DAD-0087,Dúvida de dados,Marketing,Baixa,120,2026-03-26T05:36,2026-03-30T06:24
+DAD-0571,Dashboard novo,Compras,Baixa,120,2026-03-27T08:12,2026-04-09T08:45
+DAD-0503,Dúvida de dados,Operações,Média,72,2026-03-27T19:58,2026-04-09T17:46
+DAD-0630,Bug em dashboard,Comercial,Alta,24,2026-03-27T20:01,2026-03-28T15:13
+DAD-0764,Ajuste em relatório,Compras,Alta,24,2026-03-28T02:46,2026-03-28T16:03
+DAD-0454,Dúvida de dados,Marketing,Baixa,120,2026-03-28T03:36,2026-04-07T15:48
+DAD-0545,Dashboard novo,Comercial,Média,72,2026-03-28T03:59,2026-04-08T01:13
+DAD-0050,Acesso/permissão,Financeiro,Média,72,2026-03-29T03:05,2026-04-04T11:31
+DAD-0003,Bug em dashboard,Marketing,Crítica,8,2026-03-29T08:34,2026-03-30T04:02
+DAD-0371,Ajuste em relatório,Comercial,Média,72,2026-03-29T14:39,2026-04-01T15:44
+DAD-0855,Bug em dashboard,Marketing,Baixa,120,2026-03-30T06:30,2026-04-19T06:52
+DAD-0783,Ajuste em relatório,Operações,Média,72,2026-03-31T00:14,2026-04-01T03:01
+DAD-0443,Acesso/permissão,Comercial,Média,72,2026-03-31T06:28,2026-04-02T00:09
+DAD-0226,Dúvida de dados,Comercial,Média,72,2026-03-31T07:42,2026-04-02T11:30
+DAD-0587,Bug em dashboard,Operações,Média,72,2026-04-01T07:04,2026-04-07T14:35
+DAD-0144,Ajuste em relatório,Operações,Média,72,2026-04-02T08:31,2026-04-04T13:29
+DAD-0646,Ajuste em relatório,Operações,Média,72,2026-04-03T01:57,2026-04-04T01:18
+DAD-0199,Ajuste em relatório,Operações,Média,72,2026-04-03T02:55,2026-04-08T20:23
+DAD-0165,Ajuste em relatório,Operações,Média,72,2026-04-04T02:40,2026-04-08T04:54
+DAD-0348,Bug em dashboard,Compras,Média,72,2026-04-04T04:21,2026-04-07T15:04
+DAD-0094,Dúvida de dados,Compras,Baixa,120,2026-04-04T17:58,2026-04-10T12:47
+DAD-0694,Ajuste em relatório,Compras,Média,72,2026-04-04T18:03,2026-04-06T05:32
+DAD-0591,Acesso/permissão,Operações,Crítica,8,2026-04-05T04:57,2026-04-05T13:29
+DAD-0234,Dashboard novo,Operações,Média,72,2026-04-05T14:02,2026-04-14T03:42
+DAD-0249,Ajuste em relatório,Operações,Alta,24,2026-04-05T17:13,2026-04-08T14:01
+DAD-0170,Dúvida de dados,Compras,Alta,24,2026-04-05T21:09,2026-04-06T20:34
+DAD-0880,Dashboard novo,Operações,Média,72,2026-04-06T01:39,2026-04-16T18:32
+DAD-0592,Ajuste em relatório,Comercial,Média,72,2026-04-06T03:23,2026-04-08T10:14
+DAD-0541,Ajuste em relatório,Marketing,Média,72,2026-04-06T06:36,2026-04-18T02:26
+DAD-0805,Dashboard novo,Marketing,Média,72,2026-04-06T06:49,2026-04-10T15:34
+DAD-0149,Dúvida de dados,Financeiro,Média,72,2026-04-06T23:51,2026-04-08T17:53
+DAD-0732,Ajuste em relatório,Compras,Baixa,120,2026-04-07T01:52,2026-04-11T11:26
+DAD-0072,Dashboard novo,Marketing,Média,72,2026-04-07T14:15,2026-04-11T21:20
+DAD-0766,Ajuste em relatório,Operações,Média,72,2026-04-07T18:37,2026-04-30T13:11
+DAD-0219,Ajuste em relatório,Financeiro,Baixa,120,2026-04-07T19:24,2026-04-12T11:49
+DAD-0126,Bug em dashboard,Financeiro,Baixa,120,2026-04-07T23:44,2026-04-19T21:41
+DAD-0363,Bug em dashboard,Comercial,Alta,24,2026-04-08T02:43,2026-04-09T04:37
+DAD-0076,Bug em dashboard,Marketing,Média,72,2026-04-08T10:34,2026-04-16T03:24
+DAD-0408,Ajuste em relatório,Operações,Baixa,120,2026-04-08T11:20,2026-04-13T22:56
+DAD-0444,Ajuste em relatório,Compras,Crítica,8,2026-04-08T14:51,2026-04-08T22:24
+DAD-0195,Dúvida de dados,Comercial,Média,72,2026-04-08T15:57,2026-04-10T18:18
+DAD-0262,Bug em dashboard,Financeiro,Baixa,120,2026-04-08T22:07,2026-05-04T14:28
+DAD-0599,Dúvida de dados,Marketing,Média,72,2026-04-09T10:38,2026-04-12T20:54
+DAD-0281,Ajuste em relatório,Comercial,Alta,24,2026-04-09T19:30,2026-04-10T17:42
+DAD-0877,Ajuste em relatório,Financeiro,Crítica,8,2026-04-09T19:31,2026-04-10T03:48
+DAD-0307,Acesso/permissão,Comercial,Média,72,2026-04-10T03:08,2026-04-13T00:30
+DAD-0030,Ajuste em relatório,Comercial,Média,72,2026-04-10T07:49,2026-04-13T01:08
+DAD-0827,Dashboard novo,Financeiro,Média,72,2026-04-10T18:44,2026-04-11T17:14
+DAD-0364,Bug em dashboard,Marketing,Média,72,2026-04-11T07:54,2026-04-11T15:37
+DAD-0189,Dashboard novo,Marketing,Média,72,2026-04-11T15:39,2026-04-13T05:31
+DAD-0206,Ajuste em relatório,Comercial,Baixa,120,2026-04-12T07:30,2026-04-18T04:04
+DAD-0525,Ajuste em relatório,Financeiro,Média,72,2026-04-12T10:39,2026-04-18T05:39
+DAD-0376,Acesso/permissão,Operações,Média,72,2026-04-14T02:18,2026-04-23T07:07
+DAD-0810,Dúvida de dados,Marketing,Baixa,120,2026-04-14T23:20,2026-04-17T07:35
+DAD-0039,Bug em dashboard,Marketing,Baixa,120,2026-04-16T23:06,2026-04-18T22:56
+DAD-0723,Bug em dashboard,Comercial,Crítica,8,2026-04-16T23:27,2026-04-17T06:56
+DAD-0748,Ajuste em relatório,Marketing,Baixa,120,2026-04-17T03:37,2026-04-23T04:32
+DAD-0610,Acesso/permissão,Comercial,Baixa,120,2026-04-18T04:35,2026-04-23T01:15
+DAD-0036,Acesso/permissão,Financeiro,Média,72,2026-04-18T07:07,2026-04-19T20:58
+DAD-0557,Acesso/permissão,Financeiro,Média,72,2026-04-18T12:13,2026-04-19T06:06
+DAD-0302,Ajuste em relatório,Financeiro,Alta,24,2026-04-19T19:13,2026-04-20T09:18
+DAD-0565,Ajuste em relatório,Comercial,Média,72,2026-04-20T09:40,2026-04-26T07:34
+DAD-0208,Acesso/permissão,Marketing,Alta,24,2026-04-20T19:01,2026-04-21T16:59
+DAD-0606,Ajuste em relatório,Operações,Alta,24,2026-04-21T11:40,2026-04-22T20:29
+DAD-0556,Dashboard novo,Financeiro,Alta,24,2026-04-21T13:15,2026-04-22T15:08
+DAD-0391,Acesso/permissão,Operações,Alta,24,2026-04-21T13:30,2026-04-22T10:36
+DAD-0389,Ajuste em relatório,Comercial,Média,72,2026-04-21T15:37,2026-04-22T17:22
+DAD-0576,Ajuste em relatório,Marketing,Alta,24,2026-04-21T15:56,2026-04-23T23:00
+DAD-0406,Ajuste em relatório,Comercial,Média,72,2026-04-22T20:40,2026-04-26T04:46
+DAD-0817,Acesso/permissão,Operações,Alta,24,2026-04-22T21:23,2026-04-23T03:50
+DAD-0477,Dashboard novo,Compras,Média,72,2026-04-23T09:35,2026-04-27T15:55
+DAD-0085,Ajuste em relatório,Compras,Alta,24,2026-04-23T15:59,2026-04-25T14:36
+DAD-0380,Ajuste em relatório,Financeiro,Média,72,2026-04-23T19:50,2026-04-24T11:20
+DAD-0786,Ajuste em relatório,Comercial,Baixa,120,2026-04-24T06:38,2026-05-07T15:43
+DAD-0590,Ajuste em relatório,Compras,Crítica,8,2026-04-24T08:26,2026-04-24T16:34
+DAD-0654,Acesso/permissão,Financeiro,Baixa,120,2026-04-25T01:41,2026-04-26T17:18
+DAD-0123,Ajuste em relatório,Compras,Alta,24,2026-04-25T06:41,2026-04-27T06:21
+DAD-0373,Ajuste em relatório,Operações,Baixa,120,2026-04-25T07:07,2026-04-27T02:46
+DAD-0598,Bug em dashboard,Comercial,Média,72,2026-04-25T14:17,2026-04-26T05:13
+DAD-0726,Bug em dashboard,Marketing,Alta,24,2026-04-26T10:08,2026-04-27T02:47
+DAD-0422,Acesso/permissão,Financeiro,Baixa,120,2026-04-26T12:32,2026-05-04T13:21
+DAD-0472,Ajuste em relatório,Marketing,Média,72,2026-04-26T14:32,2026-05-02T21:42
+DAD-0667,Bug em dashboard,Financeiro,Média,72,2026-04-26T17:31,2026-05-07T01:06
+DAD-0837,Acesso/permissão,Comercial,Média,72,2026-04-27T01:59,2026-04-27T16:25
+DAD-0552,Ajuste em relatório,Marketing,Média,72,2026-04-27T16:47,2026-04-30T04:56
+DAD-0136,Ajuste em relatório,Financeiro,Alta,24,2026-04-28T09:07,2026-04-28T17:55
+DAD-0073,Acesso/permissão,Operações,Baixa,120,2026-04-28T11:44,2026-05-03T04:33
+DAD-0725,Bug em dashboard,Operações,Média,72,2026-04-28T15:01,2026-05-10T05:43
+DAD-0673,Ajuste em relatório,Compras,Média,72,2026-04-28T19:26,2026-04-30T22:48
+DAD-0523,Acesso/permissão,Financeiro,Alta,24,2026-04-28T21:18,2026-05-01T07:33
+DAD-0217,Dúvida de dados,Financeiro,Baixa,120,2026-04-29T13:29,2026-05-01T14:56
+DAD-0346,Bug em dashboard,Financeiro,Média,72,2026-04-30T11:19,2026-05-02T09:09
+DAD-0375,Ajuste em relatório,Financeiro,Baixa,120,2026-04-30T21:46,2026-05-04T08:06
+DAD-0084,Dúvida de dados,Financeiro,Baixa,120,2026-05-01T03:26,2026-05-07T17:30
+DAD-0467,Ajuste em relatório,Compras,Média,72,2026-05-02T03:23,2026-05-02T21:27
+DAD-0340,Dashboard novo,Marketing,Média,72,2026-05-02T13:59,2026-05-16T18:18
+DAD-0081,Ajuste em relatório,Operações,Média,72,2026-05-02T14:39,2026-05-11T00:49
+DAD-0790,Dúvida de dados,Operações,Crítica,8,2026-05-02T15:22,2026-05-02T22:16
+DAD-0829,Ajuste em relatório,Marketing,Média,72,2026-05-03T10:47,2026-05-05T07:12
+DAD-0079,Acesso/permissão,Operações,Alta,24,2026-05-03T15:19,2026-05-04T20:04
+DAD-0319,Dúvida de dados,Compras,Alta,24,2026-05-03T16:27,2026-05-04T08:45
+DAD-0266,Acesso/permissão,Financeiro,Média,72,2026-05-03T23:26,2026-05-05T12:34
+DAD-0330,Ajuste em relatório,Compras,Média,72,2026-05-03T23:34,2026-05-12T20:00
+DAD-0403,Dúvida de dados,Comercial,Média,72,2026-05-04T08:37,2026-05-10T10:18
+DAD-0425,Dúvida de dados,Comercial,Média,72,2026-05-04T17:13,2026-05-22T12:03
+DAD-0531,Dashboard novo,Compras,Média,72,2026-05-05T04:18,2026-05-06T12:27
+DAD-0435,Dashboard novo,Comercial,Média,72,2026-05-06T08:02,2026-05-12T18:11
+DAD-0441,Ajuste em relatório,Comercial,Média,72,2026-05-06T10:33,2026-05-07T10:01
+DAD-0799,Dúvida de dados,Marketing,Alta,24,2026-05-06T14:49,2026-05-10T15:16
+DAD-0641,Dúvida de dados,Comercial,Alta,24,2026-05-06T19:29,2026-05-07T19:44
+DAD-0730,Bug em dashboard,Comercial,Média,72,2026-05-07T01:54,2026-05-09T07:48
+DAD-0843,Dashboard novo,Compras,Média,72,2026-05-07T21:14,2026-05-20T20:31
+DAD-0882,Dashboard novo,Financeiro,Média,72,2026-05-08T03:24,2026-05-18T02:47
+DAD-0562,Acesso/permissão,Financeiro,Média,72,2026-05-08T03:32,2026-05-21T18:26
+DAD-0352,Dúvida de dados,Compras,Alta,24,2026-05-08T09:58,2026-05-10T05:22
+DAD-0164,Dúvida de dados,Operações,Média,72,2026-05-08T23:52,2026-05-09T23:27
+DAD-0080,Bug em dashboard,Operações,Média,72,2026-05-09T05:13,2026-05-12T21:52
+DAD-0849,Acesso/permissão,Marketing,Alta,24,2026-05-09T16:19,2026-05-11T08:46
+DAD-0272,Acesso/permissão,Compras,Alta,24,2026-05-09T20:37,2026-05-10T03:15
+DAD-0205,Dashboard novo,Financeiro,Baixa,120,2026-05-10T14:11,2026-05-17T03:29
+DAD-0741,Ajuste em relatório,Marketing,Média,72,2026-05-10T14:15,2026-05-10T21:29
+DAD-0532,Dashboard novo,Financeiro,Alta,24,2026-05-10T20:06,2026-05-14T04:41
+DAD-0100,Bug em dashboard,Comercial,Alta,24,2026-05-10T20:27,2026-05-14T02:22
+DAD-0597,Ajuste em relatório,Compras,Baixa,120,2026-05-11T23:05,2026-05-17T06:15
+DAD-0293,Ajuste em relatório,Marketing,Baixa,120,2026-05-12T08:49,2026-05-20T20:48
+DAD-0344,Dúvida de dados,Operações,Alta,24,2026-05-12T09:18,2026-05-13T01:45
+DAD-0107,Dúvida de dados,Operações,Média,72,2026-05-13T05:36,2026-05-26T01:49
+DAD-0686,Bug em dashboard,Financeiro,Média,72,2026-05-13T19:21,2026-05-21T19:15
+DAD-0449,Bug em dashboard,Comercial,Baixa,120,2026-05-14T00:43,2026-05-17T17:51
+DAD-0653,Ajuste em relatório,Financeiro,Alta,24,2026-05-14T03:54,2026-05-19T02:38
+DAD-0252,Dashboard novo,Marketing,Alta,24,2026-05-14T05:22,2026-05-15T10:24
+DAD-0577,Dashboard novo,Operações,Baixa,120,2026-05-14T08:27,2026-05-15T18:27
+DAD-0178,Dúvida de dados,Compras,Baixa,120,2026-05-14T15:56,2026-05-19T06:04
+DAD-0622,Acesso/permissão,Financeiro,Alta,24,2026-05-14T16:53,2026-05-16T07:52
+DAD-0842,Dúvida de dados,Financeiro,Média,72,2026-05-14T22:18,2026-05-16T04:41
+DAD-0007,Ajuste em relatório,Operações,Média,72,2026-05-15T07:00,2026-05-26T08:19
+DAD-0342,Bug em dashboard,Operações,Baixa,120,2026-05-15T07:08,2026-05-21T07:57
+DAD-0489,Dashboard novo,Compras,Média,72,2026-05-15T11:43,2026-05-19T18:42
+DAD-0220,Ajuste em relatório,Comercial,Média,72,2026-05-15T19:18,2026-05-23T03:17
+DAD-0106,Dúvida de dados,Operações,Alta,24,2026-05-16T13:38,2026-05-18T12:07
+DAD-0743,Bug em dashboard,Comercial,Baixa,120,2026-05-16T22:46,2026-06-04T23:10
+DAD-0825,Dúvida de dados,Marketing,Crítica,8,2026-05-17T03:41,2026-05-17T08:55
+DAD-0174,Acesso/permissão,Operações,Média,72,2026-05-18T09:51,2026-06-03T03:08
+DAD-0858,Dashboard novo,Financeiro,Crítica,8,2026-05-18T11:26,2026-05-19T00:20
+DAD-0581,Dúvida de dados,Compras,Média,72,2026-05-19T04:27,2026-05-22T23:54
+DAD-0476,Acesso/permissão,Marketing,Baixa,120,2026-05-19T22:02,2026-05-23T03:48
+DAD-0241,Dúvida de dados,Comercial,Crítica,8,2026-05-20T02:52,2026-05-20T12:51
+DAD-0851,Ajuste em relatório,Marketing,Média,72,2026-05-20T03:26,2026-05-25T16:24
+DAD-0317,Bug em dashboard,Operações,Média,72,2026-05-20T04:30,2026-05-20T21:03
+DAD-0813,Ajuste em relatório,Compras,Média,72,2026-05-20T20:40,2026-05-24T23:37
+DAD-0759,Dashboard novo,Compras,Baixa,120,2026-05-20T20:47,2026-05-27T14:12
+DAD-0143,Ajuste em relatório,Operações,Baixa,120,2026-05-21T05:58,2026-06-25T08:43
+DAD-0312,Dúvida de dados,Compras,Alta,24,2026-05-21T11:52,2026-05-22T15:35
+DAD-0612,Dúvida de dados,Compras,Crítica,8,2026-05-21T13:31,2026-05-21T16:06
+DAD-0215,Ajuste em relatório,Marketing,Baixa,120,2026-05-22T02:46,2026-05-26T23:38
+DAD-0650,Ajuste em relatório,Financeiro,Média,72,2026-05-22T04:47,2026-05-26T05:34
+DAD-0535,Bug em dashboard,Compras,Alta,24,2026-05-22T09:01,2026-05-23T13:51
+DAD-0188,Dúvida de dados,Comercial,Baixa,120,2026-05-23T07:51,2026-05-26T12:08
+DAD-0831,Ajuste em relatório,Comercial,Alta,24,2026-05-23T11:31,2026-05-23T22:34
+DAD-0459,Ajuste em relatório,Marketing,Média,72,2026-05-23T19:27,2026-05-27T10:16
+DAD-0132,Dashboard novo,Comercial,Média,72,2026-05-24T01:54,2026-05-28T03:21
+DAD-0596,Acesso/permissão,Financeiro,Baixa,120,2026-05-24T06:10,2026-05-26T18:22
+DAD-0207,Dúvida de dados,Financeiro,Baixa,120,2026-05-24T08:43,2026-06-16T19:02
+DAD-0148,Ajuste em relatório,Compras,Alta,24,2026-05-24T16:07,2026-05-25T20:58
+DAD-0365,Dashboard novo,Operações,Baixa,120,2026-05-25T05:16,2026-05-31T10:34
+DAD-0396,Acesso/permissão,Operações,Alta,24,2026-05-25T13:28,2026-05-27T04:31
+DAD-0027,Ajuste em relatório,Financeiro,Crítica,8,2026-05-26T07:53,2026-05-26T10:07
+DAD-0655,Ajuste em relatório,Comercial,Média,72,2026-05-26T15:15,2026-05-29T17:21
+DAD-0888,Dúvida de dados,Comercial,Baixa,120,2026-05-26T18:56,2026-05-30T16:20
+DAD-0892,Dúvida de dados,Operações,Alta,24,2026-05-27T03:50,2026-05-28T02:58
+DAD-0819,Ajuste em relatório,Marketing,Alta,24,2026-05-27T12:34,2026-06-04T05:13
+DAD-0452,Acesso/permissão,Comercial,Alta,24,2026-05-28T02:57,2026-05-28T23:10
+DAD-0248,Acesso/permissão,Operações,Baixa,120,2026-05-28T07:25,2026-06-04T02:52
+DAD-0853,Dúvida de dados,Financeiro,Alta,24,2026-05-28T12:26,2026-05-29T15:41
+DAD-0499,Dashboard novo,Operações,Baixa,120,2026-05-28T17:28,2026-06-11T13:16
+DAD-0357,Acesso/permissão,Comercial,Crítica,8,2026-05-29T04:52,2026-05-29T17:11
+DAD-0327,Bug em dashboard,Financeiro,Média,72,2026-05-29T05:54,2026-05-30T22:00
+DAD-0141,Bug em dashboard,Compras,Baixa,120,2026-05-29T10:38,2026-06-02T09:56
+DAD-0589,Dashboard novo,Marketing,Média,72,2026-05-29T16:34,2026-06-28T16:44
+DAD-0058,Dúvida de dados,Marketing,Alta,24,2026-05-30T11:20,2026-06-03T18:22
+DAD-0426,Acesso/permissão,Compras,Média,72,2026-05-30T12:48,2026-06-03T18:53
+DAD-0570,Bug em dashboard,Compras,Média,72,2026-05-31T02:35,2026-06-02T00:37
+DAD-0101,Ajuste em relatório,Compras,Média,72,2026-05-31T16:51,2026-06-08T20:06
+DAD-0706,Bug em dashboard,Marketing,Alta,24,2026-06-01T02:43,2026-06-02T16:35
+DAD-0493,Dashboard novo,Comercial,Baixa,120,2026-06-01T12:14,2026-07-16T16:34
+DAD-0607,Dashboard novo,Operações,Média,72,2026-06-01T16:09,2026-06-02T22:14
+DAD-0270,Dúvida de dados,Financeiro,Média,72,2026-06-01T20:54,2026-06-08T18:33
+DAD-0474,Bug em dashboard,Financeiro,Alta,24,2026-06-02T00:54,2026-06-03T17:07
+DAD-0594,Bug em dashboard,Compras,Baixa,120,2026-06-02T10:43,2026-06-12T16:07
+DAD-0382,Ajuste em relatório,Financeiro,Média,72,2026-06-02T20:14,2026-06-07T19:40
+DAD-0727,Acesso/permissão,Financeiro,Média,72,2026-06-03T07:39,2026-06-05T11:55
+DAD-0751,Dashboard novo,Financeiro,Média,72,2026-06-03T18:43,2026-06-07T11:53
+DAD-0315,Bug em dashboard,Marketing,Baixa,120,2026-06-04T02:13,2026-06-06T01:44
+DAD-0392,Ajuste em relatório,Financeiro,Crítica,8,2026-06-04T06:42,2026-06-04T16:18
+DAD-0700,Dúvida de dados,Operações,Alta,24,2026-06-04T09:41,2026-06-06T00:57
+DAD-0516,Bug em dashboard,Comercial,Alta,24,2026-06-04T23:51,2026-06-06T01:18
+DAD-0413,Dúvida de dados,Marketing,Alta,24,2026-06-05T21:51,2026-06-09T03:35
+DAD-0345,Dashboard novo,Compras,Crítica,8,2026-06-06T09:06,2026-06-06T18:49
+DAD-0291,Bug em dashboard,Operações,Baixa,120,2026-06-06T12:25,2026-06-17T23:35
+DAD-0703,Ajuste em relatório,Marketing,Média,72,2026-06-06T15:51,2026-06-08T11:53
+DAD-0372,Dashboard novo,Marketing,Média,72,2026-06-07T06:47,2026-06-17T10:17
+DAD-0209,Ajuste em relatório,Marketing,Alta,24,2026-06-07T11:24,2026-06-11T13:40
+DAD-0781,Bug em dashboard,Comercial,Baixa,120,2026-06-07T14:04,2026-06-17T09:59
+DAD-0678,Dashboard novo,Marketing,Crítica,8,2026-06-07T16:34,2026-06-08T16:44
+DAD-0026,Ajuste em relatório,Financeiro,Média,72,2026-06-07T20:55,2026-06-12T04:27
+DAD-0608,Ajuste em relatório,Compras,Média,72,2026-06-08T03:36,2026-06-13T15:14
+DAD-0553,Ajuste em relatório,Financeiro,Média,72,2026-06-08T23:10,2026-06-12T07:30
+DAD-0638,Ajuste em relatório,Operações,Média,72,2026-06-09T20:29,2026-06-14T21:56
+DAD-0282,Bug em dashboard,Marketing,Média,72,2026-06-10T00:01,2026-06-11T08:36
+DAD-0133,Bug em dashboard,Financeiro,Média,72,2026-06-10T14:40,2026-06-12T11:26
+DAD-0601,Bug em dashboard,Marketing,Média,72,2026-06-10T17:06,2026-06-12T19:10
+DAD-0602,Dúvida de dados,Marketing,Alta,24,2026-06-11T04:30,2026-06-11T09:04
+DAD-0665,Dúvida de dados,Marketing,Média,72,2026-06-11T21:11,2026-06-12T12:45
+DAD-0621,Ajuste em relatório,Operações,Média,72,2026-06-11T21:34,2026-06-19T05:53
+DAD-0824,Acesso/permissão,Comercial,Baixa,120,2026-06-12T03:05,2026-06-17T18:25
+DAD-0626,Acesso/permissão,Operações,Alta,24,2026-06-12T11:41,2026-06-13T01:39
+DAD-0016,Dashboard novo,Operações,Baixa,120,2026-06-14T21:40,2026-07-06T16:47
+DAD-0184,Ajuste em relatório,Operações,Baixa,120,2026-06-15T01:46,2026-06-19T11:58
+DAD-0057,Ajuste em relatório,Compras,Média,72,2026-06-16T14:13,2026-06-19T00:47
+DAD-0078,Ajuste em relatório,Compras,Média,72,2026-06-16T18:37,2026-06-25T00:37
+DAD-0043,Acesso/permissão,Comercial,Média,72,2026-06-18T10:52,2026-07-09T10:25
+DAD-0163,Dúvida de dados,Operações,Média,72,2026-06-18T20:29,2026-06-22T03:38
+DAD-0479,Dúvida de dados,Compras,Alta,24,2026-06-19T04:33,2026-06-20T02:21
+DAD-0311,Dúvida de dados,Marketing,Média,72,2026-06-19T17:58,2026-06-21T15:10
+DAD-0702,Ajuste em relatório,Marketing,Média,72,2026-06-19T21:28,2026-06-21T21:55
+DAD-0687,Dashboard novo,Comercial,Média,72,2026-06-19T22:38,2026-06-21T03:11
+DAD-0784,Acesso/permissão,Comercial,Média,72,2026-06-20T06:01,2026-06-22T04:00
+DAD-0868,Bug em dashboard,Marketing,Média,72,2026-06-20T10:38,2026-07-01T03:25
+DAD-0119,Ajuste em relatório,Compras,Média,72,2026-06-20T15:17,2026-06-27T10:56
+DAD-0821,Acesso/permissão,Comercial,Alta,24,2026-06-21T16:44,2026-06-23T16:28
+DAD-0631,Ajuste em relatório,Operações,Média,72,2026-06-21T18:49,2026-06-24T12:33
+DAD-0157,Bug em dashboard,Compras,Baixa,120,2026-06-22T04:06,2026-06-25T17:18
+DAD-0504,Dúvida de dados,Financeiro,Alta,24,2026-06-22T22:01,2026-06-24T21:10
+DAD-0634,Bug em dashboard,Compras,Alta,24,2026-06-22T22:09,2026-06-23T06:14
+DAD-0121,Ajuste em relatório,Comercial,Média,72,2026-06-23T10:04,2026-06-26T17:29
+DAD-0754,Ajuste em relatório,Comercial,Média,72,2026-06-23T15:40,2026-06-28T06:08
+DAD-0736,Dashboard novo,Marketing,Alta,24,2026-06-24T09:40,2026-06-25T05:54
+DAD-0088,Dúvida de dados,Marketing,Alta,24,2026-06-24T15:36,2026-06-24T23:13
+DAD-0899,Dúvida de dados,Comercial,Média,72,2026-06-25T01:12,2026-06-26T19:01
+DAD-0381,Ajuste em relatório,Marketing,Crítica,8,2026-06-25T05:26,2026-06-25T21:32
+DAD-0108,Dúvida de dados,Financeiro,Alta,24,2026-06-25T10:05,2026-06-27T19:57
+DAD-0092,Dúvida de dados,Compras,Média,72,2026-06-25T16:59,2026-06-29T23:55
+DAD-0485,Bug em dashboard,Compras,Baixa,120,2026-06-26T20:00,2026-07-01T02:23
+DAD-0693,Dúvida de dados,Operações,Crítica,8,2026-06-27T01:37,2026-06-27T07:59
+DAD-0595,Acesso/permissão,Financeiro,Média,72,2026-06-27T04:44,2026-07-02T18:18
+DAD-0560,Dashboard novo,Comercial,Crítica,8,2026-06-27T22:04,2026-06-28T19:07
+DAD-0321,Ajuste em relatório,Compras,Média,72,2026-06-29T17:31,2026-06-30T15:33
+DAD-0566,Dashboard novo,Financeiro,Média,72,2026-06-30T13:33,2026-07-03T14:47
+DAD-0025,Ajuste em relatório,Financeiro,Baixa,120,2026-07-01T03:49,2026-07-03T05:09
+DAD-0235,Dúvida de dados,Financeiro,Média,72,2026-07-01T10:34,2026-07-05T06:03
+DAD-0290,Bug em dashboard,Operações,Alta,24,2026-07-02T09:16,2026-07-03T00:10
+DAD-0325,Bug em dashboard,Financeiro,Média,72,2026-07-02T20:32,2026-07-04T22:13
+DAD-0349,Dashboard novo,Marketing,Baixa,120,2026-07-02T23:50,2026-07-31T05:33
+DAD-0618,Acesso/permissão,Financeiro,Média,72,2026-07-03T05:39,2026-07-05T18:35
+DAD-0224,Acesso/permissão,Comercial,Média,72,2026-07-03T08:00,2026-07-06T04:33
+DAD-0533,Bug em dashboard,Operações,Baixa,120,2026-07-04T22:03,2026-07-06T07:58
+DAD-0096,Bug em dashboard,Financeiro,Baixa,120,2026-07-04T23:16,2026-07-14T12:52
+DAD-0231,Dúvida de dados,Financeiro,Crítica,8,2026-07-05T01:56,2026-07-05T05:12
+DAD-0772,Acesso/permissão,Compras,Crítica,8,2026-07-05T02:57,2026-07-05T17:45
+DAD-0062,Bug em dashboard,Operações,Alta,24,2026-07-05T05:37,2026-07-06T01:05
+DAD-0695,Ajuste em relatório,Comercial,Baixa,120,2026-07-05T18:24,2026-07-08T21:55
+DAD-0719,Bug em dashboard,Comercial,Média,72,2026-07-05T22:38,2026-07-19T07:59
+DAD-0246,Acesso/permissão,Compras,Alta,24,2026-07-06T04:19,2026-07-07T03:09
+DAD-0778,Dúvida de dados,Operações,Baixa,120,2026-07-06T04:29,2026-07-08T06:57
+DAD-0404,Dashboard novo,Comercial,Média,72,2026-07-06T20:26,2026-07-10T23:45
+DAD-0796,Dashboard novo,Operações,Média,72,2026-07-06T21:31,2026-07-12T15:58
+DAD-0792,Acesso/permissão,Operações,Média,72,2026-07-06T22:52,2026-07-08T20:02
+DAD-0102,Ajuste em relatório,Operações,Média,72,2026-07-07T08:26,2026-07-12T09:13
+DAD-0520,Ajuste em relatório,Compras,Média,72,2026-07-07T16:22,2026-07-22T14:43
+DAD-0672,Ajuste em relatório,Comercial,Baixa,120,2026-07-08T02:06,2026-07-12T11:47
+DAD-0637,Ajuste em relatório,Operações,Média,72,2026-07-08T02:20,2026-07-09T08:12
+DAD-0131,Dashboard novo,Comercial,Média,72,2026-07-08T02:56,2026-07-13T20:02
+DAD-0171,Dashboard novo,Comercial,Média,72,2026-07-08T07:26,2026-07-18T18:17
+DAD-0326,Ajuste em relatório,Marketing,Média,72,2026-07-08T20:06,2026-07-13T20:31
+DAD-0032,Bug em dashboard,Compras,Média,72,2026-07-09T02:01,2026-07-15T06:05
+DAD-0430,Dashboard novo,Comercial,Média,72,2026-07-09T19:27,2026-07-16T08:10
+DAD-0647,Dúvida de dados,Financeiro,Média,72,2026-07-09T20:36,2026-07-13T01:18
+DAD-0564,Ajuste em relatório,Comercial,Média,72,2026-07-09T23:46,2026-07-14T14:01
+DAD-0306,Dúvida de dados,Financeiro,Baixa,120,2026-07-10T00:42,2026-07-18T12:05
+DAD-0498,Bug em dashboard,Compras,Alta,24,2026-07-10T06:28,2026-07-10T20:31
+DAD-0155,Ajuste em relatório,Marketing,Média,72,2026-07-11T09:28,2026-07-15T04:08
+DAD-0245,Dúvida de dados,Operações,Baixa,120,2026-07-11T12:00,2026-07-16T06:24
+DAD-0114,Dúvida de dados,Marketing,Baixa,120,2026-07-13T01:55,2026-07-19T11:04
+DAD-0506,Bug em dashboard,Operações,Média,72,2026-07-13T03:06,2026-07-14T03:47
+DAD-0329,Dúvida de dados,Operações,Crítica,8,2026-07-13T08:06,2026-07-18T02:10
+DAD-0639,Bug em dashboard,Marketing,Crítica,8,2026-07-13T22:32,2026-07-14T10:42
+DAD-0679,Dashboard novo,Comercial,Baixa,120,2026-07-15T03:13,2026-08-15T21:21
+DAD-0243,Bug em dashboard,Financeiro,Crítica,8,2026-07-15T03:21,2026-07-15T16:32
+DAD-0347,Dashboard novo,Financeiro,Média,72,2026-07-15T06:03,2026-07-16T05:10
+DAD-0179,Ajuste em relatório,Marketing,Média,72,2026-07-15T08:31,2026-07-16T08:05
+DAD-0420,Bug em dashboard,Comercial,Média,72,2026-07-15T12:23,2026-07-17T06:14
+DAD-0006,Ajuste em relatório,Compras,Alta,24,2026-07-15T21:40,2026-07-16T02:24
+DAD-0890,Acesso/permissão,Financeiro,Média,72,2026-07-15T22:10,2026-07-19T19:09
+DAD-0757,Acesso/permissão,Compras,Alta,24,2026-07-15T23:32,2026-07-17T19:59
+DAD-0354,Bug em dashboard,Financeiro,Alta,24,2026-07-16T15:19,2026-07-18T03:48
+DAD-0322,Ajuste em relatório,Marketing,Baixa,120,2026-07-16T23:24,2026-07-22T09:02
+DAD-0661,Dúvida de dados,Compras,Média,72,2026-07-17T00:16,2026-07-20T16:14
+DAD-0064,Bug em dashboard,Operações,Alta,24,2026-07-17T00:46,2026-07-17T05:40
+DAD-0465,Ajuste em relatório,Marketing,Média,72,2026-07-19T02:21,2026-07-21T15:08
+DAD-0399,Ajuste em relatório,Marketing,Média,72,2026-07-19T02:42,2026-07-23T14:49
+DAD-0374,Ajuste em relatório,Marketing,Alta,24,2026-07-19T12:53,2026-07-21T07:09
+DAD-0236,Bug em dashboard,Comercial,Média,72,2026-07-19T19:41,2026-07-27T03:10
+DAD-0777,Ajuste em relatório,Compras,Média,72,2026-07-20T01:32,2026-07-20T22:49
+DAD-0529,Acesso/permissão,Financeiro,Crítica,8,2026-07-21T14:06,2026-07-22T05:11
+DAD-0295,Dashboard novo,Operações,Média,72,2026-07-21T18:53,2026-07-28T00:53
+DAD-0051,Dashboard novo,Financeiro,Média,72,2026-07-22T00:46,2026-07-27T21:03
+DAD-0169,Ajuste em relatório,Marketing,Média,72,2026-07-22T06:11,2026-07-23T17:46
+DAD-0351,Acesso/permissão,Marketing,Baixa,120,2026-07-23T15:44,2026-07-29T03:52
+DAD-0774,Bug em dashboard,Comercial,Crítica,8,2026-07-24T08:24,2026-07-25T02:14
+DAD-0814,Ajuste em relatório,Comercial,Alta,24,2026-07-25T10:03,2026-07-26T09:58
+DAD-0738,Dashboard novo,Compras,Alta,24,2026-07-25T13:26,2026-07-27T19:53
+DAD-0448,Dashboard novo,Financeiro,Alta,24,2026-07-25T21:15,2026-07-29T06:31
+DAD-0303,Ajuste em relatório,Comercial,Média,72,2026-07-26T04:06,2026-07-28T23:22
+DAD-0313,Bug em dashboard,Marketing,Alta,24,2026-07-26T10:40,2026-07-26T20:10
+DAD-0885,Bug em dashboard,Financeiro,Baixa,120,2026-07-26T12:10,2026-07-30T23:07
+DAD-0721,Acesso/permissão,Comercial,Média,72,2026-07-26T13:09,2026-07-28T04:21
+DAD-0878,Ajuste em relatório,Marketing,Baixa,120,2026-07-27T01:28,2026-08-03T01:56
+DAD-0337,Dashboard novo,Compras,Média,72,2026-07-28T00:38,2026-08-07T08:48
+DAD-0002,Acesso/permissão,Operações,Média,72,2026-07-28T11:10,2026-08-05T02:14
+DAD-0138,Ajuste em relatório,Marketing,Média,72,2026-07-29T19:21,2026-07-31T06:19
+DAD-0844,Ajuste em relatório,Marketing,Média,72,2026-07-30T06:27,2026-08-03T05:50
+DAD-0854,Dúvida de dados,Comercial,Crítica,8,2026-07-30T10:08,2026-07-30T22:28
+DAD-0689,Dúvida de dados,Marketing,Média,72,2026-07-30T13:11,2026-08-07T04:25
+DAD-0604,Dashboard novo,Marketing,Média,72,2026-07-30T18:34,2026-08-05T01:42
+DAD-0836,Bug em dashboard,Compras,Média,72,2026-07-30T19:45,2026-08-01T14:53
+DAD-0802,Ajuste em relatório,Compras,Média,72,2026-07-31T02:50,2026-08-03T00:39
+DAD-0582,Ajuste em relatório,Operações,Baixa,120,2026-07-31T03:34,2026-08-03T12:22
+DAD-0305,Ajuste em relatório,Comercial,Alta,24,2026-07-31T23:31,2026-08-02T19:31
+DAD-0648,Dúvida de dados,Financeiro,Média,72,2026-08-01T10:13,2026-08-17T13:10
+DAD-0820,Acesso/permissão,Comercial,Baixa,120,2026-08-02T01:59,2026-08-07T10:07
+DAD-0071,Bug em dashboard,Comercial,Média,72,2026-08-02T02:33,2026-08-24T09:56
+DAD-0895,Dashboard novo,Compras,Alta,24,2026-08-02T02:42,2026-08-08T09:15
+DAD-0756,Dashboard novo,Compras,Média,72,2026-08-02T22:48,2026-08-07T17:30
+DAD-0433,Acesso/permissão,Comercial,Média,72,2026-08-03T01:28,2026-08-10T22:03
+DAD-0192,Ajuste em relatório,Financeiro,Média,72,2026-08-03T01:52,2026-08-05T07:16
+DAD-0075,Bug em dashboard,Compras,Média,72,2026-08-03T18:18,2026-08-08T00:08
+DAD-0881,Acesso/permissão,Compras,Média,72,2026-08-04T13:18,2026-08-11T09:00
+DAD-0451,Acesso/permissão,Marketing,Alta,24,2026-08-04T14:02,2026-08-05T17:16
+DAD-0894,Acesso/permissão,Comercial,Crítica,8,2026-08-04T18:39,2026-08-05T03:27
+DAD-0386,Acesso/permissão,Comercial,Média,72,2026-08-05T02:14,2026-08-07T18:29
+DAD-0544,Dashboard novo,Marketing,Média,72,2026-08-05T02:14,2026-08-08T11:41
+DAD-0779,Dashboard novo,Comercial,Baixa,120,2026-08-05T05:43,2026-08-06T23:44
+DAD-0490,Bug em dashboard,Comercial,Média,72,2026-08-05T15:27,2026-08-13T14:12
+DAD-0193,Dúvida de dados,Compras,Alta,24,2026-08-05T17:18,2026-08-05T23:53
+DAD-0269,Dúvida de dados,Financeiro,Média,72,2026-08-06T16:04,2026-08-09T19:13
+DAD-0731,Dúvida de dados,Operações,Crítica,8,2026-08-06T17:00,2026-08-06T18:52
+DAD-0704,Bug em dashboard,Compras,Média,72,2026-08-07T02:42,2026-08-14T00:52
+DAD-0068,Bug em dashboard,Marketing,Média,72,2026-08-07T06:28,2026-08-10T01:43
+DAD-0692,Bug em dashboard,Financeiro,Média,72,2026-08-07T14:19,2026-08-12T10:31
+DAD-0496,Dúvida de dados,Marketing,Baixa,120,2026-08-07T21:11,2026-08-22T05:30
+DAD-0158,Ajuste em relatório,Comercial,Média,72,2026-08-07T23:53,2026-08-10T19:04
+DAD-0795,Dashboard novo,Operações,Média,72,2026-08-08T04:43,2026-08-12T05:34
+DAD-0463,Acesso/permissão,Financeiro,Média,72,2026-08-10T07:23,2026-08-11T07:57
+DAD-0884,Bug em dashboard,Comercial,Baixa,120,2026-08-10T09:32,2026-08-26T21:33
+DAD-0752,Dashboard novo,Marketing,Média,72,2026-08-10T13:22,2026-08-15T00:14
+DAD-0112,Bug em dashboard,Compras,Média,72,2026-08-10T13:30,2026-08-12T23:16
+DAD-0296,Ajuste em relatório,Compras,Média,72,2026-08-10T18:24,2026-08-11T15:13
+DAD-0421,Dashboard novo,Financeiro,Alta,24,2026-08-10T23:24,2026-08-11T07:25
+DAD-0518,Acesso/permissão,Compras,Alta,24,2026-08-11T06:49,2026-08-11T21:09
+DAD-0173,Ajuste em relatório,Comercial,Média,72,2026-08-11T22:05,2026-08-14T22:23
+DAD-0505,Acesso/permissão,Operações,Baixa,120,2026-08-12T10:15,2026-08-31T03:32
+DAD-0691,Ajuste em relatório,Compras,Média,72,2026-08-13T01:50,2026-08-16T09:21
+DAD-0200,Ajuste em relatório,Compras,Alta,24,2026-08-13T02:46,2026-08-14T04:34
+DAD-0495,Ajuste em relatório,Marketing,Alta,24,2026-08-13T10:07,2026-08-14T05:06
+DAD-0130,Ajuste em relatório,Marketing,Média,72,2026-08-13T21:57,2026-08-17T17:34
+DAD-0299,Bug em dashboard,Comercial,Média,72,2026-08-14T02:21,2026-08-14T13:02
+DAD-0048,Bug em dashboard,Compras,Alta,24,2026-08-14T08:38,2026-08-14T23:38
+DAD-0883,Dashboard novo,Operações,Baixa,120,2026-08-14T17:34,2026-08-18T15:45
+DAD-0019,Ajuste em relatório,Marketing,Crítica,8,2026-08-15T03:01,2026-08-15T19:41
+DAD-0310,Bug em dashboard,Marketing,Média,72,2026-08-15T05:25,2026-08-19T15:14
+DAD-0268,Ajuste em relatório,Marketing,Média,72,2026-08-16T03:18,2026-08-18T00:42
+DAD-0569,Dúvida de dados,Marketing,Alta,24,2026-08-16T04:08,2026-08-16T23:24
+DAD-0712,Ajuste em relatório,Comercial,Média,72,2026-08-16T04:48,2026-08-22T16:00
+DAD-0782,Dúvida de dados,Financeiro,Média,72,2026-08-16T09:23,2026-08-23T14:23
+DAD-0201,Dúvida de dados,Financeiro,Média,72,2026-08-16T16:26,2026-08-20T06:20
+DAD-0429,Dúvida de dados,Comercial,Baixa,120,2026-08-16T18:59,2026-08-24T11:49
+DAD-0042,Ajuste em relatório,Operações,Média,72,2026-08-16T19:41,2026-08-19T05:21
+DAD-0705,Dúvida de dados,Comercial,Baixa,120,2026-08-17T11:35,2026-08-20T00:03
+DAD-0263,Dashboard novo,Operações,Baixa,120,2026-08-17T16:06,2026-08-25T09:04
+DAD-0488,Acesso/permissão,Operações,Alta,24,2026-08-17T19:19,2026-08-19T05:44
+DAD-0383,Dúvida de dados,Operações,Média,72,2026-08-17T23:37,2026-08-20T03:30
+DAD-0142,Ajuste em relatório,Comercial,Média,72,2026-08-19T15:48,2026-08-22T17:03
+DAD-0464,Dúvida de dados,Marketing,Média,72,2026-08-19T17:16,2026-08-20T17:03
+DAD-0167,Acesso/permissão,Marketing,Alta,24,2026-08-19T17:45,2026-08-19T22:22
+DAD-0202,Acesso/permissão,Compras,Média,72,2026-08-19T19:50,2026-08-27T11:39
+DAD-0221,Bug em dashboard,Comercial,Alta,24,2026-08-20T02:15,2026-08-22T20:05
+DAD-0353,Ajuste em relatório,Financeiro,Alta,24,2026-08-20T03:05,2026-09-02T01:33
+DAD-0549,Dashboard novo,Compras,Média,72,2026-08-20T03:19,2026-08-25T02:27
+DAD-0512,Dashboard novo,Compras,Média,72,2026-08-20T14:42,2026-08-31T14:28
+DAD-0059,Dashboard novo,Compras,Alta,24,2026-08-21T16:41,2026-08-24T05:59
+DAD-0183,Ajuste em relatório,Compras,Baixa,120,2026-08-21T20:41,2026-08-26T15:01
+DAD-0740,Dúvida de dados,Operações,Média,72,2026-08-22T15:01,2026-08-26T20:03
+DAD-0160,Dúvida de dados,Compras,Alta,24,2026-08-23T08:15,2026-08-25T16:21
+DAD-0115,Dúvida de dados,Compras,Baixa,120,2026-08-24T00:11,2026-08-29T08:53
+DAD-0029,Acesso/permissão,Compras,Média,72,2026-08-24T01:47,2026-08-28T10:12
+DAD-0709,Ajuste em relatório,Comercial,Alta,24,2026-08-25T10:10,2026-08-26T22:27
+DAD-0198,Ajuste em relatório,Comercial,Alta,24,2026-08-27T04:10,2026-08-28T14:21
+DAD-0733,Ajuste em relatório,Operações,Alta,24,2026-08-27T16:26,2026-08-28T16:42
+DAD-0049,Ajuste em relatório,Financeiro,Média,72,2026-08-27T18:27,2026-08-30T04:10
+DAD-0385,Dúvida de dados,Compras,Média,72,2026-08-28T00:53,2026-08-30T01:29
+DAD-0551,Dúvida de dados,Marketing,Baixa,120,2026-08-28T01:05,2026-08-30T10:59
+DAD-0818,Ajuste em relatório,Financeiro,Crítica,8,2026-08-28T02:40,2026-08-28T20:04
+DAD-0893,Bug em dashboard,Financeiro,Média,72,2026-08-28T02:58,2026-09-01T08:27
+DAD-0284,Bug em dashboard,Marketing,Média,72,2026-08-28T11:04,2026-09-10T09:08
+DAD-0093,Dashboard novo,Compras,Média,72,2026-08-29T12:02,2026-09-08T04:59
+DAD-0366,Bug em dashboard,Operações,Baixa,120,2026-08-29T15:56,2026-09-04T22:38
+DAD-0690,Dúvida de dados,Compras,Baixa,120,2026-08-29T20:46,2026-09-08T00:14
+DAD-0265,Bug em dashboard,Compras,Média,72,2026-08-29T22:16,2026-08-30T23:36
+DAD-0140,Bug em dashboard,Comercial,Média,72,2026-08-30T01:50,2026-09-03T05:29
+DAD-0022,Bug em dashboard,Compras,Alta,24,2026-09-01T09:55,2026-09-01T23:36
+DAD-0575,Bug em dashboard,Financeiro,Média,72,2026-09-01T17:36,2026-09-05T00:24
+DAD-0034,Bug em dashboard,Financeiro,Alta,24,2026-09-02T02:02,2026-09-02T13:59
+DAD-0242,Bug em dashboard,Comercial,Média,72,2026-09-02T04:01,2026-09-03T20:23
+DAD-0897,Dashboard novo,Compras,Média,72,2026-09-03T03:43,2026-09-08T13:47
+DAD-0497,Bug em dashboard,Marketing,Média,72,2026-09-03T04:31,2026-09-05T12:32
+DAD-0513,Dashboard novo,Marketing,Alta,24,2026-09-04T00:20,2026-09-04T15:38
+DAD-0182,Ajuste em relatório,Comercial,Baixa,120,2026-09-04T06:36,2026-09-07T19:36
+DAD-0874,Bug em dashboard,Compras,Baixa,120,2026-09-04T07:40,2026-09-08T02:07
+DAD-0900,Ajuste em relatório,Financeiro,Média,72,2026-09-04T11:06,2026-09-06T07:39
+DAD-0196,Bug em dashboard,Marketing,Baixa,120,2026-09-04T19:17,2026-09-07T21:11
+DAD-0271,Ajuste em relatório,Operações,Baixa,120,2026-09-04T19:44,2026-09-08T23:19
+DAD-0857,Dúvida de dados,Marketing,Média,72,2026-09-04T22:34,2026-09-07T11:08
+DAD-0699,Dashboard novo,Financeiro,Média,72,2026-09-05T04:36,2026-09-06T20:47
+DAD-0055,Bug em dashboard,Operações,Média,72,2026-09-05T06:26,2026-09-08T10:32
+DAD-0652,Ajuste em relatório,Compras,Crítica,8,2026-09-05T13:12,2026-09-05T18:11
+DAD-0439,Bug em dashboard,Comercial,Média,72,2026-09-05T13:33,2026-09-09T09:40
+DAD-0044,Dashboard novo,Marketing,Baixa,120,2026-09-06T02:11,2026-09-18T02:08
+DAD-0722,Acesso/permissão,Financeiro,Baixa,120,2026-09-06T03:54,2026-09-07T12:20
+DAD-0113,Ajuste em relatório,Compras,Alta,24,2026-09-06T07:39,2026-09-07T19:22
+DAD-0633,Bug em dashboard,Financeiro,Média,72,2026-09-07T07:32,2026-09-09T06:17
+DAD-0216,Acesso/permissão,Compras,Alta,24,2026-09-07T17:11,2026-09-08T22:44
+DAD-0501,Acesso/permissão,Comercial,Alta,24,2026-09-08T03:52,2026-09-08T09:51
+DAD-0261,Acesso/permissão,Marketing,Média,72,2026-09-08T11:07,2026-09-09T17:27
+DAD-0187,Dúvida de dados,Financeiro,Alta,24,2026-09-09T02:54,2026-09-09T20:57
+DAD-0487,Bug em dashboard,Marketing,Média,72,2026-09-09T20:17,2026-09-11T17:30
+DAD-0014,Ajuste em relatório,Operações,Média,72,2026-09-10T04:26,2026-09-14T16:37
+DAD-0767,Acesso/permissão,Operações,Média,72,2026-09-10T23:07,2026-09-14T00:25
+DAD-0807,Dashboard novo,Financeiro,Baixa,120,2026-09-11T11:44,2026-09-19T02:00
+DAD-0318,Dashboard novo,Financeiro,Média,72,2026-09-11T21:14,2026-09-15T14:57
+DAD-0137,Ajuste em relatório,Compras,Média,72,2026-09-12T03:01,2026-09-18T16:24
+DAD-0013,Dúvida de dados,Operações,Média,72,2026-09-12T06:02,2026-09-14T05:34
+DAD-0572,Ajuste em relatório,Compras,Média,72,2026-09-12T12:10,2026-09-14T04:42
+DAD-0405,Dúvida de dados,Operações,Média,72,2026-09-13T10:51,2026-09-17T20:29
+DAD-0669,Acesso/permissão,Compras,Baixa,120,2026-09-13T11:49,2026-09-19T05:55
+DAD-0526,Bug em dashboard,Financeiro,Média,72,2026-09-14T16:02,2026-09-17T08:58
+DAD-0414,Bug em dashboard,Comercial,Alta,24,2026-09-15T00:47,2026-09-15T19:00
+DAD-0146,Dúvida de dados,Financeiro,Baixa,120,2026-09-17T10:32,2026-09-28T09:29
+DAD-0127,Dúvida de dados,Compras,Média,72,2026-09-17T11:03,2026-09-20T10:39
+DAD-0260,Dashboard novo,Financeiro,Crítica,8,2026-09-17T15:42,2026-09-17T22:52
+DAD-0840,Ajuste em relatório,Operações,Média,72,2026-09-17T21:34,2026-09-18T13:39
+DAD-0623,Bug em dashboard,Operações,Média,72,2026-09-17T23:32,2026-09-20T14:40
+DAD-0211,Dúvida de dados,Marketing,Alta,24,2026-09-18T00:41,2026-09-19T02:35
+DAD-0770,Bug em dashboard,Marketing,Baixa,120,2026-09-19T04:59,2026-09-24T21:24
+DAD-0251,Bug em dashboard,Operações,Média,72,2026-09-19T21:07,2026-09-21T15:20
+DAD-0845,Dúvida de dados,Compras,Alta,24,2026-09-20T05:21,2026-09-22T10:10
+DAD-0625,Dúvida de dados,Comercial,Alta,24,2026-09-20T15:41,2026-09-21T08:47
+DAD-0091,Ajuste em relatório,Compras,Média,72,2026-09-20T21:29,2026-09-24T05:39
+DAD-0750,Dúvida de dados,Financeiro,Alta,24,2026-09-21T12:28,2026-09-22T22:46
+DAD-0838,Bug em dashboard,Comercial,Baixa,120,2026-09-21T18:16,2026-09-22T19:34
+DAD-0737,Bug em dashboard,Marketing,Média,72,2026-09-22T01:58,2026-09-23T18:30
+DAD-0275,Acesso/permissão,Operações,Baixa,120,2026-09-22T07:58,2026-09-29T01:04
+DAD-0098,Bug em dashboard,Compras,Média,72,2026-09-22T09:12,2026-09-25T07:38
+DAD-0069,Dashboard novo,Marketing,Alta,24,2026-09-22T13:20,2026-09-24T02:21
+DAD-0398,Dashboard novo,Marketing,Média,72,2026-09-23T05:12,2026-09-29T00:27
+DAD-0122,Ajuste em relatório,Financeiro,Crítica,8,2026-09-23T20:55,2026-09-23T22:28
+DAD-0521,Bug em dashboard,Financeiro,Baixa,120,2026-09-24T07:20,2026-10-01T01:10
+DAD-0632,Dúvida de dados,Marketing,Alta,24,2026-09-25T02:55,2026-09-25T10:55
+DAD-0150,Dashboard novo,Financeiro,Média,72,2026-09-25T13:57,2026-10-05T16:31
+DAD-0045,Dúvida de dados,Marketing,Média,72,2026-09-25T17:54,2026-09-28T18:34
+DAD-0181,Acesso/permissão,Marketing,Crítica,8,2026-09-25T21:09,2026-09-26T02:35
+DAD-0611,Dashboard novo,Comercial,Alta,24,2026-09-26T08:06,2026-09-27T07:38
+DAD-0628,Bug em dashboard,Comercial,Média,72,2026-09-26T13:07,2026-09-29T07:50
+DAD-0152,Ajuste em relatório,Marketing,Crítica,8,2026-09-26T15:51,2026-09-27T00:44
+DAD-0360,Bug em dashboard,Comercial,Média,72,2026-09-26T19:00,2026-09-29T11:34
+DAD-0210,Acesso/permissão,Operações,Média,72,2026-09-26T20:43,2026-09-28T13:03
+DAD-0841,Ajuste em relatório,Comercial,Baixa,120,2026-09-27T04:48,2026-10-05T03:39
+DAD-0060,Dúvida de dados,Compras,Alta,24,2026-09-27T06:01,2026-09-28T04:26
+DAD-0811,Bug em dashboard,Compras,Média,72,2026-09-27T06:58,2026-10-02T07:42
+DAD-0212,Bug em dashboard,Financeiro,Alta,24,2026-09-27T07:27,2026-09-27T13:16
+DAD-0478,Dúvida de dados,Comercial,Média,72,2026-09-27T07:31,2026-09-28T13:49
+DAD-0186,Ajuste em relatório,Financeiro,Média,72,2026-09-27T13:24,2026-09-28T16:56
+DAD-0789,Dashboard novo,Financeiro,Média,72,2026-09-28T07:33,2026-10-03T22:23
+DAD-0707,Bug em dashboard,Operações,Média,72,2026-09-28T11:36,2026-10-01T17:56
+DAD-0744,Bug em dashboard,Operações,Média,72,2026-09-28T21:52,2026-09-30T15:57
+DAD-0816,Dashboard novo,Operações,Alta,24,2026-09-29T05:17,2026-09-30T02:10
+DAD-0458,Dashboard novo,Operações,Média,72,2026-09-29T15:28,2026-10-04T02:23
+DAD-0745,Dashboard novo,Financeiro,Média,72,2026-10-01T11:03,2026-10-06T05:37
+DAD-0384,Acesso/permissão,Comercial,Média,72,2026-10-02T00:03,2026-10-04T02:45
+DAD-0542,Ajuste em relatório,Compras,Média,72,2026-10-02T01:35,2026-10-03T09:08
+DAD-0135,Dúvida de dados,Compras,Alta,24,2026-10-02T02:46,2026-10-02T20:02
+DAD-0227,Bug em dashboard,Operações,Média,72,2026-10-02T23:04,2026-10-05T06:32
+DAD-0540,Bug em dashboard,Operações,Média,72,2026-10-03T03:04,
+DAD-0335,Bug em dashboard,Compras,Alta,24,2026-10-03T04:57,
+DAD-0134,Dashboard novo,Financeiro,Média,72,2026-10-03T08:50,
+DAD-0788,Ajuste em relatório,Compras,Média,72,2026-10-04T07:35,2026-10-07T01:27
+DAD-0856,Ajuste em relatório,Financeiro,Média,72,2026-10-04T09:41,2026-10-10T06:52
+DAD-0561,Bug em dashboard,Compras,Baixa,120,2026-10-05T11:27,
+DAD-0320,Acesso/permissão,Compras,Média,72,2026-10-05T21:14,2026-10-06T22:23
+DAD-0787,Bug em dashboard,Compras,Média,72,2026-10-06T07:34,2026-10-08T10:34
+DAD-0010,Bug em dashboard,Compras,Alta,24,2026-10-06T19:53,2026-10-07T19:07
+DAD-0617,Bug em dashboard,Marketing,Alta,24,2026-10-07T02:05,2026-10-07T18:17
+DAD-0287,Dúvida de dados,Marketing,Alta,24,2026-10-08T05:55,2026-10-09T11:12
+DAD-0809,Bug em dashboard,Financeiro,Média,72,2026-10-08T10:48,2026-10-10T14:47
+DAD-0466,Acesso/permissão,Financeiro,Baixa,120,2026-10-08T14:18,2026-10-14T07:34
+DAD-0762,Ajuste em relatório,Marketing,Crítica,8,2026-10-10T04:32,2026-10-10T11:49
+DAD-0388,Acesso/permissão,Operações,Média,72,2026-10-10T12:27,2026-10-12T05:14
+DAD-0166,Acesso/permissão,Financeiro,Baixa,120,2026-10-10T12:58,2026-10-12T20:48
+DAD-0482,Bug em dashboard,Marketing,Baixa,120,2026-10-10T13:58,2026-10-14T00:14
+DAD-0696,Dúvida de dados,Operações,Alta,24,2026-10-10T14:48,2026-10-11T08:31
+DAD-0747,Ajuste em relatório,Comercial,Baixa,120,2026-10-10T15:48,2026-10-12T22:45
+DAD-0066,Dúvida de dados,Financeiro,Baixa,120,2026-10-10T16:56,
+DAD-0411,Dúvida de dados,Financeiro,Média,72,2026-10-11T14:13,
+DAD-0681,Acesso/permissão,Compras,Alta,24,2026-10-11T21:18,2026-10-13T03:13
+DAD-0390,Ajuste em relatório,Compras,Média,72,2026-10-12T03:34,2026-10-25T06:01
+DAD-0839,Bug em dashboard,Comercial,Média,72,2026-10-12T09:03,2026-10-15T13:39
+DAD-0175,Ajuste em relatório,Operações,Média,72,2026-10-12T20:07,2026-10-16T10:14
+DAD-0350,Ajuste em relatório,Compras,Crítica,8,2026-10-13T01:37,2026-10-13T06:55
+DAD-0191,Bug em dashboard,Financeiro,Baixa,120,2026-10-13T10:28,2026-10-17T23:40
+DAD-0185,Acesso/permissão,Comercial,Crítica,8,2026-10-13T14:24,2026-10-14T00:34
+DAD-0276,Acesso/permissão,Comercial,Média,72,2026-10-14T02:31,2026-10-15T08:35
+DAD-0230,Acesso/permissão,Compras,Média,72,2026-10-14T10:41,2026-10-17T09:55
+DAD-0267,Ajuste em relatório,Operações,Baixa,120,2026-10-14T19:13,
+DAD-0539,Bug em dashboard,Operações,Média,72,2026-10-15T01:58,2026-10-20T16:10
+DAD-0387,Ajuste em relatório,Marketing,Alta,24,2026-10-15T07:14,2026-10-16T11:21
+DAD-0056,Dúvida de dados,Marketing,Alta,24,2026-10-15T16:33,2026-10-17T00:47
+DAD-0749,Ajuste em relatório,Marketing,Alta,24,2026-10-15T18:29,2026-10-16T07:11
+DAD-0339,Acesso/permissão,Compras,Média,72,2026-10-15T21:23,2026-10-17T06:23
+DAD-0083,Dashboard novo,Marketing,Média,72,2026-10-15T21:37,
+DAD-0394,Dúvida de dados,Comercial,Baixa,120,2026-10-16T05:01,
+DAD-0035,Bug em dashboard,Marketing,Média,72,2026-10-16T06:52,2026-10-18T22:12
+DAD-0860,Ajuste em relatório,Compras,Média,72,2026-10-16T09:16,
+DAD-0668,Bug em dashboard,Compras,Alta,24,2026-10-16T13:43,2026-10-16T18:33
+DAD-0683,Dashboard novo,Financeiro,Média,72,2026-10-16T13:45,2026-10-19T18:27
+DAD-0563,Acesso/permissão,Marketing,Baixa,120,2026-10-17T04:26,2026-10-20T07:22
+DAD-0763,Acesso/permissão,Financeiro,Baixa,120,2026-10-17T08:56,2026-10-19T17:09
+DAD-0898,Dashboard novo,Operações,Média,72,2026-10-17T18:15,
+DAD-0285,Bug em dashboard,Financeiro,Alta,24,2026-10-18T09:49,2026-10-20T00:47
+DAD-0886,Acesso/permissão,Financeiro,Baixa,120,2026-10-18T10:48,2026-10-24T03:56
+DAD-0701,Ajuste em relatório,Comercial,Baixa,120,2026-10-18T23:24,2026-10-22T05:12
+DAD-0334,Dúvida de dados,Operações,Média,72,2026-10-19T19:20,2026-10-21T10:03
+DAD-0074,Dúvida de dados,Marketing,Média,72,2026-10-21T14:14,2026-10-24T23:52
+DAD-0256,Dashboard novo,Comercial,Média,72,2026-10-22T02:05,2026-10-27T23:50
+DAD-0023,Dúvida de dados,Operações,Alta,24,2026-10-22T04:22,2026-10-22T19:19
+DAD-0238,Bug em dashboard,Compras,Alta,24,2026-10-23T13:42,2026-10-24T15:48
+DAD-0642,Dashboard novo,Operações,Alta,24,2026-10-23T17:38,2026-10-26T04:53
+DAD-0402,Acesso/permissão,Operações,Média,72,2026-10-23T18:56,2026-10-27T12:12
+DAD-0715,Acesso/permissão,Financeiro,Média,72,2026-10-23T19:17,2026-10-27T10:12
+DAD-0674,Acesso/permissão,Comercial,Média,72,2026-10-24T01:54,2026-10-28T13:56
+DAD-0509,Dashboard novo,Comercial,Baixa,120,2026-10-24T02:23,2026-10-30T07:53
+DAD-0862,Ajuste em relatório,Operações,Média,72,2026-10-24T02:52,2026-10-26T05:53
+DAD-0228,Dúvida de dados,Comercial,Média,72,2026-10-24T10:43,
+DAD-0004,Ajuste em relatório,Marketing,Baixa,120,2026-10-24T15:30,2026-10-27T08:21
+DAD-0486,Acesso/permissão,Comercial,Média,72,2026-10-25T05:16,2026-10-27T14:59
+DAD-0447,Acesso/permissão,Operações,Média,72,2026-10-25T06:33,
+DAD-0517,Dashboard novo,Operações,Baixa,120,2026-10-25T20:45,2026-11-03T04:09
+DAD-0461,Acesso/permissão,Marketing,Média,72,2026-10-26T00:59,2026-10-27T12:49
+DAD-0724,Dashboard novo,Comercial,Média,72,2026-10-26T05:36,
+DAD-0677,Dúvida de dados,Operações,Alta,24,2026-10-26T15:58,2026-10-27T05:35
+DAD-0846,Bug em dashboard,Financeiro,Média,72,2026-10-27T13:16,2026-10-30T01:35
+DAD-0823,Bug em dashboard,Operações,Alta,24,2026-10-27T18:39,2026-10-31T05:58
+DAD-0301,Bug em dashboard,Compras,Baixa,120,2026-10-28T13:55,
+DAD-0586,Acesso/permissão,Operações,Crítica,8,2026-10-28T16:24,2026-10-28T22:18
+DAD-0734,Bug em dashboard,Comercial,Crítica,8,2026-10-29T02:55,2026-10-29T08:40
+DAD-0559,Bug em dashboard,Operações,Média,72,2026-10-29T02:56,2026-11-02T22:49
+DAD-0455,Ajuste em relatório,Marketing,Alta,24,2026-10-29T07:37,2026-10-30T18:47
+DAD-0410,Dúvida de dados,Comercial,Alta,24,2026-10-29T08:24,
+DAD-0377,Dúvida de dados,Marketing,Alta,24,2026-10-29T12:15,2026-10-30T02:45
+DAD-0264,Acesso/permissão,Comercial,Baixa,120,2026-10-30T05:29,2026-11-02T00:11
+DAD-0154,Ajuste em relatório,Marketing,Baixa,120,2026-10-30T13:56,
+DAD-0834,Dashboard novo,Comercial,Alta,24,2026-10-31T00:42,2026-11-01T06:31
+DAD-0028,Dúvida de dados,Financeiro,Crítica,8,2026-11-02T11:07,
+DAD-0090,Dashboard novo,Compras,Média,72,2026-11-03T15:40,
+DAD-0798,Bug em dashboard,Comercial,Média,72,2026-11-03T23:34,2026-11-06T09:25
+DAD-0739,Acesso/permissão,Financeiro,Crítica,8,2026-11-03T23:44,2026-11-04T07:09
+DAD-0104,Dúvida de dados,Marketing,Média,72,2026-11-04T05:34,2026-11-06T05:03
+DAD-0009,Dúvida de dados,Operações,Média,72,2026-11-04T11:09,2026-11-06T22:51
+DAD-0324,Acesso/permissão,Operações,Média,72,2026-11-04T14:16,2026-11-06T21:00
+DAD-0194,Acesso/permissão,Operações,Baixa,120,2026-11-05T13:35,2026-11-10T00:13
+DAD-0546,Dúvida de dados,Financeiro,Baixa,120,2026-11-05T17:19,2026-11-11T08:43
+DAD-0682,Ajuste em relatório,Operações,Média,72,2026-11-05T19:42,2026-11-07T18:41
+DAD-0861,Dúvida de dados,Compras,Média,72,2026-11-06T03:58,2026-11-07T07:15
+DAD-0771,Ajuste em relatório,Operações,Alta,24,2026-11-06T09:23,2026-11-07T01:29
+DAD-0847,Dúvida de dados,Comercial,Baixa,120,2026-11-07T03:52,
+DAD-0775,Bug em dashboard,Financeiro,Média,72,2026-11-08T00:18,2026-11-09T20:13
+DAD-0316,Dúvida de dados,Operações,Baixa,120,2026-11-08T12:38,2026-11-10T08:48
+DAD-0277,Ajuste em relatório,Comercial,Crítica,8,2026-11-08T17:55,2026-11-09T05:27
+DAD-0118,Acesso/permissão,Marketing,Baixa,120,2026-11-08T20:13,2026-11-15T17:31
+DAD-0462,Ajuste em relatório,Comercial,Alta,24,2026-11-08T23:16,2026-11-09T17:47
+DAD-0470,Dúvida de dados,Comercial,Média,72,2026-11-08T23:54,2026-11-11T22:47
+DAD-0697,Ajuste em relatório,Comercial,Alta,24,2026-11-09T02:34,2026-11-09T20:10
+DAD-0879,Dúvida de dados,Compras,Alta,24,2026-11-09T17:34,
+DAD-0491,Ajuste em relatório,Compras,Média,72,2026-11-09T17:51,2026-11-13T00:16
+DAD-0129,Acesso/permissão,Operações,Baixa,120,2026-11-09T19:24,
+DAD-0716,Ajuste em relatório,Marketing,Média,72,2026-11-10T02:57,2026-11-11T12:15
+DAD-0233,Ajuste em relatório,Marketing,Baixa,120,2026-11-10T03:42,2026-11-15T09:09
+DAD-0624,Dúvida de dados,Marketing,Crítica,8,2026-11-10T07:07,2026-11-10T20:54
+DAD-0232,Ajuste em relatório,Marketing,Alta,24,2026-11-10T10:25,2026-11-11T06:18
+DAD-0358,Ajuste em relatório,Financeiro,Média,72,2026-11-10T11:17,2026-11-12T02:31
+DAD-0156,Dúvida de dados,Comercial,Média,72,2026-11-11T10:11,2026-11-13T03:39
+DAD-0830,Bug em dashboard,Marketing,Baixa,120,2026-11-11T22:01,2026-11-17T21:05
+DAD-0244,Ajuste em relatório,Operações,Alta,24,2026-11-12T07:15,2026-11-13T07:42
+DAD-0053,Ajuste em relatório,Marketing,Baixa,120,2026-11-12T08:19,2026-11-15T04:37
+DAD-0168,Dashboard novo,Compras,Média,72,2026-11-12T13:46,2026-11-16T11:50
+DAD-0008,Ajuste em relatório,Compras,Alta,24,2026-11-12T17:55,2026-11-14T03:35
+DAD-0105,Ajuste em relatório,Operações,Baixa,120,2026-11-13T10:12,2026-11-15T07:36
+DAD-0773,Ajuste em relatório,Marketing,Crítica,8,2026-11-13T16:48,2026-11-13T20:08
+DAD-0332,Dashboard novo,Comercial,Baixa,120,2026-11-14T13:21,2026-11-19T16:35
+DAD-0097,Bug em dashboard,Marketing,Média,72,2026-11-15T03:26,2026-11-16T18:14
+DAD-0728,Acesso/permissão,Marketing,Baixa,120,2026-11-15T16:28,
+DAD-0714,Acesso/permissão,Marketing,Média,72,2026-11-16T02:33,2026-11-17T23:23
+DAD-0453,Ajuste em relatório,Compras,Baixa,120,2026-11-17T07:24,2026-11-20T08:05
+DAD-0409,Ajuste em relatório,Operações,Baixa,120,2026-11-17T13:43,2026-11-19T00:16
+DAD-0522,Dúvida de dados,Marketing,Média,72,2026-11-17T17:33,2026-11-18T17:15
+DAD-0370,Ajuste em relatório,Marketing,Média,72,2026-11-17T20:21,2026-11-24T03:52
+DAD-0850,Dúvida de dados,Compras,Baixa,120,2026-11-18T02:54,2026-11-20T08:47
+DAD-0128,Acesso/permissão,Compras,Baixa,120,2026-11-18T08:57,2026-11-22T19:07
+DAD-0580,Dashboard novo,Compras,Baixa,120,2026-11-18T16:25,2026-11-27T01:02
+DAD-0401,Ajuste em relatório,Comercial,Média,72,2026-11-19T05:33,2026-11-20T22:58
+DAD-0214,Acesso/permissão,Comercial,Baixa,120,2026-11-19T10:23,
+DAD-0259,Ajuste em relatório,Operações,Média,72,2026-11-19T13:09,
+DAD-0558,Bug em dashboard,Operações,Média,72,2026-11-19T21:34,2026-11-20T11:04
+DAD-0536,Ajuste em relatório,Compras,Média,72,2026-11-21T02:48,2026-11-21T21:53
+DAD-0416,Acesso/permissão,Marketing,Média,72,2026-11-21T18:27,2026-11-24T07:36
+DAD-0239,Bug em dashboard,Marketing,Média,72,2026-11-22T04:36,2026-11-23T18:43
+DAD-0331,Dúvida de dados,Financeiro,Média,72,2026-11-22T08:51,2026-11-23T17:58
+DAD-0534,Acesso/permissão,Financeiro,Média,72,2026-11-23T00:22,2026-11-24T01:26
+DAD-0423,Dashboard novo,Compras,Média,72,2026-11-23T00:28,2026-11-29T18:58
+DAD-0800,Ajuste em relatório,Operações,Alta,24,2026-11-23T06:00,2026-11-23T21:11
+DAD-0159,Dúvida de dados,Marketing,Crítica,8,2026-11-23T18:18,2026-11-24T02:31
+DAD-0040,Dashboard novo,Comercial,Baixa,120,2026-11-23T23:18,2026-11-27T13:54
+DAD-0116,Bug em dashboard,Operações,Média,72,2026-11-24T00:22,2026-11-25T00:52
+DAD-0442,Acesso/permissão,Financeiro,Média,72,2026-11-24T01:28,2026-11-25T06:11
+DAD-0804,Acesso/permissão,Comercial,Média,72,2026-11-24T16:55,2026-11-26T23:16
+DAD-0103,Acesso/permissão,Comercial,Média,72,2026-11-24T17:28,2026-11-26T23:55
+DAD-0550,Dashboard novo,Marketing,Média,72,2026-11-24T21:23,2026-11-26T20:38
+DAD-0483,Dashboard novo,Compras,Alta,24,2026-11-25T03:42,
+DAD-0047,Dúvida de dados,Financeiro,Crítica,8,2026-11-25T18:11,
+DAD-0833,Dashboard novo,Operações,Alta,24,2026-11-26T07:20,2026-11-26T19:05
+DAD-0294,Bug em dashboard,Comercial,Alta,24,2026-11-26T12:09,2026-11-27T05:12
+DAD-0471,Dúvida de dados,Compras,Alta,24,2026-11-26T13:55,2026-11-27T21:11
+DAD-0432,Bug em dashboard,Comercial,Alta,24,2026-11-27T06:01,2026-11-27T16:45
+DAD-0015,Dashboard novo,Operações,Crítica,8,2026-11-27T07:48,2026-11-28T06:41
+DAD-0793,Bug em dashboard,Financeiro,Média,72,2026-11-27T08:56,2026-11-29T15:27
+DAD-0801,Acesso/permissão,Operações,Crítica,8,2026-11-27T11:01,2026-11-27T14:03
+DAD-0070,Ajuste em relatório,Financeiro,Média,72,2026-11-28T03:19,2026-12-04T08:41
+DAD-0685,Acesso/permissão,Operações,Média,72,2026-11-28T16:29,2026-12-01T02:26
+DAD-0431,Dúvida de dados,Marketing,Média,72,2026-11-29T20:25,2026-12-01T07:07
+DAD-0864,Bug em dashboard,Compras,Média,72,2026-11-30T01:45,2026-11-30T18:36
+DAD-0508,Dúvida de dados,Comercial,Média,72,2026-11-30T10:36,2026-12-02T18:06
+DAD-0162,Dúvida de dados,Operações,Alta,24,2026-11-30T10:41,
+DAD-0603,Acesso/permissão,Marketing,Baixa,120,2026-11-30T12:08,
+DAD-0620,Acesso/permissão,Financeiro,Crítica,8,2026-11-30T21:49,2026-12-01T04:56
+DAD-0172,Ajuste em relatório,Marketing,Alta,24,2026-12-01T02:02,2026-12-01T12:57
+DAD-0640,Acesso/permissão,Marketing,Média,72,2026-12-01T17:49,
+DAD-0887,Acesso/permissão,Financeiro,Alta,24,2026-12-02T09:40,2026-12-03T03:27
+DAD-0473,Ajuste em relatório,Marketing,Baixa,120,2026-12-03T02:35,2026-12-07T06:53
+DAD-0675,Dashboard novo,Compras,Média,72,2026-12-04T18:14,2026-12-06T19:38
+DAD-0609,Ajuste em relatório,Financeiro,Média,72,2026-12-04T18:47,2026-12-07T21:28
+DAD-0579,Bug em dashboard,Financeiro,Média,72,2026-12-05T06:55,2026-12-07T21:32
+DAD-0005,Ajuste em relatório,Compras,Média,72,2026-12-05T08:29,
+DAD-0815,Ajuste em relatório,Comercial,Alta,24,2026-12-05T16:55,2026-12-06T01:54
+DAD-0213,Ajuste em relatório,Operações,Média,72,2026-12-05T19:27,2026-12-07T02:24
+DAD-0343,Dúvida de dados,Financeiro,Média,72,2026-12-05T19:48,2026-12-08T02:19
+DAD-0600,Dashboard novo,Marketing,Baixa,120,2026-12-06T10:43,2026-12-16T06:06
+DAD-0872,Bug em dashboard,Operações,Crítica,8,2026-12-06T15:04,2026-12-06T22:44
+DAD-0651,Ajuste em relatório,Comercial,Média,72,2026-12-07T16:15,2026-12-11T22:22
+DAD-0585,Dashboard novo,Compras,Alta,24,2026-12-07T17:16,2026-12-08T13:20
+DAD-0359,Acesso/permissão,Operações,Média,72,2026-12-08T11:06,
+DAD-0578,Dashboard novo,Financeiro,Média,72,2026-12-09T18:41,2026-12-13T05:27
+DAD-0197,Dúvida de dados,Comercial,Média,72,2026-12-09T20:51,2026-12-11T12:24
+DAD-0688,Dúvida de dados,Marketing,Média,72,2026-12-10T16:37,2026-12-11T19:03
+DAD-0662,Ajuste em relatório,Operações,Média,72,2026-12-10T17:19,2026-12-16T09:06
+DAD-0368,Bug em dashboard,Comercial,Média,72,2026-12-10T21:10,2026-12-12T15:19
+DAD-0729,Ajuste em relatório,Financeiro,Média,72,2026-12-11T01:35,2026-12-14T09:23
+DAD-0286,Dúvida de dados,Financeiro,Média,72,2026-12-11T01:47,2026-12-13T07:53
+DAD-0304,Dashboard novo,Marketing,Alta,24,2026-12-11T10:23,
+DAD-0460,Dashboard novo,Compras,Média,72,2026-12-11T23:14,2026-12-16T22:56
+DAD-0670,Ajuste em relatório,Financeiro,Média,72,2026-12-11T23:20,2026-12-13T14:47
+DAD-0684,Acesso/permissão,Comercial,Média,72,2026-12-12T12:31,2026-12-16T15:59
+DAD-0502,Ajuste em relatório,Financeiro,Média,72,2026-12-13T14:54,2026-12-14T06:12
+DAD-0177,Bug em dashboard,Financeiro,Média,72,2026-12-13T19:16,
+DAD-0033,Ajuste em relatório,Marketing,Alta,24,2026-12-14T05:19,2026-12-14T17:50
+DAD-0283,Dúvida de dados,Marketing,Alta,24,2026-12-14T13:36,2026-12-15T00:36
+DAD-0037,Bug em dashboard,Comercial,Média,72,2026-12-14T15:49,
+DAD-0061,Ajuste em relatório,Compras,Média,72,2026-12-14T21:39,
+DAD-0428,Bug em dashboard,Operações,Média,72,2026-12-15T03:37,2026-12-17T15:32
+DAD-0746,Dúvida de dados,Operações,Crítica,8,2026-12-15T04:53,2026-12-15T07:58
+DAD-0515,Ajuste em relatório,Comercial,Média,72,2026-12-15T08:10,2026-12-17T06:05
+DAD-0046,Dúvida de dados,Marketing,Média,72,2026-12-15T21:36,
+DAD-0052,Dúvida de dados,Compras,Média,72,2026-12-15T23:19,
+DAD-0395,Acesso/permissão,Operações,Média,72,2026-12-15T23:21,
+DAD-0494,Ajuste em relatório,Compras,Baixa,120,2026-12-16T03:05,2026-12-17T20:51
+DAD-0012,Ajuste em relatório,Compras,Baixa,120,2026-12-16T09:18,
+DAD-0876,Ajuste em relatório,Comercial,Média,72,2026-12-16T11:41,
+DAD-0776,Dúvida de dados,Comercial,Média,72,2026-12-16T17:43,2026-12-18T05:31
+DAD-0891,Dashboard novo,Comercial,Crítica,8,2026-12-16T17:53,2026-12-17T08:35
