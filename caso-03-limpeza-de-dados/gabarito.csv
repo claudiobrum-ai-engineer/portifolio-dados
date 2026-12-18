@@ -1,0 +1,261 @@
+nome,email,telefone,estado,data_cadastro,valor_compra
+Daniel da Santos,daniel.da.santos0@exemplo.com.br,,PR,2026-11-11,1403.70
+Lucas Lima,lucas.lima1@exemplo.com.br,(71) 95035-2487,BA,2026-10-23,4074.74
+Nicolas Barbosa,nicolas.barbosa2@exemplo.com.br,(27) 93585-9585,ES,2026-03-08,4622.39
+Daniel Almeida,daniel.almeida3@exemplo.com.br,(71) 99955-6375,BA,2026-09-03,1950.28
+Pedro de Pereira,pedro.de.pereira4@exemplo.com.br,(27) 95885-9839,ES,2026-02-20,3449.21
+Lucas das Oliveira,lucas.das.oliveira5@exemplo.com.br,(21) 90458-6110,RJ,2026-10-07,3220.29
+Vitória dos Souza,vitoria.dos.souza6@exemplo.com.br,(11) 99793-4851,SP,2026-01-08,1890.24
+João Souza,joao.souza7@exemplo.com.br,(27) 95815-4356,ES,2026-02-05,197.74
+Ana de Barbosa,ana.de.barbosa8@exemplo.com.br,(11) 91834-4033,SP,2026-05-15,4796.39
+Rafaela Barbosa Souza,rafaela.barbosa.souza9@exemplo.com.br,(11) 92986-4786,SP,2026-01-14,781.96
+Vitória Gomes Pereira,vitoria.gomes.pereira10@exemplo.com.br,(71) 95129-1677,BA,2026-04-05,541.61
+Carla dos Carvalho,,(21) 90016-5937,RJ,2026-11-07,3438.24
+Lucas Martins,lucas.martins12@exemplo.com.br,,MG,2026-03-04,2020.27
+Felipe Souza Ribeiro,felipe.souza.ribeiro13@exemplo.com.br,(31) 95934-1437,MG,2026-12-06,631.62
+Ana das Carvalho Lima,ana.das.carvalho.lima14@exemplo.com.br,(11) 99585-6952,SP,2026-11-21,3575.83
+Lucas Santos,lucas.santos15@exemplo.com.br,,MG,2026-04-07,1991.21
+Felipe dos Ribeiro,felipe.dos.ribeiro16@exemplo.com.br,(11) 97195-8630,SP,2026-07-21,4624.38
+Thiago da Rocha,thiago.da.rocha17@exemplo.com.br,(11) 91253-9170,SP,2026-11-07,4510.37
+Thiago da Souza,thiago.da.souza18@exemplo.com.br,(71) 96033-2161,BA,2026-06-17,4199.50
+Daniel Santos,daniel.santos19@exemplo.com.br,(71) 98930-9872,BA,2026-12-05,1583.63
+Henrique Lima,henrique.lima20@exemplo.com.br,(31) 94831-7612,MG,2026-03-02,4043.22
+João Martins,joao.martins21@exemplo.com.br,(21) 95340-7466,RJ,2026-10-07,2057.44
+Karina Gomes,karina.gomes22@exemplo.com.br,(27) 98407-6693,ES,2026-04-18,2488.70
+Karina Almeida Martins,karina.almeida.martins23@exemplo.com.br,(11) 97045-5109,SP,2026-01-23,3533.70
+Pedro dos Araújo Martins,pedro.dos.araujo.martins24@exemplo.com.br,(27) 91438-4357,ES,2026-06-05,293.20
+Rafaela Almeida,rafaela.almeida25@exemplo.com.br,,MG,2026-07-16,4445.03
+Gabriela Pereira,gabriela.pereira26@exemplo.com.br,(71) 94583-9365,BA,2026-03-19,3393.46
+Eduarda dos Oliveira,eduarda.dos.oliveira27@exemplo.com.br,(11) 96764-6993,SP,2026-09-21,2621.18
+Ana dos Gomes,ana.dos.gomes28@exemplo.com.br,(71) 98271-1844,BA,2026-03-29,3187.63
+João Almeida,joao.almeida29@exemplo.com.br,(41) 96087-1076,PR,2026-03-22,1005.00
+Lucas das Ribeiro,lucas.das.ribeiro30@exemplo.com.br,(31) 98417-5946,MG,2026-10-31,3361.86
+João da Souza,joao.da.souza31@exemplo.com.br,(27) 95365-4408,ES,2026-03-10,
+Rafaela dos Rocha Almeida,rafaela.dos.rocha.almeida32@exemplo.com.br,(11) 93864-5844,SP,2026-11-01,933.69
+Marina Ribeiro,marina.ribeiro33@exemplo.com.br,(11) 92837-8538,SP,2026-03-27,617.12
+Nicolas Silva Silva,nicolas.silva.silva34@exemplo.com.br,(31) 97123-2907,MG,2026-11-20,2714.56
+Pedro da Oliveira,pedro.da.oliveira35@exemplo.com.br,,MG,2026-11-22,2609.13
+Carla da Carvalho,carla.da.carvalho36@exemplo.com.br,(21) 94611-1739,RJ,2026-12-02,475.36
+Felipe Souza Araújo,felipe.souza.araujo37@exemplo.com.br,(27) 90666-3906,ES,2026-01-11,1169.04
+Karina Oliveira,karina.oliveira38@exemplo.com.br,(41) 90671-9940,PR,2026-01-03,1517.32
+Vitória de Araújo,vitoria.de.araujo39@exemplo.com.br,(21) 98944-9246,RJ,2026-08-29,1527.16
+Henrique Martins,henrique.martins40@exemplo.com.br,(21) 92135-2595,RJ,2026-07-13,1691.48
+Felipe Martins,felipe.martins41@exemplo.com.br,(27) 99666-7755,ES,2026-07-31,3328.40
+Marina Silva,marina.silva42@exemplo.com.br,(27) 93839-2537,ES,2026-01-15,1060.93
+Thiago da Souza Souza,thiago.da.souza.souza43@exemplo.com.br,(27) 96696-4380,ES,2026-02-03,3174.55
+Felipe dos Santos Almeida,felipe.dos.santos.almeida44@exemplo.com.br,(21) 99597-1048,RJ,2026-02-02,327.29
+Thiago Carvalho Oliveira,thiago.carvalho.oliveira45@exemplo.com.br,(21) 98672-8763,RJ,2026-02-08,3054.80
+Rafaela das Pereira Gomes,rafaela.das.pereira.gomes46@exemplo.com.br,(31) 95278-2974,MG,2026-07-03,1507.21
+Daniel Carvalho,daniel.carvalho47@exemplo.com.br,(41) 94313-8465,PR,2026-10-19,103.85
+Bruno Araújo,bruno.araujo48@exemplo.com.br,,PR,2026-01-02,309.80
+Thiago Gomes Oliveira,thiago.gomes.oliveira49@exemplo.com.br,(21) 98260-1798,RJ,2026-07-18,
+Gabriela Carvalho,,(31) 96913-0458,MG,2026-08-14,735.12
+Olívia Oliveira Oliveira,olivia.oliveira.oliveira51@exemplo.com.br,(71) 92813-3980,BA,2026-10-23,1352.28
+Carla Almeida,carla.almeida52@exemplo.com.br,(11) 91121-2631,SP,2026-04-02,2292.19
+Isabela Silva,isabela.silva53@exemplo.com.br,(11) 92379-1326,SP,2026-08-01,1541.74
+Gabriela Silva Lima,gabriela.silva.lima54@exemplo.com.br,(11) 90804-5437,SP,2026-04-23,4046.94
+Gabriela Pereira,gabriela.pereira55@exemplo.com.br,(41) 93480-6704,PR,2026-01-27,223.30
+Henrique Martins Santos,henrique.martins.santos56@exemplo.com.br,(27) 99009-4199,ES,2026-03-09,3376.09
+Carla dos Araújo Ribeiro,carla.dos.araujo.ribeiro57@exemplo.com.br,(71) 95792-3778,BA,2026-06-19,4112.83
+Nicolas Almeida Pereira,nicolas.almeida.pereira58@exemplo.com.br,(71) 98200-8738,BA,2026-07-18,2470.35
+Eduarda dos Barbosa,eduarda.dos.barbosa59@exemplo.com.br,(31) 99260-2197,MG,2026-05-23,2502.25
+Felipe da Gomes,felipe.da.gomes60@exemplo.com.br,,PR,2026-01-10,
+Eduarda Santos Almeida,eduarda.santos.almeida61@exemplo.com.br,(21) 91394-6604,RJ,2026-07-24,4314.51
+Rafaela da Silva,rafaela.da.silva62@exemplo.com.br,(21) 96001-1404,RJ,2026-02-20,1709.79
+Rafaela Barbosa Gomes,rafaela.barbosa.gomes63@exemplo.com.br,(27) 94876-1715,ES,2026-09-18,4215.66
+Lucas Souza Gomes,lucas.souza.gomes64@exemplo.com.br,(41) 95999-6432,PR,2026-06-10,1918.45
+Vitória Pereira,vitoria.pereira65@exemplo.com.br,(21) 91188-9732,RJ,2026-07-28,756.68
+Eduarda Silva,eduarda.silva66@exemplo.com.br,(11) 94596-0876,SP,2026-07-06,321.94
+Daniel Ribeiro Souza,daniel.ribeiro.souza67@exemplo.com.br,(11) 92631-5849,SP,2026-11-27,4518.93
+Marina Oliveira Ribeiro,marina.oliveira.ribeiro68@exemplo.com.br,(31) 94401-5963,MG,2026-06-21,1090.25
+Daniel da Carvalho Rocha,daniel.da.carvalho.rocha69@exemplo.com.br,(27) 99797-0619,ES,2026-05-19,3036.40
+Ana Lima Souza,ana.lima.souza70@exemplo.com.br,(27) 90160-1018,ES,2026-01-01,3456.06
+Daniel Araújo,daniel.araujo71@exemplo.com.br,(11) 99468-3117,SP,2026-04-05,1064.71
+Marina da Lima,marina.da.lima72@exemplo.com.br,(11) 92362-1142,SP,2026-02-06,781.29
+Marina das Souza Santos,marina.das.souza.santos73@exemplo.com.br,(27) 97632-3904,ES,2026-06-22,3351.18
+Daniel das Pereira Carvalho,daniel.das.pereira.carvalho74@exemplo.com.br,,PR,2026-03-07,1888.51
+Carla Pereira,carla.pereira75@exemplo.com.br,(27) 95168-5115,ES,2026-09-30,1987.80
+Vitória Barbosa,vitoria.barbosa76@exemplo.com.br,(71) 90151-8800,BA,2026-08-06,724.88
+Eduarda dos Santos Almeida,eduarda.dos.santos.almeida77@exemplo.com.br,(27) 92932-6169,ES,2026-08-18,438.51
+Eduarda Araújo Ribeiro,eduarda.araujo.ribeiro78@exemplo.com.br,(41) 95720-7759,PR,2026-03-22,827.78
+Carla da Martins Rocha,carla.da.martins.rocha79@exemplo.com.br,(41) 93602-3945,PR,2026-08-29,3358.22
+Ana Souza Lima,ana.souza.lima80@exemplo.com.br,(41) 99209-4362,PR,2026-01-24,
+Ana de Souza,ana.de.souza81@exemplo.com.br,(31) 94265-8859,MG,2026-11-08,3098.59
+Karina Pereira,karina.pereira82@exemplo.com.br,(31) 93399-3666,MG,2026-02-05,853.48
+Vitória Santos,vitoria.santos83@exemplo.com.br,(31) 91426-6758,MG,2026-02-19,1590.63
+Vitória da Rocha,vitoria.da.rocha84@exemplo.com.br,(31) 95348-1353,MG,2026-08-11,2516.58
+Lucas Lima Gomes,lucas.lima.gomes85@exemplo.com.br,(71) 92436-6662,BA,2026-08-27,4376.06
+Marina das Martins,marina.das.martins86@exemplo.com.br,(41) 90782-5892,PR,2026-11-30,4703.08
+Vitória Araújo,vitoria.araujo87@exemplo.com.br,(31) 97910-4735,MG,2026-09-11,3322.34
+Isabela Oliveira,isabela.oliveira88@exemplo.com.br,(31) 98013-6784,MG,2026-02-02,1839.92
+Lucas dos Carvalho,lucas.dos.carvalho89@exemplo.com.br,(71) 93925-9766,BA,2026-11-24,315.36
+João Almeida Almeida,joao.almeida.almeida90@exemplo.com.br,(31) 95942-8100,MG,2026-03-29,2975.35
+Pedro Barbosa,pedro.barbosa91@exemplo.com.br,(31) 93509-8559,MG,2026-04-20,4794.86
+Karina Souza,karina.souza92@exemplo.com.br,(11) 94514-7794,SP,2026-06-07,966.09
+Daniel das Pereira Araújo,daniel.das.pereira.araujo93@exemplo.com.br,(21) 92854-1198,RJ,2026-04-16,4592.88
+Karina Pereira,karina.pereira94@exemplo.com.br,(31) 90793-1601,MG,2026-03-18,
+Marina dos Ribeiro Rocha,marina.dos.ribeiro.rocha95@exemplo.com.br,(41) 99180-7183,PR,2026-10-25,128.70
+Carla das Lima,carla.das.lima96@exemplo.com.br,(31) 94118-5529,MG,2026-03-29,3454.96
+Ana Lima,ana.lima97@exemplo.com.br,(41) 97049-1832,PR,2026-06-18,4014.65
+Gabriela Araújo Ribeiro,gabriela.araujo.ribeiro98@exemplo.com.br,(21) 94714-6640,RJ,2026-05-07,717.18
+Daniel Barbosa,daniel.barbosa99@exemplo.com.br,(11) 97841-3559,SP,2026-04-05,2289.36
+Bruno Oliveira,bruno.oliveira100@exemplo.com.br,(11) 91221-2267,SP,2026-05-17,253.45
+Karina Souza,karina.souza101@exemplo.com.br,(11) 98364-4768,SP,2026-07-28,
+Rafaela de Gomes,rafaela.de.gomes102@exemplo.com.br,(21) 99400-9449,RJ,2026-07-19,1916.08
+Henrique Ribeiro,,(21) 94440-9813,RJ,2026-10-23,3384.22
+Isabela dos Almeida,isabela.dos.almeida104@exemplo.com.br,(11) 92126-2938,SP,2026-01-08,3758.73
+Pedro Silva,pedro.silva105@exemplo.com.br,(21) 96931-2164,RJ,2026-08-28,3637.57
+Lucas de Barbosa,lucas.de.barbosa106@exemplo.com.br,,BA,2026-08-01,281.63
+Olívia das Martins,olivia.das.martins107@exemplo.com.br,,ES,2026-02-20,3244.07
+Olívia das Oliveira Lima,olivia.das.oliveira.lima108@exemplo.com.br,(71) 96021-7389,BA,2026-01-16,2656.94
+Pedro Araújo Silva,pedro.araujo.silva109@exemplo.com.br,,SP,2026-02-26,4210.19
+Karina das Rocha,karina.das.rocha110@exemplo.com.br,(21) 93913-1514,RJ,2026-11-27,
+Vitória Oliveira,vitoria.oliveira111@exemplo.com.br,(71) 96886-1169,BA,2026-11-18,1140.72
+João da Barbosa,,(21) 94557-3917,RJ,2026-08-11,404.71
+Pedro Lima Silva,pedro.lima.silva113@exemplo.com.br,(31) 90868-9793,MG,2026-06-07,2342.76
+Bruno Rocha Carvalho,bruno.rocha.carvalho114@exemplo.com.br,(31) 97949-0844,MG,2026-10-01,4004.07
+Daniel Souza Barbosa,daniel.souza.barbosa115@exemplo.com.br,(31) 98138-0011,MG,2026-11-17,1842.11
+Thiago da Almeida,thiago.da.almeida116@exemplo.com.br,(21) 90440-9462,RJ,2026-02-15,3140.22
+Rafaela Santos,rafaela.santos117@exemplo.com.br,(27) 90971-8130,ES,2026-01-25,1436.84
+Henrique das Rocha,henrique.das.rocha118@exemplo.com.br,(21) 90792-7375,RJ,2026-10-22,4145.38
+Eduarda Martins Souza,eduarda.martins.souza119@exemplo.com.br,(21) 94416-2134,RJ,2026-04-04,2051.68
+Lucas dos Martins Lima,lucas.dos.martins.lima120@exemplo.com.br,(27) 90720-5759,ES,2026-06-04,4764.21
+Pedro Gomes,pedro.gomes121@exemplo.com.br,(71) 91920-9759,BA,2026-01-12,4234.86
+Bruno dos Carvalho,bruno.dos.carvalho122@exemplo.com.br,(11) 90204-2324,SP,2026-08-21,
+Daniel das Lima,daniel.das.lima123@exemplo.com.br,(21) 94060-9164,RJ,2026-02-20,
+Karina Barbosa,karina.barbosa124@exemplo.com.br,(41) 98035-2011,PR,2026-01-16,
+Rafaela Lima,rafaela.lima125@exemplo.com.br,(27) 90339-2869,ES,2026-07-14,4285.05
+João de Souza,joao.de.souza126@exemplo.com.br,,ES,2026-11-03,3962.19
+Henrique das Lima Almeida,henrique.das.lima.almeida127@exemplo.com.br,(27) 91520-1753,ES,2026-07-26,3374.66
+Eduarda Ribeiro,eduarda.ribeiro128@exemplo.com.br,(41) 97947-8232,PR,2026-07-08,3978.49
+Lucas da Carvalho,lucas.da.carvalho129@exemplo.com.br,(31) 90749-7026,MG,2026-10-22,3150.32
+Karina Rocha,,(31) 98838-3728,MG,2026-10-28,4180.71
+Henrique dos Martins,henrique.dos.martins131@exemplo.com.br,(21) 98165-2531,RJ,2026-03-12,1620.38
+Gabriela dos Souza,gabriela.dos.souza132@exemplo.com.br,(27) 95974-8919,ES,2026-03-24,4254.10
+Marina dos Barbosa,marina.dos.barbosa133@exemplo.com.br,(11) 99032-5852,SP,2026-03-15,3057.72
+João Rocha,joao.rocha134@exemplo.com.br,(21) 99972-2952,RJ,2026-10-07,1944.41
+Olívia dos Gomes,olivia.dos.gomes135@exemplo.com.br,(41) 93371-5719,PR,2026-12-05,2973.44
+Vitória das Lima,vitoria.das.lima136@exemplo.com.br,(31) 97126-1200,MG,2026-01-25,3634.49
+Marina das Araújo,marina.das.araujo137@exemplo.com.br,(11) 91837-7039,SP,2026-03-20,1462.00
+Isabela de Barbosa Oliveira,isabela.de.barbosa.oliveira138@exemplo.com.br,(71) 90445-0711,BA,2026-06-23,4128.03
+Felipe Almeida Barbosa,,(71) 99920-4586,BA,2026-10-27,160.94
+Bruno dos Pereira,bruno.dos.pereira140@exemplo.com.br,(41) 98899-3635,PR,2026-09-13,1226.82
+Marina Pereira,marina.pereira141@exemplo.com.br,(71) 96327-9192,BA,2026-09-20,441.14
+Vitória de Araújo,vitoria.de.araujo142@exemplo.com.br,(21) 94521-0784,RJ,2026-02-12,2298.06
+Nicolas Santos,,(27) 92704-3259,ES,2026-11-10,1646.32
+Daniel da Almeida,daniel.da.almeida144@exemplo.com.br,(41) 90749-8414,PR,2026-08-02,599.29
+Gabriela da Lima,gabriela.da.lima145@exemplo.com.br,(41) 94731-9221,PR,2026-03-17,3688.06
+Isabela dos Souza Oliveira,isabela.dos.souza.oliveira146@exemplo.com.br,(41) 91765-4815,PR,2026-02-20,4594.71
+Thiago de Rocha Rocha,thiago.de.rocha.rocha147@exemplo.com.br,(71) 91163-4932,BA,2026-05-15,1577.85
+Vitória de Rocha Pereira,vitoria.de.rocha.pereira148@exemplo.com.br,(31) 93316-9516,MG,2026-03-24,4333.49
+Rafaela de Araújo,,(41) 95460-8732,PR,2026-01-21,1666.47
+João de Santos,,(11) 96753-9388,SP,2026-02-06,4496.07
+João Gomes,joao.gomes151@exemplo.com.br,(21) 94509-8620,RJ,2026-07-31,699.44
+Olívia Gomes Barbosa,olivia.gomes.barbosa152@exemplo.com.br,(31) 90700-2112,MG,2026-05-13,1486.01
+João Santos Barbosa,,(41) 93825-5236,PR,2026-05-02,1615.33
+Daniel de Araújo Martins,daniel.de.araujo.martins154@exemplo.com.br,(31) 98099-9219,MG,2026-11-26,4611.01
+Bruno Carvalho,bruno.carvalho155@exemplo.com.br,(71) 90814-4685,BA,2026-03-05,1705.18
+Olívia de Pereira,olivia.de.pereira156@exemplo.com.br,(31) 95112-7360,MG,2026-10-04,2042.55
+Felipe Rocha Silva,,(11) 90588-8493,SP,2026-09-07,3180.62
+Felipe Araújo Silva,felipe.araujo.silva158@exemplo.com.br,(71) 99390-7746,BA,2026-02-12,3758.67
+João das Oliveira,joao.das.oliveira159@exemplo.com.br,(71) 99744-0766,BA,2026-06-03,3800.97
+Thiago Araújo,thiago.araujo160@exemplo.com.br,(21) 95129-7986,RJ,2026-11-16,4491.72
+Karina Santos Barbosa,karina.santos.barbosa161@exemplo.com.br,(11) 98257-7436,SP,2026-10-03,1368.34
+Henrique Martins,henrique.martins162@exemplo.com.br,(21) 94663-3892,RJ,2026-07-07,1685.70
+Karina Oliveira,karina.oliveira163@exemplo.com.br,(21) 91889-5538,RJ,2026-06-14,4258.27
+Vitória Ribeiro,vitoria.ribeiro164@exemplo.com.br,,BA,2026-03-26,838.97
+Carla das Ribeiro,carla.das.ribeiro165@exemplo.com.br,(71) 92007-4554,BA,2026-10-30,3559.33
+João Araújo,joao.araujo166@exemplo.com.br,(41) 97968-3605,PR,2026-03-16,1267.93
+Isabela da Silva,isabela.da.silva167@exemplo.com.br,(41) 97100-8281,PR,2026-11-07,1114.71
+Marina Barbosa,marina.barbosa168@exemplo.com.br,(11) 98334-8413,SP,2026-11-21,3561.72
+Gabriela de Pereira Barbosa,gabriela.de.pereira.barbosa169@exemplo.com.br,(31) 94846-3234,MG,2026-09-05,4501.60
+Bruno Martins,bruno.martins170@exemplo.com.br,(21) 90590-7930,RJ,2026-09-13,1515.10
+João dos Oliveira,joao.dos.oliveira171@exemplo.com.br,(71) 97624-9707,BA,2026-05-05,4759.39
+Vitória dos Araújo,vitoria.dos.araujo172@exemplo.com.br,(27) 96794-3726,ES,2026-07-09,4545.29
+Lucas da Gomes,lucas.da.gomes173@exemplo.com.br,(27) 96414-3759,ES,2026-03-17,3558.01
+Felipe Ribeiro,felipe.ribeiro174@exemplo.com.br,(71) 97173-8317,BA,2026-07-02,4068.69
+Vitória Lima,vitoria.lima175@exemplo.com.br,(31) 97271-7440,MG,2026-08-16,4153.86
+Karina das Carvalho,karina.das.carvalho176@exemplo.com.br,(31) 93836-0035,MG,2026-07-12,2928.25
+Vitória dos Santos Souza,vitoria.dos.santos.souza177@exemplo.com.br,(11) 90815-3730,SP,2026-07-17,4392.25
+Bruno de Santos Barbosa,bruno.de.santos.barbosa178@exemplo.com.br,(27) 90898-0247,ES,2026-09-01,638.93
+Henrique da Gomes,henrique.da.gomes179@exemplo.com.br,(21) 90229-4358,RJ,2026-05-18,315.50
+Thiago da Santos,thiago.da.santos180@exemplo.com.br,(41) 94467-4513,PR,2026-08-30,163.09
+Nicolas Carvalho,nicolas.carvalho181@exemplo.com.br,(31) 92054-5045,MG,2026-08-14,3371.74
+Olívia Almeida Rocha,olivia.almeida.rocha182@exemplo.com.br,(41) 96822-1406,PR,2026-04-04,2061.35
+Gabriela das Ribeiro Barbosa,gabriela.das.ribeiro.barbosa183@exemplo.com.br,(11) 90060-9190,SP,2026-01-04,1737.11
+Eduarda dos Oliveira,eduarda.dos.oliveira184@exemplo.com.br,(11) 98731-9154,SP,2026-10-06,312.11
+Olívia Oliveira,olivia.oliveira185@exemplo.com.br,(71) 93006-2074,BA,2026-07-12,3328.01
+Isabela Barbosa Ribeiro,isabela.barbosa.ribeiro186@exemplo.com.br,(71) 94963-1884,BA,2026-09-05,4398.63
+Isabela dos Almeida Souza,,,RJ,2026-06-03,460.14
+Eduarda das Barbosa,eduarda.das.barbosa188@exemplo.com.br,(27) 96920-0495,ES,2026-01-12,3989.57
+Thiago Gomes,thiago.gomes189@exemplo.com.br,(71) 94742-0073,BA,2026-10-08,3190.23
+Nicolas da Ribeiro,nicolas.da.ribeiro190@exemplo.com.br,(41) 93771-8826,PR,2026-05-15,2648.14
+Ana Souza,ana.souza191@exemplo.com.br,(27) 93644-0220,ES,2026-01-09,95.47
+Karina Souza,karina.souza192@exemplo.com.br,(31) 94829-8278,MG,2026-07-14,2124.73
+Daniel Rocha,daniel.rocha193@exemplo.com.br,(41) 99564-7157,PR,2026-01-22,4373.85
+Isabela Lima,isabela.lima194@exemplo.com.br,(21) 92503-9901,RJ,2026-11-20,3938.91
+Olívia Almeida,olivia.almeida195@exemplo.com.br,(71) 92611-7148,BA,2026-08-12,1867.25
+Carla de Almeida,carla.de.almeida196@exemplo.com.br,(27) 94178-6245,ES,2026-02-15,310.67
+Eduarda das Souza,eduarda.das.souza197@exemplo.com.br,(27) 96378-6022,ES,2026-03-20,1382.97
+Felipe Almeida Ribeiro,felipe.almeida.ribeiro198@exemplo.com.br,(71) 92989-0051,BA,2026-03-11,3131.31
+Daniel Rocha,daniel.rocha199@exemplo.com.br,(21) 96869-7015,RJ,2026-05-06,2502.08
+Ana Oliveira,ana.oliveira200@exemplo.com.br,(21) 95676-4828,RJ,2026-07-01,1652.97
+Nicolas Rocha,nicolas.rocha201@exemplo.com.br,(31) 93218-9730,MG,2026-01-20,2833.72
+Daniel Carvalho Gomes,daniel.carvalho.gomes202@exemplo.com.br,(27) 96596-7714,ES,2026-05-19,953.57
+Carla Lima,,(41) 92286-0373,PR,2026-12-02,1322.50
+Henrique de Lima,henrique.de.lima204@exemplo.com.br,(71) 98334-1771,BA,2026-07-20,4013.74
+Olívia Pereira,olivia.pereira205@exemplo.com.br,(41) 92476-3439,PR,2026-11-01,3224.83
+Marina de Ribeiro Oliveira,marina.de.ribeiro.oliveira206@exemplo.com.br,(31) 96498-2623,MG,2026-01-19,3754.47
+Thiago Lima,thiago.lima207@exemplo.com.br,(21) 91160-8665,RJ,2026-08-20,4577.52
+Ana Santos,ana.santos208@exemplo.com.br,(71) 99468-0181,BA,2026-02-17,3053.69
+Vitória de Martins Lima,vitoria.de.martins.lima209@exemplo.com.br,(31) 99310-4877,MG,2026-01-12,295.78
+Marina Silva,marina.silva210@exemplo.com.br,(41) 98954-7131,PR,2026-05-13,339.18
+João Carvalho,joao.carvalho211@exemplo.com.br,(41) 96123-1209,PR,2026-07-16,1975.72
+Vitória das Ribeiro Lima,vitoria.das.ribeiro.lima212@exemplo.com.br,(41) 97379-0425,PR,2026-06-07,2922.35
+Marina Santos,marina.santos213@exemplo.com.br,(31) 96084-0665,MG,2026-11-07,4558.76
+Thiago Barbosa,thiago.barbosa214@exemplo.com.br,,BA,2026-06-05,808.56
+Bruno Almeida,bruno.almeida215@exemplo.com.br,(41) 96978-8710,PR,2026-09-23,1967.82
+Thiago Araújo,thiago.araujo216@exemplo.com.br,(11) 98249-3135,SP,2026-10-14,1619.32
+João Martins Silva,joao.martins.silva217@exemplo.com.br,(11) 90051-7192,SP,2026-03-21,733.79
+Karina Martins,karina.martins218@exemplo.com.br,(71) 97385-4909,BA,2026-03-06,337.05
+Vitória Santos,vitoria.santos219@exemplo.com.br,(21) 93424-8882,RJ,2026-11-16,4326.96
+Henrique Ribeiro,henrique.ribeiro220@exemplo.com.br,(21) 94847-8623,RJ,2026-03-07,4131.63
+Gabriela Barbosa Araújo,gabriela.barbosa.araujo221@exemplo.com.br,(31) 95871-1665,MG,2026-07-18,3234.58
+Felipe dos Silva Oliveira,felipe.dos.silva.oliveira222@exemplo.com.br,(27) 90848-0237,ES,2026-09-20,3666.45
+Gabriela Souza Gomes,gabriela.souza.gomes223@exemplo.com.br,(21) 99785-1643,RJ,2026-08-06,4019.28
+Rafaela Santos Araújo,rafaela.santos.araujo224@exemplo.com.br,(27) 92094-9478,ES,2026-01-29,120.13
+Gabriela Oliveira,gabriela.oliveira225@exemplo.com.br,(21) 90201-9402,RJ,2026-03-11,2009.85
+Karina Santos,karina.santos226@exemplo.com.br,,BA,2026-06-15,2160.24
+Karina de Silva,karina.de.silva227@exemplo.com.br,(11) 95603-3347,SP,2026-05-21,897.81
+Marina da Rocha,marina.da.rocha228@exemplo.com.br,(41) 98613-0918,PR,2026-07-09,2331.80
+Marina de Oliveira Carvalho,marina.de.oliveira.carvalho229@exemplo.com.br,(31) 91962-9379,MG,2026-04-22,4494.19
+Pedro da Lima,pedro.da.lima230@exemplo.com.br,(11) 99779-8347,SP,2026-11-18,3720.58
+Daniel Santos,daniel.santos231@exemplo.com.br,(41) 91564-8011,PR,2026-08-26,4218.64
+Lucas das Pereira,lucas.das.pereira232@exemplo.com.br,(41) 96253-9573,PR,2026-03-29,3736.44
+Olívia de Rocha Araújo,olivia.de.rocha.araujo233@exemplo.com.br,,SP,2026-05-31,729.61
+Daniel Carvalho,daniel.carvalho234@exemplo.com.br,(27) 91688-8869,ES,2026-03-25,2419.75
+Vitória Silva,vitoria.silva235@exemplo.com.br,(31) 91746-0899,MG,2026-02-06,3936.79
+Isabela das Santos,isabela.das.santos236@exemplo.com.br,(27) 99917-3871,ES,2026-01-19,2380.25
+Lucas da Martins,lucas.da.martins237@exemplo.com.br,(41) 93534-6279,PR,2026-02-07,4601.98
+Lucas das Araújo,lucas.das.araujo238@exemplo.com.br,(31) 99007-6403,MG,2026-05-12,1719.10
+Thiago Oliveira,thiago.oliveira239@exemplo.com.br,(21) 96377-6766,RJ,2026-07-09,976.93
+Nicolas Gomes Barbosa,nicolas.gomes.barbosa240@exemplo.com.br,(31) 99194-7371,MG,2026-08-15,1813.21
+Henrique da Araújo,henrique.da.araujo241@exemplo.com.br,(31) 90967-1479,MG,2026-06-01,1006.11
+Rafaela das Carvalho,rafaela.das.carvalho242@exemplo.com.br,(41) 93229-3446,PR,2026-01-11,911.40
+Felipe Silva Silva,felipe.silva.silva243@exemplo.com.br,(27) 90879-6145,ES,2026-11-09,752.08
+Rafaela da Lima,rafaela.da.lima244@exemplo.com.br,(27) 98902-1194,ES,2026-11-09,
+Nicolas Pereira,nicolas.pereira245@exemplo.com.br,(71) 98704-7078,BA,2026-02-11,2472.55
+Pedro Pereira Souza,pedro.pereira.souza246@exemplo.com.br,,PR,2026-06-11,299.67
+Isabela Santos Rocha,isabela.santos.rocha247@exemplo.com.br,(31) 95535-6733,MG,2026-08-31,4149.27
+Pedro dos Souza,pedro.dos.souza248@exemplo.com.br,(41) 94901-0211,PR,2026-03-31,4267.65
+Gabriela Araújo,gabriela.araujo249@exemplo.com.br,(31) 96671-9211,MG,2026-06-24,2050.60
+João Souza,joao.souza250@exemplo.com.br,(21) 92329-7446,RJ,2026-02-17,3240.91
+Pedro Souza,pedro.souza251@exemplo.com.br,(31) 92590-2745,MG,2026-09-18,4507.34
+Vitória Souza,vitoria.souza252@exemplo.com.br,(21) 92690-2164,RJ,2026-03-14,1796.13
+Lucas Santos,lucas.santos253@exemplo.com.br,(27) 91964-9878,ES,2026-02-20,4729.75
+Rafaela Souza Souza,rafaela.souza.souza254@exemplo.com.br,(31) 95124-1646,MG,2026-02-01,1686.50
+Daniel Carvalho,daniel.carvalho255@exemplo.com.br,(71) 90058-6889,BA,2026-05-17,484.38
+Thiago de Silva,thiago.de.silva256@exemplo.com.br,(21) 96623-0722,RJ,2026-02-07,1766.88
+Daniel Carvalho,daniel.carvalho257@exemplo.com.br,(21) 96046-2958,RJ,2026-06-29,2050.02
+Vitória Silva,vitoria.silva258@exemplo.com.br,(27) 97390-6635,ES,2026-10-24,797.34
+Marina Barbosa,marina.barbosa259@exemplo.com.br,(27) 92933-8640,ES,2026-04-23,2919.35
